@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SPORTS_DESK</title>
+  <meta name="viewport" content="width=1920, height=1080">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link href="/css/hud.css" rel="stylesheet">
+</head>
+<body>
+  <div id="stage">
+    <div id="map"></div>
+    <div id="map-vignette"></div>
+    <div id="map-caption"></div>
+
+    <section id="hud">
+      <div id="hud-content"></div>
+      <aside id="leaderboard">
+        <div class="lb-title">Top Super Chat Clubs</div>
+        <ol id="lb-rows"></ol>
+      </aside>
+      <div id="banner" class="hidden"></div>
+    </section>
+
+    <footer id="progress">
+      <div id="progress-track"><div id="progress-fill"></div></div>
+      <div id="progress-ball"></div>
+      <div id="progress-label"></div>
+    </footer>
+
+    <div id="conn" class="hidden">Reconnecting…</div>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
