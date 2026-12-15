@@ -22,7 +22,7 @@ async def team_payload(repo: Repo, provider: LiveProvider, team_id: int) -> Opti
         "sport": league["sport"],
         "team": {k: team[k] for k in ("id", "name", "short_code", "primary_color", "secondary_color", "stadium_name",
                                       "stadium_lat", "stadium_lng", "history_summary", "key_achievements", "best_moments")},
-        "league": {"id": league["id"], "name": league["name"], "tier": league["tier"]},
+        "league": {"id": league["id"], "name": league["name"]},
         "live_fixture": _fx(ctx.live_fixture),
         "next_fixture": _fx(ctx.next_fixture),
         "last_fixture": _fx(ctx.last_fixture),

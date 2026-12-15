@@ -1,3 +1,4 @@
+import { chime, initAudio } from "./audio.js";
 import { ballFor } from "./balls.js";
 import { renderSlide, renderTelemetry, setLeaderboard, showBanner } from "./hud.js";
 import { initMap, showSlide, updateNodes } from "./map.js";
@@ -44,7 +45,7 @@ function applySlide(slide) {
   bar.classList.toggle("superchat", !!slide.payload.superchat);
   if (slide.payload.superchat && isNew) showBanner(null);
   renderSlide(slide);
-  if (isNew) showSlide(slide);
+  if (isNew) { showSlide(slide); if (!slide.payload.superchat) chime("slide"); }
 }
 
 function connect() {
@@ -70,10 +71,12 @@ function connect() {
         break;
       case "superchat_incoming":
         showBanner(msg.banner, "incoming");
+        chime("superchat");
         if (state.slide && msg.ends_at_utc) state.slide = { ...state.slide, ends_at_utc: msg.ends_at_utc };
         break;
       case "superchat_thanks":
         showBanner(msg.banner, "thanks");
+        chime("superchat");
         break;
     }
   };
@@ -81,6 +84,7 @@ function connect() {
 }
 
 initMap();
+initAudio();
 tickClock();
 setInterval(tickClock, 1000);
 connect();

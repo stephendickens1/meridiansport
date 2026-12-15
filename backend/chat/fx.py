@@ -1,46 +1,68 @@
-"""Cached currency conversion to GBP.
+"""Currency -> GBP using a daily cached rate from Frankfurter (ECB reference rates, no key).
 
-Uses static fallback rates; if FX_URL is set (default: open.er-api.com, no key) rates are refreshed every 6h.
+GET https://api.frankfurter.app/latest?from=<CUR>&to=GBP, cached for 24h per currency.
+Currencies Frankfurter doesn't publish (e.g. ARS, SAR, AED) and network failures fall back to static rates.
 """
 from __future__ import annotations
 
 import logging
 import os
 import time
+from typing import Optional
 
 import httpx
 
 log = logging.getLogger("sports_desk.fx")
 
-# units of currency per 1 GBP (approximate fallbacks)
-FALLBACK = {"GBP": 1.0, "USD": 1.27, "EUR": 1.18, "CAD": 1.75, "AUD": 1.93, "NZD": 2.12, "JPY": 190.0, "INR": 107.0,
-            "BRL": 7.0, "MXN": 23.0, "TRY": 44.0, "KRW": 1750.0, "SEK": 13.5, "NOK": 13.8, "DKK": 8.8, "CHF": 1.12,
-            "PLN": 5.1, "ZAR": 23.0, "SAR": 4.8, "AED": 4.67, "HKD": 9.9, "SGD": 1.7, "ARS": 1250.0, "PHP": 73.0}
-TTL = 6 * 3600
+URL = os.environ.get("FX_URL", "https://api.frankfurter.app/latest")
+TTL = 24 * 3600
+
+# GBP per 1 unit of currency (approximate fallbacks)
+FALLBACK_TO_GBP = {"GBP": 1.0, "USD": 0.79, "EUR": 0.85, "CAD": 0.57, "AUD": 0.52, "NZD": 0.47, "JPY": 0.0053,
+                   "INR": 0.0093, "BRL": 0.14, "MXN": 0.043, "TRY": 0.0227, "KRW": 0.00057, "SEK": 0.074, "NOK": 0.072,
+                   "DKK": 0.114, "CHF": 0.89, "PLN": 0.196, "ZAR": 0.043, "SAR": 0.21, "AED": 0.214, "HKD": 0.101,
+                   "SGD": 0.59, "ARS": 0.0008, "PHP": 0.0137}
 
 
 class FXConverter:
-    def __init__(self) -> None:
-        self.rates = dict(FALLBACK)
-        self.fetched_at = 0.0
-        self.url = os.environ.get("FX_URL", "https://open.er-api.com/v6/latest/GBP")
-        self.enabled = os.environ.get("FX_LIVE", "0") == "1"
+    def __init__(self, live: Optional[bool] = None) -> None:
+        self.cache: dict[str, tuple[float, float]] = {}   # currency -> (gbp_per_unit, fetched_at)
+        self.live = os.environ.get("FX_LIVE", "1") != "0" if live is None else live
+        self.last_fetch_at: Optional[float] = None
+        self.last_error: Optional[str] = None
 
-    async def refresh(self) -> None:
-        if not self.enabled or time.time() - self.fetched_at < TTL:
-            return
-        self.fetched_at = time.time()
+    async def _fetch(self, cur: str) -> Optional[float]:
         try:
-            async with httpx.AsyncClient(timeout=8) as c:
-                data = (await c.get(self.url)).json()
-            self.rates.update({k.upper(): float(v) for k, v in data.get("rates", {}).items() if v})
+            async with httpx.AsyncClient(timeout=8, follow_redirects=True) as c:
+                r = await c.get(URL, params={"from": cur, "to": "GBP"})
+                r.raise_for_status()
+                rate = float(r.json()["rates"]["GBP"])
+            self.last_fetch_at = time.time()
+            return rate
         except Exception as e:
-            log.warning("FX refresh failed, using cached rates: %s", e)
+            self.last_error = f"{cur}: {e}"
+            log.warning("FX fetch failed for %s, using fallback: %s", cur, e)
+            return None
+
+    async def rate(self, currency: str) -> float:
+        cur = (currency or "GBP").upper()[:3]
+        if cur == "GBP":
+            return 1.0
+        hit = self.cache.get(cur)
+        if hit and time.time() - hit[1] < TTL:
+            return hit[0]
+        rate = await self._fetch(cur) if self.live else None
+        if rate is None:
+            rate = FALLBACK_TO_GBP.get(cur)
+            if rate is None:
+                log.warning("Unknown currency %s, treating as GBP", cur)
+                rate = 1.0
+        self.cache[cur] = (rate, time.time())
+        return rate
 
     async def to_gbp(self, amount: float, currency: str) -> float:
-        await self.refresh()
-        rate = self.rates.get(currency.upper())
-        if not rate:
-            log.warning("Unknown currency %s, treating as GBP", currency)
-            rate = 1.0
-        return round(amount / rate, 2)
+        return round(amount * await self.rate(currency), 2)
+
+    def status(self) -> dict:
+        return {"source": "frankfurter" if self.live else "static", "cached_currencies": sorted(self.cache),
+                "last_error": self.last_error}

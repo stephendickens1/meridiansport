@@ -47,27 +47,73 @@ Fetching the GeoJSON is also optional: without it the page loads the same files 
 docker compose up --build
 ```
 
-### Environment
+### Configuration (`.env`)
+
+Copy `.env.example` to `.env`. Real environment variables override the file.
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `SPORTS_DESK_PROVIDER` | `mock` | `mock`, `espn` (real ESPN, allowlisted leagues only) or `hybrid` (ESPN where it has games today, mock for the rest) |
-| `CHAT_PROVIDER` | `mock` | `mock` or `youtube` |
-| `YOUTUBE_API_KEY` / `YOUTUBE_OAUTH_TOKEN`, `YOUTUBE_LIVE_CHAT_ID` | — | needed for `youtube` chat |
-| `FX_LIVE` | `0` | `1` refreshes GBP rates from open.er-api.com every 6h; otherwise it uses the static fallback rates |
-| `SIM_GAME_SECONDS` | `1200` | real seconds a mock game takes from start to finish |
-| `SIM_MIN_LIVE` | `14` | the mock keeps at least this many live or upcoming games |
-| `LEAGUE_SLIDE_SECONDS` / `DEEP_DIVE_SECONDS` | `60` / `60` | slide lengths (Super Chat deep dives are always 90s) |
-| `SPORTS_DESK_DB` | `./sports_desk.db` | database path |
+| `USE_MOCK_DATA` | `true` | `true` uses the simulated world and needs no keys. `false` uses live data from ESPN and TheSportsDB. |
+| `THESPORTSDB_API_KEY` | — | TheSportsDB premium key, used for the V2 bulk live scores and for standings. If blank, live mode uses ESPN only. |
+| `YOUTUBE_API_KEY` | — | YouTube Data API v3 key |
+| `YOUTUBE_LIVE_CHAT_ID` | — | `liveChatId` of the broadcast. When this and the key are both set, the YouTube poller replaces mock chat. |
+| `FX_LIVE` | `1` | Fetches daily GBP rates from Frankfurter. `0` uses the static fallback rates instead. |
+| `SIM_GAME_SECONDS` / `SIM_MIN_LIVE` | `1200` / `14` | Mock only: how long a simulated game lasts, and the minimum number of live or upcoming games. |
+| `LEAGUE_SLIDE_SECONDS` / `DEEP_DIVE_SECONDS` | `60` / `60` | Slide lengths. Super Chat deep dives are always 90s. |
+| `SPORTS_DESK_DB` | `./sports_desk.db` | Database path |
+
+### Live data (`USE_MOCK_DATA=false`)
+
+`backend/providers/live_hybrid.py` decides, league by league, which source to use:
+
+- **ESPN** covers US sports and the major football leagues. At startup and at 04:00 GMT each day it checks which allowlisted leagues have games today, then polls only those: scoreboards every 30s and standings every 15 min. Leagues in their off-season return HTTP 400; these are logged and skipped.
+- **TheSportsDB** covers global football and secondary leagues. A single `GET /api/v2/json/livescore/all` request every 120s returns every live match. Standings refresh in the background, one league at a time, spread over 30 minutes. All requests share a token bucket limited to 1.4 requests/second (at most 84 a minute). An HTTP 429 triggers exponential backoff, and `Retry-After` is respected.
+- **Men's leagues only:** only leagues in the SQLite allowlist with `is_mens_verified = 1` are used. Feed entries from any other league are dropped, and so is anything whose league or team name indicates a women's competition.
+- If ESPN has fixtures for a league but no standings, the TheSportsDB table is used.
+
+### YouTube chat and Super Chats
+
+`backend/chat/youtube_provider.py` polls `liveChatMessages.list` and waits as long as `pollingIntervalMillis` says (never less than 5s) to stay within the daily quota. If the quota runs out it pauses for 10 min. It skips the chat backlog on startup and ignores repeated message ids.
+
+For a Super Chat, `superChatDetails.amountMicros` ÷ 1,000,000 is converted to GBP using that currency's daily rate from Frankfurter (`/latest?from=<CUR>&to=GBP`), which is cached for 24h. The engine then matches the comment against team and player aliases:
+- `!team` / `!player` commands are matched with rapidfuzz.
+- Free text only matches when an alias appears as a whole word.
+
+A match queues the 90s deep dive and adds the amount to `superchat_ledger`.
+
+### Health
+
+`GET /api/health` returns:
+- whether mock data is in use
+- the provider's status: ESPN's last manifest and poll times and request counts, and TheSportsDB's last live-score and standings times, its rate-limit headroom (requests in the last 60s, remaining per minute, 429 count, current backoff) and how many unlisted events it dropped
+- the chat poller's status and the FX cache
+- the scheduler's queues
+- the number of WebSocket clients
+- database counts, including men's-verified leagues
+
+### Audio
+
+`frontend/js/audio.js` generates the soundtrack live with the Web Audio API. It uses no audio files, so there is nothing for Content ID to match. It has three parts:
+- a warm detuned pad (Fmaj7 → Cmaj7 → Am7 → G6) through a 380 Hz low-pass filter, a ping-pong delay and reverb, at a gain of about 0.08
+- a sparse pentatonic FM-bell melody
+- a two-note chime on each slide change, and a brighter one for Super Chats
+
+The `AUDIO ON` / `MUTE` pill in the header toggles it, and the choice is remembered. Browsers only start audio after the first click or key press. For OBS or headless capture add `?autoplay=1`; headless Chromium also needs `--autoplay-policy=no-user-gesture-required`.
+
+### Tests
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt && .venv/bin/python -m pytest -q
+```
 
 The map uses a custom dark radar style on OpenFreeMap vector tiles (`frontend/js/map_style.js`); `?style=<style.json URL>` overrides it and `?style=fallback` draws Natural Earth outlines only.
 If no style loads, the page draws plain dark country outlines from the Natural Earth data.
 
 ## OBS Browser Source
 
-- URL: `http://localhost:8000/`
+- URL: `http://localhost:8000/?autoplay=1`
 - Width **1920**, Height **1080**, FPS **60** (tick "Use custom frame rate")
-- Untick "Shutdown source when not visible" and "Refresh browser when scene becomes active", so the WebSocket stays open
+- Tick "Control audio via OBS" to route the soundtrack. Untick "Shutdown source when not visible" and "Refresh browser when scene becomes active", so the WebSocket stays open
 - Custom CSS: leave empty
 - Headless alternative: `chromium --headless=new --window-size=1920,1080 --autoplay-policy=no-user-gesture-required http://localhost:8000`, captured with FFmpeg (x11grab, or a Puppeteer screencast) and sent to the YouTube RTMP ingest.
 
@@ -138,8 +184,8 @@ curl -s localhost:8000/api/leaderboard
 curl -s -X POST localhost:8000/api/debug/skip
 ```
 
-## Phase 2 notes
+## Notes
 
-- **ESPN** (`backend/providers/espn.py`) only calls ESPN for leagues with `provider='espn'`. On startup and at 04:00 GMT each day it checks each league's `scoreboard?dates=YYYYMMDD` and polls only the leagues with games that day: scoreboards every 30s, standings every 15 min. A failed request is logged and never stops the stream. Rugby, cricket, CFL and many smaller leagues have no ESPN mapping, so use `hybrid` to keep them on mock data.
-- **YouTube** (`backend/chat/providers.py`) reads `liveChatMessages.list`, waits as long as `pollingIntervalMillis` says, skips the backlog on startup, and ignores repeated message ids. `superChatDetails.amountMicros` is converted to GBP through the cached FX table.
+- Rugby, cricket, CFL and many smaller leagues are not covered by ESPN or TheSportsDB's league-ID map. In live mode they appear only if TheSportsDB's live feed names them exactly as the allowlist does. To add a league, add its TheSportsDB `idLeague` to `TSDB_LEAGUE_IDS` in `backend/providers/thesportsdb.py`, and check the existing IDs against your account's league list.
 - **Dossiers** in `seed_data/dossiers.py` are Phase-1 placeholder content. Have an editor check the facts before going live.
+- Tiers are internal scheduler weights only. They stay in SQLite and `scheduler.py` and are never sent to the broadcast page.

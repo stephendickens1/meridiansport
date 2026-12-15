@@ -19,7 +19,7 @@ export function h(tag, attrs = {}, ...kids) {
 }
 
 const SPORT = { soccer: "Soccer", nfl: "NFL", cfl: "CFL", nba: "NBA", mlb: "MLB", nhl: "NHL", rugby: "Rugby", cricket: "Cricket" };
-const REASON = { priority: "Global Rotation", tier4_wildcard: "Tier 4 Wildcard", chat_request: "Viewer Request",
+const REASON = { priority: "Global Rotation", tier4_wildcard: "Wildcard Spotlight", chat_request: "Viewer Request",
   superchat: "Super Chat Request", auto_deep_dive: "Auto Deep Dive", fallback_deep_dive: "Auto Deep Dive" };
 const ord = (n) => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
 const ko = (iso) => (iso || "").slice(11, 16) || "TBD";
@@ -98,12 +98,12 @@ export function renderChrome(slide) {
     status = `Following ${lg.name} • ${region}`;
     title = lg.name;
     l1 = `${active} fixture${active === 1 ? "" : "s"} active across ${region}` + (p.live_count ? ` · ${p.live_count} live` : "");
-    l2 = `Tier ${lg.tier} • ${reason}`;
+    l2 = `${reason} • ${p.live_count ? "Live Coverage" : SPORT[lg.sport] || lg.sport}`;
   } else if (mode === "club") {
     status = `Deep Dive • ${p.team.name}`;
     title = p.team.name;
     l1 = `${p.team.stadium_name} · ${p.league.name}`;
-    l2 = `Tier ${p.league.tier} • ${reason}`;
+    l2 = `${SPORT[p.sport] || p.sport} • ${reason}`;
   } else {
     status = `Deep Dive • ${p.player.name}`;
     title = p.player.name;

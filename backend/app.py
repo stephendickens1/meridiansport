@@ -3,10 +3,12 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional
 
+from . import config  # noqa: F401  (loads .env before anything reads the environment)
 from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -14,10 +16,11 @@ from pydantic import BaseModel, Field
 from .chat import ChatEngine, ChatMessage, EntityMatcher, FXConverter, MockChatProvider, YouTubeAPIProvider
 from .db import Repo
 from .hub import Hub
-from .providers import HybridProvider, MockLiveProvider, make_provider
+from .providers import MockLiveProvider, make_provider
 from .scheduler import Scheduler
 
 logging.basicConfig(level=os.environ.get("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+logging.getLogger("httpx").setLevel(logging.WARNING)   # one line per poll is too noisy for a 24/7 log
 FRONTEND = Path(__file__).resolve().parent.parent / "frontend"
 
 
@@ -29,13 +32,15 @@ async def lifespan(app: FastAPI):
     await provider.start()
     hub = Hub()
     scheduler = Scheduler(repo, provider, hub)
-    engine = ChatEngine(repo, EntityMatcher(teams, players), FXConverter(), scheduler)
-    mock_chat = MockChatProvider(engine.handle)
-    chat = YouTubeAPIProvider(engine.handle) if os.environ.get("CHAT_PROVIDER", "mock") == "youtube" else mock_chat
+    fx = FXConverter()
+    engine = ChatEngine(repo, EntityMatcher(teams, players), fx, scheduler)
+    mock_chat = MockChatProvider(engine.handle)   # REST test endpoints always stay available
+    youtube = YouTubeAPIProvider(engine.handle)
+    chat = youtube if youtube.configured else mock_chat
     await scheduler.start()
     await chat.start()
     app.state.__dict__.update(repo=repo, provider=provider, hub=hub, scheduler=scheduler, engine=engine,
-                              mock_chat=mock_chat, chat=chat)
+                              mock_chat=mock_chat, chat=chat, fx=fx, started_at=time.time())
     yield
     await chat.stop()
     await scheduler.stop()
@@ -82,7 +87,22 @@ async def ws_stream(ws: WebSocket):
 
 @app.get("/api/health")
 async def health():
-    return {"ok": True, "provider": app.state.provider.debug_status()}
+    s = app.state
+    sched = s.scheduler
+    return {
+        "ok": True,
+        "uptime_sec": round(time.time() - s.started_at),
+        "use_mock_data": isinstance(s.provider, MockLiveProvider),
+        "provider": s.provider.debug_status(),
+        "chat": s.chat.status(),
+        "fx": s.fx.status(),
+        "scheduler": {"slide_index": sched.slide_index,
+                      "current": sched.current.slide_type if sched.current else None,
+                      "queue": {"superchat": len(sched.super_queue), "free": len(sched.free_queue)},
+                      "active_leagues": len(s.provider.active_league_ids())},
+        "websocket_clients": len(s.hub.clients),
+        "database": await s.repo.counts(),
+    }
 
 
 @app.get("/api/state")
@@ -113,11 +133,9 @@ async def mock_superchat(body: SuperChatIn):
 
 def _mock_provider() -> MockLiveProvider:
     p = app.state.provider
-    if isinstance(p, HybridProvider):
-        return p.mock
     if isinstance(p, MockLiveProvider):
         return p
-    raise HTTPException(400, "simulate-live requires SPORTS_DESK_PROVIDER=mock or hybrid")
+    raise HTTPException(400, "simulate-live requires USE_MOCK_DATA=true")
 
 
 @app.get("/api/debug/simulate-live")

@@ -37,6 +37,11 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
 .brand { font: 700 22px/1 var(--geo); letter-spacing: -0.01em; color: #fff; }
 .status-line { font: 500 15px/1 var(--body); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 1100px;
   padding-left: 16px; border-left: 1px solid var(--stroke); }
+.audio-pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; cursor: pointer;
+  background: rgba(148, 163, 184, 0.08); border: 1px solid var(--stroke); color: var(--dim); font: 700 10.5px/1 var(--body); letter-spacing: 0.14em; }
+.audio-pill .wave { opacity: 0.25; }
+.audio-pill.on { color: var(--ice); border-color: rgba(186, 230, 253, 0.35); }
+.audio-pill.on .wave { opacity: 1; }
 .clock-time { font: 700 24px/1 var(--geo); color: #fff; font-variant-numeric: tabular-nums; }
 .clock-date { font: 500 15px/1 var(--body); color: var(--muted); }
 

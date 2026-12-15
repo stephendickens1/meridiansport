@@ -1,15 +1,15 @@
-import os
+from backend.config import env_bool
 
 from .base import Fixture, LeagueSnapshot, LiveProvider, StandingRow, TeamContext  # noqa: F401
-from .espn import ESPNProvider, HybridProvider
+from .espn import ESPNProvider  # noqa: F401
+from .live_hybrid import LiveHybridProvider
 from .mock import MockLiveProvider
+from .thesportsdb import TheSportsDBProvider  # noqa: F401
 
 
 def make_provider(leagues: list[dict], teams: list[dict]) -> LiveProvider:
-    """SPORTS_DESK_PROVIDER = mock (default) | espn | hybrid"""
-    kind = os.environ.get("SPORTS_DESK_PROVIDER", "mock").lower()
-    if kind == "espn":
-        return ESPNProvider(leagues, teams)
-    if kind == "hybrid":
-        return HybridProvider(ESPNProvider(leagues, teams), MockLiveProvider(leagues, teams))
-    return MockLiveProvider(leagues, teams)
+    """USE_MOCK_DATA=true (default) -> simulated world; false -> ESPN + TheSportsDB live data."""
+    leagues = [lg for lg in leagues if lg.get("is_mens_verified") == 1]
+    if env_bool("USE_MOCK_DATA", True):
+        return MockLiveProvider(leagues, teams)
+    return LiveHybridProvider(leagues, teams)

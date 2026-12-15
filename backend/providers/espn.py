@@ -27,6 +27,10 @@ STANDINGS_SECONDS = float(os.environ.get("ESPN_STANDINGS_SECONDS", "900"))
 MANIFEST_HOUR_UTC = 4
 
 
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
 def _next_manifest_time(now: datetime) -> datetime:
     t = now.replace(hour=MANIFEST_HOUR_UTC, minute=0, second=0, microsecond=0)
     return t if t > now else t + timedelta(days=1)
@@ -46,6 +50,10 @@ class ESPNProvider(LiveProvider):
         self.client: Optional[httpx.AsyncClient] = None
         self._tasks: list[asyncio.Task] = []
         self.last_error: Optional[str] = None
+        self.last_poll_at: Optional[str] = None
+        self.last_manifest_at: Optional[str] = None
+        self.requests_ok = 0
+        self.requests_failed = 0
 
     async def start(self) -> None:
         self.client = httpx.AsyncClient(timeout=10, headers={"User-Agent": "sports-desk/1.0"})
@@ -79,6 +87,7 @@ class ESPNProvider(LiveProvider):
 
         await asyncio.gather(*(probe(lid, lg) for lid, lg in self.leagues.items()))
         self.manifest = found
+        self.last_manifest_at = _now_iso()
         log.info("ESPN manifest refreshed: %d leagues with games today", len(found))
 
     async def _poll_loop(self) -> None:
@@ -89,6 +98,7 @@ class ESPNProvider(LiveProvider):
                 data = await self._get(SCOREBOARD.format(path=self.leagues[lid]["provider_league_id"]), {"dates": today})
                 if data is not None:
                     self.snapshots.setdefault(lid, LeagueSnapshot(league_id=lid)).fixtures = self._parse_events(lid, data)
+            self.last_poll_at = _now_iso()
             await asyncio.sleep(POLL_SECONDS)
 
     async def _standings_loop(self) -> None:
@@ -104,8 +114,10 @@ class ESPNProvider(LiveProvider):
         try:
             r = await self.client.get(url, params=params)
             r.raise_for_status()
+            self.requests_ok += 1
             return r.json()
         except Exception as e:  # network errors must never crash the stream
+            self.requests_failed += 1
             self.last_error = f"{url}: {e}"
             log.warning("ESPN request failed: %s", self.last_error)
             return None
@@ -190,37 +202,7 @@ class ESPNProvider(LiveProvider):
         return ctx
 
     def debug_status(self) -> dict:
-        return {"provider": self.name, "allowlisted": len(self.leagues), "manifest": sorted(self.manifest),
-                "last_error": self.last_error}
-
-
-class HybridProvider(LiveProvider):
-    """ESPN for leagues ESPN covers today, mock for everything else."""
-    name = "hybrid"
-
-    def __init__(self, espn: ESPNProvider, mock):
-        self.espn, self.mock = espn, mock
-
-    async def start(self) -> None:
-        await self.espn.start()
-        await self.mock.start()
-
-    async def stop(self) -> None:
-        await self.espn.stop()
-        await self.mock.stop()
-
-    def _for(self, lid: int):
-        return self.espn if lid in self.espn.manifest else self.mock
-
-    def active_league_ids(self) -> list[int]:
-        espn = set(self.espn.active_league_ids())
-        return sorted(espn | {l for l in self.mock.active_league_ids() if l not in self.espn.leagues})
-
-    def snapshot(self, league_id: int):
-        return self._for(league_id).snapshot(league_id)
-
-    def team_context(self, team_id, team_name, league_id):
-        return self._for(league_id).team_context(team_id, team_name, league_id)
-
-    def debug_status(self) -> dict:
-        return {"provider": self.name, "espn": self.espn.debug_status(), "mock": self.mock.debug_status()}
+        return {"provider": self.name, "allowlisted": len(self.leagues), "leagues_with_games_today": len(self.manifest),
+                "last_manifest_at": self.last_manifest_at, "last_poll_at": self.last_poll_at,
+                "poll_interval_sec": POLL_SECONDS, "requests_ok": self.requests_ok,
+                "requests_failed": self.requests_failed, "last_error": self.last_error}

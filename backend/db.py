@@ -106,3 +106,12 @@ class Repo:
     async def recent_superchats(self, limit: int = 10) -> list[float]:
         rows = await self._all("SELECT amount_gbp FROM superchat_events ORDER BY id DESC LIMIT ?", (limit,))
         return [round(r["amount_gbp"], 2) for r in reversed(rows)]
+
+    async def counts(self) -> dict:
+        out = {}
+        for table in ("leagues", "teams", "players", "superchat_events", "superchat_ledger"):
+            async with self.conn.execute(f"SELECT COUNT(*) FROM {table}") as cur:
+                out[table] = (await cur.fetchone())[0]
+        async with self.conn.execute("SELECT COUNT(*) FROM leagues WHERE is_mens_verified = 1") as cur:
+            out["mens_verified_leagues"] = (await cur.fetchone())[0]
+        return out

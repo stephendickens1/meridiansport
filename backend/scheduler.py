@@ -152,7 +152,8 @@ class Scheduler:
         top = [r.__dict__ for r in st[:5]]
         bottom = [r.__dict__ for r in st[-3:]] if len(st) > 8 else []
         return {
-            "league": {k: lg[k] for k in ("id", "name", "sport", "tier", "country_codes", "center_lat", "center_lng", "zoom")},
+            # tier is an internal scheduler weight: never sent to the broadcast page
+            "league": {k: lg[k] for k in ("id", "name", "sport", "country_codes", "center_lat", "center_lng", "zoom")},
             "sport": lg["sport"],
             "fixtures": [f.to_dict() for f in snap.fixtures],
             "page_size": FIXTURES_PER_PAGE,
