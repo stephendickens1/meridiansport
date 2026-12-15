@@ -1,6 +1,7 @@
 // MapLibre controller. All GeoJSON sources are created ONCE at boot; every later change uses source.setData().
+import { FALLBACK_STYLE, PALETTE, radarStyle } from "./map_style.js";
+
 const params = new URLSearchParams(location.search);
-const STYLE_URL = params.get("style") || "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json";
 const GEO = {
   admin0: ["/geo/admin0.geojson",
     "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_map_units.geojson"],
@@ -8,13 +9,15 @@ const GEO = {
     "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces.geojson"],
 };
 const EMPTY = { type: "FeatureCollection", features: [] };
-const FALLBACK_STYLE = {
-  version: 8, sources: {}, glyphs: undefined,
-  layers: [{ id: "bg", type: "background", paint: { "background-color": "#0b0f17" } }],
-};
+const STATUS_COLOR = { live: "#22D3EE", final: "#F59E0B", scheduled: "#64748B", target: "#38BDF8" };
+const SOURCES = ["highlight", "arcs", "clubs", "nodes"];
 
 let map, ready = false, pending = null, orbitRaf = null, settleTimer = null;
 let admin0 = EMPTY, admin1 = EMPTY;
+const dbg = (m) => {
+  if (params.get("debug") !== "1") return;
+  const d = document.getElementById("debug"); d.classList.remove("hidden"); d.textContent = `${d.textContent} | ${m}`.slice(-400);
+};
 
 async function fetchJson(urls, timeoutMs = 15000) {
   for (const url of urls) {
@@ -30,49 +33,72 @@ async function fetchJson(urls, timeoutMs = 15000) {
 }
 
 export async function initMap() {
-  const style = (await fetchJson([STYLE_URL], 6000)) || FALLBACK_STYLE;
-  const fallback = style === FALLBACK_STYLE;
+  const choice = params.get("style");
+  const style = choice === "fallback" ? FALLBACK_STYLE : choice ? choice : radarStyle();
   map = new maplibregl.Map({
     container: "map", style, center: [0, 25], zoom: 1.6, interactive: false,
-    attributionControl: { compact: true }, fadeDuration: 0, maxPitch: 70,
-    // ?capture=1 keeps the WebGL buffer readable for headless Chromium / FFmpeg screen capture
-    preserveDrawingBuffer: params.get("capture") === "1",
+    attributionControl: false, fadeDuration: 0, maxPitch: 70,
+    preserveDrawingBuffer: params.get("capture") === "1",   // for headless Chromium / FFmpeg capture
   });
-  const dbg = (m) => { if (params.get("debug") === "1") { const d = document.getElementById("conn"); d.classList.remove("hidden"); d.textContent += ` | ${m}`; } };
-  dbg(`style:${fallback ? "fallback" : "remote"} webgl2:${!!document.createElement("canvas").getContext("webgl2")}`);
-  map.on("error", (e) => { console.warn("map error", e.error || e); dbg(`err:${(e.error && e.error.message) || e}`); });
+  map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
+  map.on("error", (e) => { console.warn("map error", e.error || e); dbg(`err:${e.error?.message || e}`); });
   let lastZ = null;
   map.on("idle", () => { const z = map.getZoom().toFixed(1); if (z !== lastZ) dbg(`idle z=${lastZ = z}`); });
+
   map.on("load", async () => {
     const [a0, a1] = await Promise.all([fetchJson(GEO.admin0), fetchJson(GEO.admin1)]);
     admin0 = a0 || EMPTY; admin1 = a1 || EMPTY;
-    if (fallback && a0) {   // offline/no-style mode: draw country outlines ourselves (once)
+    if (style === FALLBACK_STYLE && a0) {   // offline mode: draw land from Natural Earth (once)
       map.addSource("world", { type: "geojson", data: admin0 });
-      map.addLayer({ id: "world-fill", type: "fill", source: "world", paint: { "fill-color": "#141b28" } });
-      map.addLayer({ id: "world-line", type: "line", source: "world", paint: { "line-color": "#2a3447", "line-width": 0.6 } });
+      map.addLayer({ id: "world-fill", type: "fill", source: "world", paint: { "fill-color": PALETTE.land } });
+      map.addLayer({ id: "world-line", type: "line", source: "world", paint: { "line-color": PALETTE.coast, "line-width": 0.6 } });
     }
-    for (const id of ["highlight", "arcs", "clubs", "stadium"]) map.addSource(id, { type: "geojson", data: EMPTY });
-    map.addLayer({ id: "highlight-fill", type: "fill", source: "highlight",
-      paint: { "fill-color": "#3fa9f5", "fill-opacity": 0.22 } });
-    map.addLayer({ id: "highlight-line", type: "line", source: "highlight",
-      paint: { "line-color": "#7dd3fc", "line-width": 1.6, "line-opacity": 0.85 } });
-    map.addLayer({ id: "arcs-line", type: "line", source: "arcs", layout: { "line-cap": "round" },
-      paint: { "line-color": ["get", "color"], "line-width": 2.5, "line-opacity": 0.75, "line-dasharray": [2, 1.5] } });
-    map.addLayer({ id: "clubs-halo", type: "circle", source: "clubs",
-      paint: { "circle-radius": 11, "circle-color": ["get", "color"], "circle-opacity": 0.25 } });
+    for (const id of SOURCES) map.addSource(id, { type: "geojson", data: EMPTY });
+    const A = PALETTE.accent;
+    map.addLayer({ id: "highlight-fill", type: "fill", source: "highlight", paint: { "fill-color": A, "fill-opacity": 0.16 } });
+    map.addLayer({ id: "highlight-line", type: "line", source: "highlight", paint: { "line-color": A, "line-width": 1.5 } });
+    // luminous career arcs: wide soft glow + crisp core
+    map.addLayer({ id: "arcs-glow", type: "line", source: "arcs", layout: { "line-cap": "round" },
+      paint: { "line-color": A, "line-width": 8, "line-opacity": 0.18, "line-blur": 6 } });
+    map.addLayer({ id: "arcs-core", type: "line", source: "arcs", layout: { "line-cap": "round" },
+      paint: { "line-color": "#E0F2FE", "line-width": 1.6, "line-opacity": 0.9 } });
     map.addLayer({ id: "clubs-dot", type: "circle", source: "clubs",
-      paint: { "circle-radius": 5, "circle-color": "#ffffff", "circle-stroke-color": ["get", "color"], "circle-stroke-width": 2 } });
-    map.addLayer({ id: "stadium-halo", type: "circle", source: "stadium",
-      paint: { "circle-radius": 28, "circle-color": ["get", "color"], "circle-opacity": 0.22, "circle-pitch-alignment": "map" } });
-    map.addLayer({ id: "stadium-dot", type: "circle", source: "stadium",
-      paint: { "circle-radius": 9, "circle-color": ["get", "color"], "circle-stroke-color": "#fff", "circle-stroke-width": 3, "circle-pitch-alignment": "map" } });
+      paint: { "circle-radius": 4, "circle-color": "#fff", "circle-stroke-color": A, "circle-stroke-width": 2 } });
+    map.addLayer({ id: "clubs-label", type: "symbol", source: "clubs",
+      layout: { "text-field": ["get", "label"], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-offset": [0, 1.3], "text-anchor": "top" },
+      paint: { "text-color": "#BAE6FD", "text-halo-color": "#05070C", "text-halo-width": 1.5 } });
+    // radar nodes: pulsing outer ring, mid ring, white core, telemetry label
+    map.addLayer({ id: "nodes-pulse", type: "circle", source: "nodes",
+      paint: { "circle-radius": 14, "circle-opacity": 0, "circle-stroke-color": ["get", "color"],
+        "circle-stroke-width": 1.5, "circle-stroke-opacity": 0.6, "circle-pitch-alignment": "map" } });
+    map.addLayer({ id: "nodes-ring", type: "circle", source: "nodes",
+      paint: { "circle-radius": 8, "circle-color": ["get", "color"], "circle-opacity": 0.22, "circle-blur": 0.4,
+        "circle-stroke-color": ["get", "color"], "circle-stroke-width": 1, "circle-pitch-alignment": "map" } });
+    map.addLayer({ id: "nodes-core", type: "circle", source: "nodes",
+      paint: { "circle-radius": 3.2, "circle-color": "#ffffff", "circle-pitch-alignment": "map" } });
+    map.addLayer({ id: "nodes-label", type: "symbol", source: "nodes",
+      layout: { "text-field": ["get", "label"], "text-font": ["Noto Sans Regular"], "text-size": 12.5,
+        "text-offset": [1.1, 0], "text-anchor": "left", "text-optional": true },
+      paint: { "text-color": "#F8FAFC", "text-halo-color": "rgba(8,11,16,0.9)", "text-halo-width": 2 } });
+    startPulse();
     ready = true;
     if (pending) { const p = pending; pending = null; showSlide(p); }
   });
 }
 
 function set(id, data) { map.getSource(id)?.setData(data); }
+const fc = (features) => ({ type: "FeatureCollection", features });
+const pt = (lng, lat, props) => ({ type: "Feature", properties: props, geometry: { type: "Point", coordinates: [lng, lat] } });
 
+function startPulse() {
+  const step = (t) => {
+    const k = (t % 2000) / 2000;
+    map.setPaintProperty("nodes-pulse", "circle-radius", 8 + k * 18);
+    map.setPaintProperty("nodes-pulse", "circle-stroke-opacity", 0.7 * (1 - k));
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
 function stopOrbit() { if (orbitRaf) cancelAnimationFrame(orbitRaf); orbitRaf = null; }
 function startOrbit(degPerSec = 2.2) {
   stopOrbit();
@@ -86,37 +112,39 @@ function startOrbit(degPerSec = 2.2) {
 }
 
 function regionFeatures(codes) {
-  const want = new Set(codes);
   const feats = [];
-  const a1codes = codes.filter((c) => c.includes("-"));
-  const a0codes = codes.filter((c) => !c.includes("-"));
-  for (const code of a0codes) {
+  for (const code of codes.filter((c) => !c.includes("-"))) {
     let hits = admin0.features.filter((f) => f.properties.GU_A3 === code);
     if (!hits.length) hits = admin0.features.filter((f) => f.properties.ADM0_A3 === code || f.properties.ISO_A3 === code);
     feats.push(...hits);
   }
-  if (a1codes.length) feats.push(...admin1.features.filter((f) => want.has(f.properties.iso_3166_2)));
-  return { type: "FeatureCollection", features: feats };
+  const a1 = new Set(codes.filter((c) => c.includes("-")));
+  if (a1.size) feats.push(...admin1.features.filter((f) => a1.has(f.properties.iso_3166_2)));
+  return fc(feats);
 }
 
-// great-circle interpolation for career arcs
-function gcLine(a, b, n = 64) {
-  const toR = Math.PI / 180, toD = 180 / Math.PI;
-  const [lng1, lat1] = [a[0] * toR, a[1] * toR], [lng2, lat2] = [b[0] * toR, b[1] * toR];
-  const d = 2 * Math.asin(Math.sqrt(Math.sin((lat2 - lat1) / 2) ** 2 + Math.cos(lat1) * Math.cos(lat2) * Math.sin((lng2 - lng1) / 2) ** 2));
-  if (d < 1e-6) return [a, b];
+// curved arc: quadratic Bézier bowed to one side, in lng/lat space
+function curve(a, b, n = 48) {
+  const [x1, y1] = a, [x2, y2] = b;
+  const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, dx = x2 - x1, dy = y2 - y1;
+  const cx = mx - dy * 0.22, cy = my + dx * 0.22;
   const pts = [];
   for (let i = 0; i <= n; i++) {
-    const f = i / n, A = Math.sin((1 - f) * d) / Math.sin(d), B = Math.sin(f * d) / Math.sin(d);
-    const x = A * Math.cos(lat1) * Math.cos(lng1) + B * Math.cos(lat2) * Math.cos(lng2);
-    const y = A * Math.cos(lat1) * Math.sin(lng1) + B * Math.cos(lat2) * Math.sin(lng2);
-    const z = A * Math.sin(lat1) + B * Math.sin(lat2);
-    pts.push([Math.atan2(y, x) * toD, Math.atan2(z, Math.sqrt(x * x + y * y)) * toD]);
+    const t = i / n, u = 1 - t;
+    pts.push([u * u * x1 + 2 * u * t * cx + t * t * x2, u * u * y1 + 2 * u * t * cy + t * t * y2]);
   }
   return pts;
 }
 
-function clear() { for (const id of ["highlight", "arcs", "clubs", "stadium"]) set(id, EMPTY); }
+function clear() { for (const id of SOURCES) set(id, EMPTY); }
+
+export function updateNodes(slide) {
+  if (!ready || slide.slide_type !== "league") return;
+  set("nodes", fc((slide.payload.nodes || []).map((n) =>
+    pt(n.lng, n.lat, { color: STATUS_COLOR[n.status] || STATUS_COLOR.scheduled, label: n.label }))));
+}
+
+function liveTag(f) { return f ? (f.status === "scheduled" ? "KO " + (f.kickoff_utc || "").slice(11, 16) : f.clock) : ""; }
 
 export function showSlide(slide) {
   if (!ready) { pending = slide; return; }
@@ -127,31 +155,29 @@ export function showSlide(slide) {
   if (slide.slide_type === "league") {
     const lg = p.league;
     set("highlight", regionFeatures(lg.country_codes));
+    updateNodes(slide);
     map.flyTo({ center: [lg.center_lng, lg.center_lat], zoom: lg.zoom, pitch: 0, bearing: 0, duration: 4500, essential: true });
   } else if (slide.slide_type === "team_deep_dive") {
-    const t = p.team, color = t.primary_color === "#FFFFFF" ? (t.secondary_color || "#3fa9f5") : t.primary_color;
-    set("stadium", { type: "FeatureCollection", features: [{ type: "Feature", properties: { color },
-      geometry: { type: "Point", coordinates: [t.stadium_lng, t.stadium_lat] } }] });
+    const t = p.team, f = p.live_fixture || p.next_fixture;
+    const tag = liveTag(f);
+    set("nodes", fc([pt(t.stadium_lng, t.stadium_lat, { color: f?.status === "live" ? STATUS_COLOR.live : STATUS_COLOR.target,
+      label: `${t.stadium_name}${tag ? " • " + tag : ""}` })]));
     map.flyTo({ center: [t.stadium_lng, t.stadium_lat], zoom: 15.5, pitch: 60, bearing: -20, duration: 6000, essential: true });
     map.once("moveend", () => startOrbit());
   } else if (slide.slide_type === "player_deep_dive") {
-    const color = p.team_color || "#3fa9f5";
     const clubs = p.player.career_clubs || [];
     const arcs = [];
     for (let i = 1; i < clubs.length; i++) {
-      arcs.push({ type: "Feature", properties: { color },
-        geometry: { type: "LineString", coordinates: gcLine([clubs[i - 1].lng, clubs[i - 1].lat], [clubs[i].lng, clubs[i].lat]) } });
+      arcs.push({ type: "Feature", properties: {},
+        geometry: { type: "LineString", coordinates: curve([clubs[i - 1].lng, clubs[i - 1].lat], [clubs[i].lng, clubs[i].lat]) } });
     }
-    set("arcs", { type: "FeatureCollection", features: arcs });
-    set("clubs", { type: "FeatureCollection", features: clubs.map((c) => ({ type: "Feature", properties: { color },
-      geometry: { type: "Point", coordinates: [c.lng, c.lat] } })) });
-    set("stadium", { type: "FeatureCollection", features: [{ type: "Feature", properties: { color },
-      geometry: { type: "Point", coordinates: [p.map.lng, p.map.lat] } }] });
-    // Show the whole career first, then settle on the current / best-known club.
+    set("arcs", fc(arcs));
+    set("clubs", fc(clubs.map((c) => pt(c.lng, c.lat, { label: `${c.name} ${c.from}` }))));
+    set("nodes", fc([pt(p.map.lng, p.map.lat, { color: STATUS_COLOR.target, label: p.current_team || p.best_known_for || "" })]));
     if (clubs.length > 1) {
       const b = new maplibregl.LngLatBounds();
       clubs.forEach((c) => b.extend([c.lng, c.lat]));
-      map.fitBounds(b, { padding: 140, pitch: 0, bearing: 0, duration: 3500, maxZoom: 6 });
+      map.fitBounds(b, { padding: 180, pitch: 0, bearing: 0, duration: 3500, maxZoom: 6 });
       settleTimer = setTimeout(() => {
         map.flyTo({ center: [p.map.lng, p.map.lat], zoom: p.map.zoom, pitch: p.map.pitch, bearing: 0, duration: 6000, essential: true });
         map.once("moveend", () => startOrbit(1.5));
@@ -161,4 +187,21 @@ export function showSlide(slide) {
       map.once("moveend", () => startOrbit(1.5));
     }
   }
+}
+
+const SHORT_NAMES = { "United States of America": "United States", "Bosnia and Herz.": "Bosnia", "Dem. Rep. Congo": "DR Congo",
+  "Central African Rep.": "CAR", "Dominican Rep.": "Dominican Republic", "Fr. Polynesia": "Tahiti" };
+
+// Human-readable region for a league's codes, from Natural Earth names ("England", "Spain +6").
+export function regionName(codes) {
+  const names = [];
+  for (const c of codes) {
+    const f = c.includes("-")
+      ? admin1.features.find((x) => x.properties.iso_3166_2 === c)
+      : admin0.features.find((x) => x.properties.GU_A3 === c) || admin0.features.find((x) => x.properties.ADM0_A3 === c);
+    const n = f ? (f.properties.NAME || f.properties.name || c) : c;
+    names.push(SHORT_NAMES[n] || n);
+  }
+  if (!names.length) return "Global";
+  return names.length > 2 ? `${names[0]} +${names.length - 1}` : names.join(" & ");
 }

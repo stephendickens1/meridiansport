@@ -7,4 +7,5 @@ BASE="https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geoj
 mkdir -p "$DIR"
 curl -fL --retry 3 -o "$DIR/admin0.geojson" "$BASE/ne_50m_admin_0_map_units.geojson"
 curl -fL --retry 3 -o "$DIR/admin1.geojson" "$BASE/ne_50m_admin_1_states_provinces.geojson"
-ls -lh "$DIR"
+
+python3 "$(dirname "$0")/patch_gibraltar.py"

@@ -15,6 +15,7 @@ import asyncio
 import itertools
 import logging
 import math
+import zlib
 import os
 from collections import deque
 from dataclasses import dataclass, field
@@ -87,6 +88,7 @@ class Scheduler:
         self._teams: list[dict] = []
         self._players: list[dict] = []
         self._dive_log: deque[tuple[str, int]] = deque(maxlen=20)
+        self._tele_hist: deque = deque(maxlen=24)
 
     async def start(self) -> None:
         self.leagues = {lg["id"]: lg for lg in await self.repo.leagues()}
@@ -158,6 +160,58 @@ class Scheduler:
             "standings_top": top,
             "standings_bottom": bottom,
             "live_count": len(snap.live),
+            "nodes": self._fixture_nodes(lg, snap),
+        }
+
+    def _fixture_nodes(self, lg: dict, snap: LeagueSnapshot) -> list[dict]:
+        """Radar node per fixture: seeded stadium coords, else a stable pseudo-position near the league centre."""
+        teams = {t["id"]: t for t in self._teams}
+        spread = 18 / 2 ** max(lg["zoom"] - 2, 0)
+        out = []
+        for f in snap.fixtures[:18]:
+            t = teams.get(f.home_team_id) if f.home_team_id else None
+            if t and t["stadium_lat"] is not None:
+                lat, lng, place = t["stadium_lat"], t["stadium_lng"], t["stadium_name"]
+            else:
+                h = zlib.crc32(f.home.encode())
+                lat = lg["center_lat"] + ((h & 0xFFFF) / 0xFFFF - 0.5) * spread
+                lng = lg["center_lng"] + (((h >> 16) & 0xFFFF) / 0xFFFF - 0.5) * spread * 1.4
+                place = f.home
+            tag = f.clock if f.status != "scheduled" else "KO " + f.kickoff_utc[11:16]
+            out.append({"lat": lat, "lng": lng, "status": f.status, "label": f"{place} • {tag}"})
+        return out
+
+    async def telemetry(self) -> dict:
+        by_sport: dict[str, int] = {}
+        active, countries, busiest = 0, set(), (0, None)
+        for lid in self.provider.active_league_ids():
+            lg = self.leagues.get(lid)
+            snap = self.provider.snapshot(lid)
+            if not lg or not snap:
+                continue
+            n = len(snap.live)
+            if n:
+                active += 1
+                countries.update(c.split("-")[0] for c in lg["country_codes"])
+                by_sport[lg["sport"]] = by_sport.get(lg["sport"], 0) + n
+                if n > busiest[0]:
+                    busiest = (n, lg["name"])
+        total = sum(by_sport.values())
+        queue = list(self.super_queue) + list(self.free_queue)
+        now = datetime.now(timezone.utc)
+        if not self._tele_hist or (now - self._tele_hist[-1][0]).total_seconds() >= 5:
+            self._tele_hist.append((now, total, active, len(queue)))
+        lb = await self.repo.leaderboard(5)
+        recent = await self.repo.recent_superchats(10)
+        return {
+            "live_total": total, "live_by_sport": dict(sorted(by_sport.items(), key=lambda kv: -kv[1])),
+            "active_leagues": active, "countries": len(countries),
+            "busiest": {"league": busiest[1], "live": busiest[0]} if busiest[1] else None,
+            "top_superchat": lb[0] if lb else None, "recent_superchats": recent,
+            "queue_len": len(queue), "queue_next": queue[0].display_name if queue else None,
+            "slide_remaining": max(0, round((self.current.ends_at - now).total_seconds())) if self.current else 0,
+            "hist_live": [h[1] for h in self._tele_hist], "hist_active": [h[2] for h in self._tele_hist],
+            "hist_queue": [h[3] for h in self._tele_hist],
         }
 
     async def _deep_dive(self, req: Request, duration: float) -> Optional[SlideState]:
@@ -285,7 +339,8 @@ class Scheduler:
                 if "superchat" in p:
                     fresh["superchat"] = p["superchat"]
                 c.payload = fresh
-        await self.hub.broadcast({"type": "slide_update", "slide_id": c.slide_id, "payload": c.payload})
+        await self.hub.broadcast({"type": "slide_update", "slide_id": c.slide_id, "payload": c.payload,
+                                  "telemetry": await self.telemetry(), "leaderboard": await self.repo.leaderboard(5)})
 
     async def broadcast_slide(self) -> None:
         await self.hub.broadcast(await self.state_message())
@@ -293,7 +348,8 @@ class Scheduler:
     async def state_message(self) -> dict:
         return {"type": "slide", "server_now_utc": _iso(datetime.now(timezone.utc)),
                 "slide": self.current.to_dict() if self.current else None,
-                "banner": self.banner, "leaderboard": await self.repo.leaderboard(5)}
+                "banner": self.banner, "leaderboard": await self.repo.leaderboard(5),
+                "telemetry": await self.telemetry()}
 
     # ----------------------------------------------------------- chat inputs
     def enqueue_free(self, req: Request) -> dict[str, Any]:

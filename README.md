@@ -60,7 +60,7 @@ docker compose up --build
 | `LEAGUE_SLIDE_SECONDS` / `DEEP_DIVE_SECONDS` | `60` / `60` | slide lengths (Super Chat deep dives are always 90s) |
 | `SPORTS_DESK_DB` | `./sports_desk.db` | database path |
 
-The map uses CARTO's free Dark Matter vector style. To use another style, add `?style=<style.json URL>` to the page URL.
+The map uses a custom dark radar style on OpenFreeMap vector tiles (`frontend/js/map_style.js`); `?style=<style.json URL>` overrides it and `?style=fallback` draws Natural Earth outlines only.
 If no style loads, the page draws plain dark country outlines from the Natural Earth data.
 
 ## OBS Browser Source

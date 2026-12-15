@@ -1,16 +1,23 @@
 import { ballFor } from "./balls.js";
-import { mapCaption, renderLeaderboard, renderSlide, showBanner } from "./hud.js";
-import { initMap, showSlide } from "./map.js";
+import { renderSlide, renderTelemetry, setLeaderboard, showBanner } from "./hud.js";
+import { initMap, showSlide, updateNodes } from "./map.js";
 
 const state = { slide: null, offsetMs: 0, sport: null };
+const $ = (id) => document.getElementById(id);
+
+// ---------------------------------------------------------- British clock (GMT/BST)
+const fmtTime = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+const fmtDate = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", weekday: "long", day: "numeric", month: "long" });
+const fmtZone = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", timeZoneName: "short" });
+function tickClock() {
+  const now = new Date(Date.now() + state.offsetMs);
+  const zone = fmtZone.formatToParts(now).find((p) => p.type === "timeZoneName")?.value === "BST" ? "BST" : "GMT";
+  $("clock-time").textContent = fmtTime.format(now);
+  $("clock-date").textContent = `${fmtDate.format(now).replace(",", "")} ${zone}`;
+}
 
 // ---------------------------------------------------------- progress bar
-const fill = document.getElementById("progress-fill");
-const ball = document.getElementById("progress-ball");
-const label = document.getElementById("progress-label");
-const bar = document.getElementById("progress");
-const TRACK_LEFT = 40, TRACK_WIDTH = 1920 - 80;
-
+const track = $("progress-track"), fill = $("progress-fill"), ball = $("progress-ball"), label = $("progress-label"), bar = $("progress");
 function tick() {
   const s = state.slide;
   if (s) {
@@ -18,51 +25,47 @@ function tick() {
     const now = Date.now() + state.offsetMs;
     const frac = Math.min(1, Math.max(0, (now - start) / Math.max(1, end - start)));
     fill.style.width = `${frac * 100}%`;
-    const elapsed = (now - start) / 1000;
-    ball.style.transform = `translateX(${frac * TRACK_WIDTH}px) rotate(${elapsed * 240}deg)`;
-    const remain = Math.max(0, Math.ceil((end - now) / 1000));
-    label.textContent = `${s.slide_type.replace(/_/g, " ")} · ${remain}s`;
+    ball.style.transform = `translateX(${frac * track.clientWidth}px) rotate(${((now - start) / 1000) * 240}deg)`;
+    label.textContent = `${Math.max(0, Math.ceil((end - now) / 1000))}s`;
   }
   requestAnimationFrame(tick);
 }
-
 function setSport(sport) {
   if (sport === state.sport) return;
   state.sport = sport;
   ball.innerHTML = ballFor(sport); // static trusted SVG
 }
 
-// ---------------------------------------------------------------- socket
+// ---------------------------------------------------------- socket
 function applySlide(slide) {
   const isNew = !state.slide || state.slide.slide_id !== slide.slide_id;
   state.slide = slide;
   setSport(slide.payload.sport || slide.payload.league?.sport);
   bar.classList.toggle("superchat", !!slide.payload.superchat);
-  if (isNew) {
-    if (slide.payload.superchat) showBanner(null);
-    renderSlide(slide);
-    showSlide(slide);
-    mapCaption(slide);
-  }
+  if (slide.payload.superchat && isNew) showBanner(null);
+  renderSlide(slide);
+  if (isNew) showSlide(slide);
 }
 
 function connect() {
   const ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/ws/stream`);
-  const conn = document.getElementById("conn");
   let ping;
-  ws.onopen = () => { conn.classList.add("hidden"); ping = setInterval(() => ws.readyState === 1 && ws.send("ping"), 20000); };
+  ws.onopen = () => { ping = setInterval(() => ws.readyState === 1 && ws.send("ping"), 20000); };
   ws.onmessage = (ev) => {
     const msg = JSON.parse(ev.data);
     if (msg.server_now_utc) state.offsetMs = Date.parse(msg.server_now_utc) - Date.now();
+    if (msg.leaderboard) setLeaderboard(msg.leaderboard);
+    if (msg.telemetry) renderTelemetry(msg.telemetry);
     switch (msg.type) {
       case "slide":
         if (msg.slide) applySlide(msg.slide);
-        renderLeaderboard(msg.leaderboard);
+        if (msg.banner && !msg.slide?.payload?.superchat) showBanner(msg.banner, "incoming");
         break;
       case "slide_update":
         if (state.slide && msg.slide_id === state.slide.slide_id) {
           state.slide = { ...state.slide, payload: msg.payload };
-          renderSlide(state.slide, true);
+          renderSlide(state.slide);
+          updateNodes(state.slide);
         }
         break;
       case "superchat_incoming":
@@ -74,10 +77,11 @@ function connect() {
         break;
     }
   };
-  ws.onclose = () => { clearInterval(ping); conn.classList.remove("hidden"); setTimeout(connect, 2000); };
+  ws.onclose = () => { clearInterval(ping); $("status-line").textContent = "Reconnecting to stream engine…"; setTimeout(connect, 2000); };
 }
 
 initMap();
-renderLeaderboard([]);
+tickClock();
+setInterval(tickClock, 1000);
 connect();
 requestAnimationFrame(tick);

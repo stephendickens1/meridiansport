@@ -2,35 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>SPORTS_DESK</title>
+  <title>Meridian Sport</title>
   <meta name="viewport" content="width=1920, height=1080">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-  <link href="/css/hud.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
 </head>
 <body>
   <div id="stage">
-    <div id="map"></div>
-    <div id="map-vignette"></div>
-    <div id="map-caption"></div>
+    <!-- full-width broadcast header -->
+    <header id="topbar">
+      <div class="tb-left">
+        <span class="live-pill"><i></i>LIVE</span>
+        <span class="brand">Meridian Sport</span>
+        <span id="status-line" class="status-line">Starting up…</span>
+      </div>
+      <div class="tb-right">
+        <span id="clock-time" class="clock-time">--:--</span>
+        <span id="clock-date" class="clock-date"></span>
+      </div>
+    </header>
 
-    <section id="hud">
-      <div id="hud-content"></div>
-      <aside id="leaderboard">
-        <div class="lb-title">Top Super Chat Clubs</div>
-        <ol id="lb-rows"></ol>
+    <main id="grid">
+      <!-- left 65%: tactical map -->
+      <section id="map-pane" class="pane">
+        <div id="map"></div>
+
+        <div id="glass" class="glass">
+          <div class="modes">
+            <span class="mode" data-mode="league">LEAGUE</span>
+            <span class="mode" data-mode="club">CLUB</span>
+            <span class="mode" data-mode="player">PLAYER</span>
+          </div>
+          <div id="glass-title" class="glass-title">—</div>
+          <div id="glass-line1" class="glass-line"></div>
+          <div id="glass-line2" class="glass-line muted"></div>
+          <div class="legend">
+            <span><i class="dot live"></i>Live</span>
+            <span><i class="dot final"></i>Final</span>
+            <span><i class="dash"></i>Upcoming</span>
+          </div>
+          <div class="hint">Type <b>!team [club]</b> or <b>!player [name]</b> in chat to jump</div>
+        </div>
+
+        <div id="banner" class="glass banner hidden"></div>
+
+        <div id="progress" class="glass">
+          <div class="pr-row">
+            <div id="progress-track"><div id="progress-fill"></div><div id="progress-ball"></div></div>
+            <span id="progress-label">0s</span>
+          </div>
+          <div id="ticker" class="ticker"></div>
+        </div>
+      </section>
+
+      <!-- right 35%: telemetry sidebar -->
+      <aside id="side" class="pane">
+        <div class="kpis">
+          <div class="kpi" id="kpi-live"><div class="k-title">Live matches</div><div class="k-row"><b class="k-val">0</b><span class="k-chart"></span></div><div class="k-sub"></div></div>
+          <div class="kpi" id="kpi-leagues"><div class="k-title">Active leagues</div><div class="k-row"><b class="k-val">0</b><span class="k-chart"></span></div><div class="k-sub"></div></div>
+          <div class="kpi" id="kpi-sc"><div class="k-title">Top Super Chat</div><div class="k-row"><b class="k-val">£0</b><span class="k-chart"></span></div><div class="k-sub"></div></div>
+          <div class="kpi" id="kpi-queue"><div class="k-title">Deep dive queue</div><div class="k-row"><b class="k-val">0</b><span class="k-chart"></span></div><div class="k-sub"></div></div>
+        </div>
+
+        <section class="block" id="featured-block">
+          <div class="block-h"><span id="featured-title">Live &amp; Latest</span><span id="featured-meta" class="muted"></span></div>
+          <div id="featured"></div>
+          <div id="tags" class="tags"></div>
+        </section>
+
+        <section class="block" id="bottom-block">
+          <div class="block-h"><span id="bottom-title">Standings</span><span id="bottom-meta" class="muted"></span></div>
+          <div id="bottom"></div>
+        </section>
       </aside>
-      <div id="banner" class="hidden"></div>
-    </section>
+    </main>
 
-    <footer id="progress">
-      <div id="progress-track"><div id="progress-fill"></div></div>
-      <div id="progress-ball"></div>
-      <div id="progress-label"></div>
-    </footer>
-
-    <div id="conn" class="hidden">Reconnecting…</div>
+    <div id="debug" class="hidden"></div>
   </div>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>

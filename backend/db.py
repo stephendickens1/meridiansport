@@ -102,3 +102,7 @@ class Repo:
                FROM superchat_ledger l JOIN teams t ON t.id = l.team_id
                ORDER BY l.total_amount_gbp DESC, l.superchat_count DESC, l.last_triggered_at ASC LIMIT ?""", (limit,))
         return [dict(r, rank=i + 1, total_amount_gbp=round(r["total_amount_gbp"], 2)) for i, r in enumerate(rows)]
+
+    async def recent_superchats(self, limit: int = 10) -> list[float]:
+        rows = await self._all("SELECT amount_gbp FROM superchat_events ORDER BY id DESC LIMIT ?", (limit,))
+        return [round(r["amount_gbp"], 2) for r in reversed(rows)]
