@@ -12,7 +12,8 @@ CREATE TABLE IF NOT EXISTS leagues (
     center_lng          REAL    NOT NULL,
     zoom                REAL    NOT NULL DEFAULT 4,
     provider            TEXT    NOT NULL DEFAULT 'mock',  -- mock | espn
-    provider_league_id  TEXT,                              -- e.g. soccer/eng.1
+    provider_league_id  TEXT,                              -- ESPN path, e.g. soccer/eng.1
+    tsdb_league_id      TEXT,                              -- TheSportsDB idLeague (verified men's competition)
     is_mens_verified    INTEGER NOT NULL DEFAULT 1 CHECK (is_mens_verified = 1)
 );
 

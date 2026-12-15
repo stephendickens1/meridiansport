@@ -6,8 +6,8 @@ Super Chat leaderboard all work with no API keys. Real ESPN data and YouTube cha
 
 ```
 ├── schema.sql              SQLite schema
-├── seed.py                 seeds 200 men's leagues, 30 team dossiers, 15 players
-├── seed_data/              league allowlist + dossiers
+├── seed.py                 seeds 200 men's leagues, 150 club dossiers, 100 players
+├── seed_data/              leagues.json, teams.json, players.json
 ├── backend/
 │   ├── app.py              FastAPI app, REST + /ws/stream
 │   ├── scheduler.py        priority-decay slide scheduler
@@ -187,5 +187,22 @@ curl -s -X POST localhost:8000/api/debug/skip
 ## Notes
 
 - Rugby, cricket, CFL and many smaller leagues are not covered by ESPN or TheSportsDB's league-ID map. In live mode they appear only if TheSportsDB's live feed names them exactly as the allowlist does. To add a league, add its TheSportsDB `idLeague` to `TSDB_LEAGUE_IDS` in `backend/providers/thesportsdb.py`, and check the existing IDs against your account's league list.
-- **Dossiers** in `seed_data/dossiers.py` are Phase-1 placeholder content. Have an editor check the facts before going live.
+- **Dossiers** live in `seed_data/teams.json` (150 clubs) and `seed_data/players.json` (100 players). The original 30 clubs and 15 players keep their hand-written text; every other entry is built from Wikidata and Wikipedia.
+- **Reactive music:** the generative score follows the stream. Tempo glides from 68 BPM when quiet to 92 BPM with many live games, deep dives or recent Super Chats. It rotates between four warm chord progressions every 4–8 bars, and the pad's low-pass breathes between 280 and 520 Hz with a slow stereo drift. The bell melody goes from sparse single notes to syncopated pentatonic phrases as activity rises, and a soft sub-bass pulse comes in when things are busy. A Super Chat swells the filter to about 750 Hz and plays a rising arpeggio.
+- **Map whooshes:** every camera move plays a procedural air-sweep scaled by the distance travelled: a short hop (<500 km), a regional leap (500–3,000 km), or a long intercontinental leap (>3,000 km) with a sub-bass drop. The filter Q, centre frequency and envelope vary slightly each time, and the `AUDIO ON` / `MUTE` pill controls it.
+
+## Rebuilding league IDs and dossiers
+
+```bash
+.venv/bin/python scripts/build_dossiers.py all
+```
+
+```bash
+.venv/bin/python seed.py --reset
+```
+
+- `leagues`: looks up every `tsdb_league_id` in `seed_data/leagues.json` with TheSportsDB and keeps it only if the league is a men's competition in the right sport with a matching name. It then searches TheSportsDB by country and sport for the leagues that have no ID yet, ignoring women's competitions and cups. Without `THESPORTSDB_API_KEY` it uses the public test key `123`, which returns at most 5 leagues per search, so some leagues can only be found with a premium key.
+- `dossiers`: looks up each title in `scripts/dossier_targets.py` on Wikipedia and Wikidata. It takes the current venue and its coordinates, club colours, aliases, title-winning seasons, playing career and awards from Wikidata, and two sentences of summary from Wikipedia.
+- Discrepancies are added to `dossier_audit.log`. These include original dossiers whose coordinates were corrected, honours compared with Wikidata's title seasons, 2024+ titles the text doesn't mention, and club-history differences.
+- Responses are cached in `.cache/dossiers/`. Wikipedia text is CC BY-SA 4.0, so credit "Wikipedia" on stream (each entry has a `source` field). Title counts come from Wikidata's season data, which can be incomplete, so have an editor review `dossier_audit.log` before going live.
 - Tiers are internal scheduler weights only. They stay in SQLite and `scheduler.py` and are never sent to the broadcast page.

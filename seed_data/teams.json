@@ -1,0 +1,4483 @@
+[
+ {
+  "league": "Premier League",
+  "name": "Arsenal",
+  "short_code": "ARS",
+  "aliases": [
+   "arsenal",
+   "the gunners",
+   "gunners",
+   "afc",
+   "gooners"
+  ],
+  "primary_color": "#EF0107",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Emirates Stadium",
+  "stadium_lat": 51.5549,
+  "stadium_lng": -0.1084,
+  "history_summary": "Founded in 1886 by workers at the Royal Arsenal in Woolwich, the club moved to Highbury in 1913 and to the Emirates in 2006. Known for elegant football under Arsène Wenger, who became the longest-serving manager in club history.",
+  "key_achievements": [
+   "13 English league titles",
+   "14 FA Cups (record)",
+   "Unbeaten 2003–04 league season"
+  ],
+  "best_moments": [
+   "The 'Invincibles' complete 38 games unbeaten (2004)",
+   "Michael Thomas wins the title at Anfield in the final minute (1989)",
+   "Double winners at Old Trafford (2002)"
+  ],
+  "wikidata": "Q9617"
+ },
+ {
+  "league": "Premier League",
+  "name": "Liverpool",
+  "short_code": "LIV",
+  "aliases": [
+   "liverpool",
+   "lfc",
+   "the reds",
+   "reds",
+   "pool"
+  ],
+  "primary_color": "#C8102E",
+  "secondary_color": "#00B2A9",
+  "stadium_name": "Anfield",
+  "stadium_lat": 53.4308,
+  "stadium_lng": -2.9608,
+  "history_summary": "Formed in 1892 after a dispute at Anfield, Liverpool became a European powerhouse under Bill Shankly and Bob Paisley, and returned to the summit of English football in the Jürgen Klopp era.",
+  "key_achievements": [
+   "20 English league titles",
+   "6 European Cups / Champions Leagues",
+   "FIFA Club World Cup 2019"
+  ],
+  "best_moments": [
+   "Comeback from 3–0 down vs AC Milan in Istanbul (2005)",
+   "4–0 vs Barcelona to reach the final (2019)",
+   "First Premier League title (2020)"
+  ],
+  "wikidata": "Q1130849"
+ },
+ {
+  "league": "Premier League",
+  "name": "Manchester United",
+  "short_code": "MUN",
+  "aliases": [
+   "manchester united",
+   "man united",
+   "man utd",
+   "united",
+   "mufc",
+   "red devils"
+  ],
+  "primary_color": "#DA291C",
+  "secondary_color": "#FBE122",
+  "stadium_name": "Old Trafford",
+  "stadium_lat": 53.4631,
+  "stadium_lng": -2.2913,
+  "history_summary": "Founded as Newton Heath in 1878, United rebuilt after the 1958 Munich air disaster to become European champions in 1968 and dominated the Premier League era under Sir Alex Ferguson.",
+  "key_achievements": [
+   "20 English league titles",
+   "3 European Cups / Champions Leagues",
+   "Treble winners 1998–99"
+  ],
+  "best_moments": [
+   "Two stoppage-time goals win the Champions League in Barcelona (1999)",
+   "Busby Babes' successors lift the European Cup at Wembley (1968)",
+   "Champions League final win in Moscow (2008)"
+  ],
+  "wikidata": "Q18656"
+ },
+ {
+  "league": "Premier League",
+  "name": "Manchester City",
+  "short_code": "MCI",
+  "aliases": [
+   "manchester city",
+   "man city",
+   "city",
+   "mcfc",
+   "citizens",
+   "cityzens"
+  ],
+  "primary_color": "#6CABDD",
+  "secondary_color": "#1C2C5B",
+  "stadium_name": "Etihad Stadium",
+  "stadium_lat": 53.4831,
+  "stadium_lng": -2.2004,
+  "history_summary": "Founded as St. Mark's (West Gorton) in 1880, City enjoyed a golden era in the late 1960s and became the dominant English side of the 2010s and 2020s under Pep Guardiola.",
+  "key_achievements": [
+   "10 English league titles",
+   "UEFA Champions League 2023",
+   "Treble winners 2022–23"
+  ],
+  "best_moments": [
+   "Agüero's 93:20 title winner vs QPR (2012)",
+   "100-point 'Centurions' season (2018)",
+   "Rodri's winner in the Istanbul final (2023)"
+  ],
+  "wikidata": "Q50602"
+ },
+ {
+  "league": "La Liga",
+  "name": "Real Madrid",
+  "short_code": "RMA",
+  "aliases": [
+   "real madrid",
+   "madrid",
+   "real",
+   "los blancos",
+   "rmcf"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#FEBE10",
+  "stadium_name": "Santiago Bernabéu",
+  "stadium_lat": 40.4531,
+  "stadium_lng": -3.6883,
+  "history_summary": "Founded in 1902, Real Madrid won the first five European Cups and have remained the competition's most decorated club, with a reputation for improbable comebacks.",
+  "key_achievements": [
+   "15 European Cups / Champions Leagues (record)",
+   "36 La Liga titles",
+   "Five straight European Cups (1956–60)"
+  ],
+  "best_moments": [
+   "7–3 vs Eintracht Frankfurt at Hampden Park (1960)",
+   "Ramos' 92:48 equaliser in Lisbon (2014)",
+   "Three consecutive Champions Leagues (2016–18)"
+  ],
+  "wikidata": "Q8682"
+ },
+ {
+  "league": "La Liga",
+  "name": "Barcelona",
+  "short_code": "BAR",
+  "aliases": [
+   "barcelona",
+   "barca",
+   "barça",
+   "fc barcelona",
+   "blaugrana",
+   "fcb"
+  ],
+  "primary_color": "#A50044",
+  "secondary_color": "#004D98",
+  "stadium_name": "Spotify Camp Nou",
+  "stadium_lat": 41.3809,
+  "stadium_lng": 2.1228,
+  "history_summary": "Founded in 1899 by Joan Gamper, Barça became a symbol of Catalan identity and a pioneer of positional football through Johan Cruyff and Pep Guardiola.",
+  "key_achievements": [
+   "5 European Cups / Champions Leagues",
+   "28 La Liga titles",
+   "Sextuple winners 2009"
+  ],
+  "best_moments": [
+   "Koeman's Wembley free kick for a first European Cup (1992)",
+   "Guardiola's sextuple (2009)",
+   "Wembley masterclass vs Manchester United (2011)"
+  ],
+  "wikidata": "Q7156"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "Bayern Munich",
+  "short_code": "FCB",
+  "aliases": [
+   "bayern munich",
+   "bayern",
+   "fc bayern",
+   "bayern münchen",
+   "die roten"
+  ],
+  "primary_color": "#DC052D",
+  "secondary_color": "#0066B2",
+  "stadium_name": "Allianz Arena",
+  "stadium_lat": 48.2188,
+  "stadium_lng": 11.6247,
+  "history_summary": "Founded in 1900, Bayern rose through the 1970s with Beckenbauer, Müller and Maier and became Germany's record champions.",
+  "key_achievements": [
+   "34 German championships",
+   "6 European Cups / Champions Leagues",
+   "Two trebles (2013, 2020)"
+  ],
+  "best_moments": [
+   "Three straight European Cups (1974–76)",
+   "Robben's late winner at Wembley (2013)",
+   "8–2 vs Barcelona in Lisbon (2020)"
+  ],
+  "wikidata": "Q15789"
+ },
+ {
+  "league": "Serie A",
+  "name": "Juventus",
+  "short_code": "JUV",
+  "aliases": [
+   "juventus",
+   "juve",
+   "the old lady",
+   "bianconeri"
+  ],
+  "primary_color": "#000000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Allianz Stadium",
+  "stadium_lat": 45.1096,
+  "stadium_lng": 7.6413,
+  "history_summary": "Founded in 1897 by Turin students, Juventus have been Italy's most successful club, including nine straight Scudetti from 2012 to 2020.",
+  "key_achievements": [
+   "36 Serie A titles (record)",
+   "2 European Cups / Champions Leagues",
+   "Nine consecutive league titles (2012–20)"
+  ],
+  "best_moments": [
+   "Champions League win in Rome (1996)",
+   "Unbeaten 2011–12 league season",
+   "First Scudetto at the new stadium (2012)"
+  ],
+  "wikidata": "Q1422"
+ },
+ {
+  "league": "Ligue 1",
+  "name": "Paris Saint-Germain",
+  "short_code": "PSG",
+  "aliases": [
+   "paris saint-germain",
+   "psg",
+   "paris",
+   "paris sg",
+   "les parisiens"
+  ],
+  "primary_color": "#004170",
+  "secondary_color": "#DA291C",
+  "stadium_name": "Parc des Princes",
+  "stadium_lat": 48.8414,
+  "stadium_lng": 2.253,
+  "history_summary": "Formed in 1970 by merger, PSG became France's dominant club in the 2010s and reached the European summit in 2025.",
+  "key_achievements": [
+   "UEFA Champions League 2025",
+   "13 Ligue 1 titles (record)",
+   "UEFA Cup Winners' Cup 1996"
+  ],
+  "best_moments": [
+   "5–0 Champions League final win vs Inter (2025)",
+   "Cup Winners' Cup triumph in Brussels (1996)",
+   "First title of the modern era (2013)"
+  ],
+  "wikidata": "Q483020"
+ },
+ {
+  "league": "Scottish Premiership",
+  "name": "Celtic",
+  "short_code": "CEL",
+  "aliases": [
+   "celtic",
+   "the hoops",
+   "bhoys",
+   "celtic fc"
+  ],
+  "primary_color": "#018749",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Celtic Park",
+  "stadium_lat": 55.8497,
+  "stadium_lng": -4.2055,
+  "history_summary": "Founded in 1887 in Glasgow's East End, Celtic became the first British side to win the European Cup with a team born within 30 miles of Celtic Park.",
+  "key_achievements": [
+   "European Cup 1967 (Lisbon Lions)",
+   "55 Scottish league titles",
+   "Multiple domestic trebles"
+  ],
+  "best_moments": [
+   "The Lisbon Lions beat Inter 2–1 (1967)",
+   "2–1 vs Barcelona at Celtic Park (2012)",
+   "Invincible treble season (2016–17)"
+  ],
+  "wikidata": "Q19593"
+ },
+ {
+  "league": "Süper Lig",
+  "name": "Galatasaray",
+  "short_code": "GS",
+  "aliases": [
+   "galatasaray",
+   "gala",
+   "cimbom",
+   "gs",
+   "aslan"
+  ],
+  "primary_color": "#A90432",
+  "secondary_color": "#FDB912",
+  "stadium_name": "RAMS Park",
+  "stadium_lat": 41.1035,
+  "stadium_lng": 28.9908,
+  "history_summary": "Founded in 1905 by students of Galatasaray High School, the club became the first Turkish side to win a UEFA trophy.",
+  "key_achievements": [
+   "UEFA Cup 2000",
+   "UEFA Super Cup 2000",
+   "25 Turkish league titles (record)"
+  ],
+  "best_moments": [
+   "UEFA Cup final win on penalties vs Arsenal (2000)",
+   "Super Cup win over Real Madrid (2000)",
+   "Record 25th league title (2025)"
+  ],
+  "wikidata": "Q495299"
+ },
+ {
+  "league": "Süper Lig",
+  "name": "Fenerbahçe",
+  "short_code": "FB",
+  "aliases": [
+   "fenerbahce",
+   "fenerbahçe",
+   "fener",
+   "fb",
+   "sari kanaryalar",
+   "yellow canaries"
+  ],
+  "primary_color": "#FFED00",
+  "secondary_color": "#163962",
+  "stadium_name": "Şükrü Saracoğlu Stadium",
+  "stadium_lat": 40.9878,
+  "stadium_lng": 29.0369,
+  "history_summary": "Founded in Kadıköy in 1907, Fenerbahçe are one of the Istanbul 'big three' with an enormous national following.",
+  "key_achievements": [
+   "19 Süper Lig titles",
+   "Balkans Cup 1968",
+   "UEFA Cup quarter-finalists 2013"
+  ],
+  "best_moments": [
+   "Balkans Cup triumph (1968)",
+   "Champions League quarter-final run (2008)",
+   "Record 6–0 derby win vs Galatasaray (2002)"
+  ],
+  "wikidata": "Q6601875"
+ },
+ {
+  "league": "Süper Lig",
+  "name": "Beşiktaş",
+  "short_code": "BJK",
+  "aliases": [
+   "besiktas",
+   "beşiktaş",
+   "bjk",
+   "kara kartallar",
+   "black eagles"
+  ],
+  "primary_color": "#000000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Tüpraş Stadium",
+  "stadium_lat": 41.0394,
+  "stadium_lng": 28.9946,
+  "history_summary": "Founded in 1903, Beşiktaş are Turkey's oldest sports club; their Bosphorus-side stadium is famed for its decibel-record atmosphere.",
+  "key_achievements": [
+   "16 Turkish league titles",
+   "Unbeaten 1991–92 league season",
+   "Champions League group winners 2017–18"
+  ],
+  "best_moments": [
+   "Unbeaten title season (1992)",
+   "Topping a Champions League group with Porto (2017)",
+   "Back-to-back titles (2016, 2017)"
+  ],
+  "wikidata": "Q172567"
+ },
+ {
+  "league": "Argentine Liga Profesional",
+  "name": "Boca Juniors",
+  "short_code": "BOC",
+  "aliases": [
+   "boca juniors",
+   "boca",
+   "xeneizes",
+   "cabj"
+  ],
+  "primary_color": "#0033A0",
+  "secondary_color": "#FFD100",
+  "stadium_name": "La Bombonera",
+  "stadium_lat": -34.6355,
+  "stadium_lng": -58.3647,
+  "history_summary": "Founded in 1905 by Italian immigrants in La Boca, the club's blue and gold came from a Swedish ship's flag.",
+  "key_achievements": [
+   "6 Copa Libertadores titles",
+   "3 Intercontinental Cups",
+   "Dozens of Argentine league titles"
+  ],
+  "best_moments": [
+   "Intercontinental Cup win vs Real Madrid (2000)",
+   "Riquelme-led Libertadores triumph (2007)",
+   "Intercontinental Cup win vs AC Milan (2003)"
+  ],
+  "wikidata": "Q170703"
+ },
+ {
+  "league": "Brasileirão Série A",
+  "name": "Flamengo",
+  "short_code": "FLA",
+  "aliases": [
+   "flamengo",
+   "fla",
+   "mengão",
+   "mengao",
+   "rubro-negro"
+  ],
+  "primary_color": "#C3281E",
+  "secondary_color": "#000000",
+  "stadium_name": "Maracanã",
+  "stadium_lat": -22.9122,
+  "stadium_lng": -43.2302,
+  "history_summary": "Born as a rowing club in Rio in 1895, Flamengo started football in 1911 and claim Brazil's largest fanbase.",
+  "key_achievements": [
+   "Copa Libertadores winners incl. 1981, 2019, 2022",
+   "Intercontinental Cup 1981",
+   "Multiple Brasileirão titles"
+  ],
+  "best_moments": [
+   "Zico's side beat Liverpool 3–0 in Tokyo (1981)",
+   "Two late Gabigol goals win the Libertadores (2019)",
+   "League and Libertadores double (2019)"
+  ],
+  "wikidata": "Q17479"
+ },
+ {
+  "league": "Major League Soccer",
+  "name": "LA Galaxy",
+  "short_code": "LA",
+  "aliases": [
+   "la galaxy",
+   "galaxy",
+   "los angeles galaxy"
+  ],
+  "primary_color": "#00245D",
+  "secondary_color": "#FFD200",
+  "stadium_name": "Dignity Health Sports Park",
+  "stadium_lat": 33.8644,
+  "stadium_lng": -118.2611,
+  "history_summary": "A founding MLS club in 1996, the Galaxy brought David Beckham to America and are the league's most decorated side.",
+  "key_achievements": [
+   "6 MLS Cups (record)",
+   "CONCACAF Champions' Cup 2000",
+   "4 Supporters' Shields"
+  ],
+  "best_moments": [
+   "Beckham's arrival (2007)",
+   "Back-to-back MLS Cups (2011–12)",
+   "Sixth MLS Cup (2024)"
+  ],
+  "wikidata": "Q204357"
+ },
+ {
+  "league": "NFL",
+  "name": "Kansas City Chiefs",
+  "short_code": "KC",
+  "aliases": [
+   "kansas city chiefs",
+   "chiefs",
+   "kc",
+   "kansas city"
+  ],
+  "primary_color": "#E31837",
+  "secondary_color": "#FFB81C",
+  "stadium_name": "GEHA Field at Arrowhead Stadium",
+  "stadium_lat": 39.0489,
+  "stadium_lng": -94.4839,
+  "history_summary": "Founded as the Dallas Texans in 1960 by Lamar Hunt, the Chiefs moved to Kansas City in 1963 and became a dynasty in the Mahomes era.",
+  "key_achievements": [
+   "4 Super Bowl titles",
+   "Back-to-back Super Bowls (LVII, LVIII)",
+   "AFL Championships"
+  ],
+  "best_moments": [
+   "Super Bowl IV win over Minnesota (1970)",
+   "Super Bowl LIV comeback vs San Francisco (2020)",
+   "Overtime win in Super Bowl LVIII (2024)"
+  ],
+  "wikidata": "Q223522"
+ },
+ {
+  "league": "NFL",
+  "name": "Dallas Cowboys",
+  "short_code": "DAL",
+  "aliases": [
+   "dallas cowboys",
+   "cowboys",
+   "dallas",
+   "americas team"
+  ],
+  "primary_color": "#003594",
+  "secondary_color": "#869397",
+  "stadium_name": "AT&T Stadium",
+  "stadium_lat": 32.7473,
+  "stadium_lng": -97.0945,
+  "history_summary": "Founded in 1960, 'America's Team' became one of the NFL's most valuable franchises and dominated the early 1990s.",
+  "key_achievements": [
+   "5 Super Bowl titles",
+   "8 Super Bowl appearances",
+   "Three titles in four years (1992–95)"
+  ],
+  "best_moments": [
+   "Super Bowl VI win (1972)",
+   "Super Bowl XXVII rout of Buffalo (1993)",
+   "Third title of the 90s in Super Bowl XXX (1996)"
+  ],
+  "wikidata": "Q204862"
+ },
+ {
+  "league": "NFL",
+  "name": "Green Bay Packers",
+  "short_code": "GB",
+  "aliases": [
+   "green bay packers",
+   "packers",
+   "green bay",
+   "cheeseheads"
+  ],
+  "primary_color": "#203731",
+  "secondary_color": "#FFB612",
+  "stadium_name": "Lambeau Field",
+  "stadium_lat": 44.5013,
+  "stadium_lng": -88.0622,
+  "history_summary": "Founded in 1919, the community-owned Packers are the NFL's smallest-market team and one of its most storied.",
+  "key_achievements": [
+   "13 NFL championships (record)",
+   "4 Super Bowl titles",
+   "Won Super Bowls I and II"
+  ],
+  "best_moments": [
+   "The 'Ice Bowl' (1967)",
+   "Super Bowl I win (1967)",
+   "Rodgers' Super Bowl XLV win (2011)"
+  ],
+  "wikidata": "Q213837"
+ },
+ {
+  "league": "NBA",
+  "name": "Los Angeles Lakers",
+  "short_code": "LAL",
+  "aliases": [
+   "los angeles lakers",
+   "lakers",
+   "la lakers",
+   "lake show"
+  ],
+  "primary_color": "#552583",
+  "secondary_color": "#FDB927",
+  "stadium_name": "Crypto.com Arena",
+  "stadium_lat": 34.043,
+  "stadium_lng": -118.2673,
+  "history_summary": "Founded in Minneapolis in 1947 and moved to LA in 1960, the Lakers built eras around Mikan, West, Magic, Kareem, Shaq, Kobe and LeBron.",
+  "key_achievements": [
+   "17 NBA championships",
+   "Showtime dynasty of the 1980s",
+   "Three-peat 2000–02"
+  ],
+  "best_moments": [
+   "Magic Johnson starts at centre as a rookie in Game 6 (1980)",
+   "Shaq–Kobe three-peat (2000–02)",
+   "Bubble title (2020)"
+  ],
+  "wikidata": "Q121783"
+ },
+ {
+  "league": "NBA",
+  "name": "Boston Celtics",
+  "short_code": "BOS",
+  "aliases": [
+   "boston celtics",
+   "celtics",
+   "boston",
+   "cs"
+  ],
+  "primary_color": "#007A33",
+  "secondary_color": "#BA9653",
+  "stadium_name": "TD Garden",
+  "stadium_lat": 42.3662,
+  "stadium_lng": -71.0621,
+  "history_summary": "A charter member of the BAA in 1946, the Celtics won 11 titles in 13 years with Bill Russell and lead the league in championships.",
+  "key_achievements": [
+   "18 NBA championships (record)",
+   "Eight straight titles (1959–66)",
+   "2024 champions"
+  ],
+  "best_moments": [
+   "Russell-era eight in a row (1959–66)",
+   "Bird's 1986 champions",
+   "18th banner (2024)"
+  ],
+  "wikidata": "Q131371"
+ },
+ {
+  "league": "NBA",
+  "name": "Golden State Warriors",
+  "short_code": "GSW",
+  "aliases": [
+   "golden state warriors",
+   "warriors",
+   "golden state",
+   "dubs",
+   "gsw"
+  ],
+  "primary_color": "#1D428A",
+  "secondary_color": "#FFC72C",
+  "stadium_name": "Chase Center",
+  "stadium_lat": 37.768,
+  "stadium_lng": -122.3877,
+  "history_summary": "Founded in Philadelphia in 1946, the Warriors moved west in 1962 and reshaped the modern game with three-point shooting under Stephen Curry.",
+  "key_achievements": [
+   "7 NBA championships",
+   "73–9 regular season (2015–16)",
+   "Four titles 2015–22"
+  ],
+  "best_moments": [
+   "Wilt Chamberlain's 100-point game (1962)",
+   "First title in 40 years (2015)",
+   "Curry's Finals MVP run (2022)"
+  ],
+  "wikidata": "Q157376"
+ },
+ {
+  "league": "MLB",
+  "name": "New York Yankees",
+  "short_code": "NYY",
+  "aliases": [
+   "new york yankees",
+   "yankees",
+   "yanks",
+   "bronx bombers",
+   "nyy"
+  ],
+  "primary_color": "#0C2340",
+  "secondary_color": "#C4CED3",
+  "stadium_name": "Yankee Stadium",
+  "stadium_lat": 40.8296,
+  "stadium_lng": -73.9262,
+  "history_summary": "Arriving in New York in 1903, the Yankees built dynasties around Ruth, Gehrig, DiMaggio, Mantle and Jeter.",
+  "key_achievements": [
+   "27 World Series titles (record)",
+   "Four titles in five years (1996–2000)",
+   "41 AL pennants"
+  ],
+  "best_moments": [
+   "Babe Ruth's 60 home runs (1927)",
+   "Don Larsen's World Series perfect game (1956)",
+   "Jeter's 'Mr. November' walk-off (2001)"
+  ],
+  "wikidata": "Q213417"
+ },
+ {
+  "league": "MLB",
+  "name": "Los Angeles Dodgers",
+  "short_code": "LAD",
+  "aliases": [
+   "los angeles dodgers",
+   "dodgers",
+   "la dodgers",
+   "boys in blue"
+  ],
+  "primary_color": "#005A9C",
+  "secondary_color": "#EF3E42",
+  "stadium_name": "Dodger Stadium",
+  "stadium_lat": 34.0739,
+  "stadium_lng": -118.24,
+  "history_summary": "Born in Brooklyn and moved to Los Angeles in 1958, the Dodgers broke baseball's colour line with Jackie Robinson in 1947.",
+  "key_achievements": [
+   "Back-to-back World Series 2024–25",
+   "Jackie Robinson breaks the colour barrier (1947)",
+   "Brooklyn title 1955"
+  ],
+  "best_moments": [
+   "Kirk Gibson's walk-off home run (1988)",
+   "Brooklyn's 'Next Year' finally arrives (1955)",
+   "Ohtani-era titles (2024, 2025)"
+  ],
+  "wikidata": "Q334634"
+ },
+ {
+  "league": "MLB",
+  "name": "Boston Red Sox",
+  "short_code": "BOS",
+  "aliases": [
+   "boston red sox",
+   "red sox",
+   "sox",
+   "bosox"
+  ],
+  "primary_color": "#BD3039",
+  "secondary_color": "#0C2340",
+  "stadium_name": "Fenway Park",
+  "stadium_lat": 42.3467,
+  "stadium_lng": -71.0972,
+  "history_summary": "An American League charter member in 1901, the Red Sox play at Fenway Park, MLB's oldest ballpark, home of the Green Monster.",
+  "key_achievements": [
+   "9 World Series titles",
+   "Ended an 86-year drought (2004)",
+   "Four titles since 2004"
+  ],
+  "best_moments": [
+   "Comeback from 0–3 down vs the Yankees (2004)",
+   "Carlton Fisk's waved-fair home run (1975)",
+   "Boston Strong title (2013)"
+  ],
+  "wikidata": "Q213959"
+ },
+ {
+  "league": "Canadian Football League",
+  "name": "Toronto Argonauts",
+  "short_code": "TOR",
+  "aliases": [
+   "toronto argonauts",
+   "argonauts",
+   "argos",
+   "toronto"
+  ],
+  "primary_color": "#0B2341",
+  "secondary_color": "#6CACE4",
+  "stadium_name": "BMO Field",
+  "stadium_lat": 43.6332,
+  "stadium_lng": -79.4186,
+  "history_summary": "Founded in 1873, the Argonauts are the oldest professional football team in North America still using its original name.",
+  "key_achievements": [
+   "19 Grey Cups (record)",
+   "Oldest pro football club in North America",
+   "Back-to-back Grey Cups (1996–97)"
+  ],
+  "best_moments": [
+   "Doug Flutie's back-to-back Grey Cups (1996–97)",
+   "Rocket Ismail's Grey Cup run (1991)",
+   "Grey Cup win over Winnipeg (2024)"
+  ],
+  "wikidata": "Q142349"
+ },
+ {
+  "league": "Canadian Football League",
+  "name": "Saskatchewan Roughriders",
+  "short_code": "SSK",
+  "aliases": [
+   "saskatchewan roughriders",
+   "roughriders",
+   "riders",
+   "saskatchewan",
+   "rider nation"
+  ],
+  "primary_color": "#006341",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Mosaic Stadium",
+  "stadium_lat": 50.4505,
+  "stadium_lng": -104.633,
+  "history_summary": "Founded in 1910 in Regina, the community-owned Riders carry the most passionate fanbase in the CFL, 'Rider Nation'.",
+  "key_achievements": [
+   "Grey Cup champions incl. 1966, 1989, 2007, 2013",
+   "Community-owned since 1910",
+   "Home Grey Cup win (2013)"
+  ],
+  "best_moments": [
+   "Ridgway's last-second field goal (1989)",
+   "Home Grey Cup at Mosaic (2013)",
+   "First Grey Cup (1966)"
+  ],
+  "wikidata": "Q596796"
+ },
+ {
+  "league": "Gibraltar Football League",
+  "name": "Lincoln Red Imps",
+  "short_code": "LRI",
+  "aliases": [
+   "lincoln red imps",
+   "lincoln",
+   "red imps",
+   "imps"
+  ],
+  "primary_color": "#C8102E",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Europa Point Stadium",
+  "stadium_lat": 36.14936,
+  "stadium_lng": -5.35034,
+  "history_summary": "Gibraltar's dominant club, Lincoln Red Imps have racked up domestic titles and become the face of Gibraltarian football in Europe.",
+  "key_achievements": [
+   "Record Gibraltar league champions",
+   "First Gibraltar club to reach a UEFA group stage",
+   "Beat Celtic 1–0 (2016)"
+  ],
+  "best_moments": [
+   "1–0 win over Celtic in Champions League qualifying (2016)",
+   "Conference League group stage debut (2021)",
+   "Long unbroken title run"
+  ],
+  "wikidata": "Q3241301"
+ },
+ {
+  "league": "Tahiti Ligue 1",
+  "name": "AS Pirae",
+  "short_code": "PIR",
+  "aliases": [
+   "as pirae",
+   "pirae",
+   "pirae fc"
+  ],
+  "primary_color": "#E10600",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Stade Pater",
+  "stadium_lat": -17.54,
+  "stadium_lng": -149.552,
+  "history_summary": "One of Tahiti's most successful clubs, AS Pirae have represented French Polynesia in Oceania's continental competition.",
+  "key_achievements": [
+   "Multiple Tahiti Ligue 1 titles",
+   "OFC Champions League finalists",
+   "Tahiti Cup winners"
+  ],
+  "best_moments": [
+   "OFC continental final appearance",
+   "Domestic league-and-cup doubles",
+   "Island derby wins at Stade Pater"
+  ],
+  "wikidata": "Q298396"
+ },
+ {
+  "league": "Campionato Sammarinese",
+  "name": "Tre Penne",
+  "short_code": "TRE",
+  "aliases": [
+   "tre penne",
+   "sp tre penne",
+   "trepenne"
+  ],
+  "primary_color": "#1E4D9B",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "San Marino Stadium",
+  "stadium_lat": 43.9296,
+  "stadium_lng": 12.4427,
+  "history_summary": "From the City of San Marino, Tre Penne are among the strongest clubs in the Campionato Sammarinese and regular European qualifiers.",
+  "key_achievements": [
+   "Multiple San Marino league titles",
+   "Coppa Titano winners",
+   "Regular UEFA qualifiers"
+  ],
+  "best_moments": [
+   "Champions League qualifying debut",
+   "Domestic title triumphs",
+   "Coppa Titano finals"
+  ],
+  "wikidata": "Q704857"
+ },
+ {
+  "league": "Premier League",
+  "name": "Chelsea F.C.",
+  "short_code": "CFC",
+  "aliases": [
+   "cfc",
+   "chelsea",
+   "chelsea f.c.",
+   "chelsea fc",
+   "chelsea football club",
+   "the blues",
+   "the pensioners"
+  ],
+  "primary_color": "#002366",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Stamford Bridge",
+  "stadium_lat": 51.48167,
+  "stadium_lng": -0.19111,
+  "history_summary": "Chelsea Football Club is a professional association football club based in Fulham, West London, England. They compete in the Premier League, the top tier of English football, and rank among the most successful clubs in English football history.",
+  "key_achievements": [
+   "8× FA Cup",
+   "5× Premier League",
+   "5× EFL Cup"
+  ],
+  "best_moments": [
+   "Won the 2025 FIFA Club World Cup",
+   "Won the 2024–25 UEFA Conference League",
+   "Won the 2021 FIFA Club World Cup"
+  ],
+  "source": "Wikidata Q9616; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q9616"
+ },
+ {
+  "league": "Premier League",
+  "name": "Tottenham Hotspur F.C.",
+  "short_code": "THFC",
+  "aliases": [
+   "hotspur",
+   "spurs",
+   "the lilywhites",
+   "thfc",
+   "tottenham",
+   "tottenham hotspur",
+   "tottenham hotspur f.c.",
+   "tottenham hotspur fc",
+   "tottenham hotspur football club"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Tottenham Hotspur Stadium",
+  "stadium_lat": 51.60444,
+  "stadium_lng": -0.06639,
+  "history_summary": "Tottenham Hotspur Football Club, commonly referred to as simply Tottenham or Spurs, is a professional football club based in Tottenham, North London, England. They compete in the Premier League, the top tier of English football.",
+  "key_achievements": [
+   "8× FA Cup",
+   "4× EFL Cup",
+   "2× UEFA Cup"
+  ],
+  "best_moments": [
+   "Won the 2024–25 UEFA Europa League",
+   "Won the 2019 Audi Cup",
+   "Won the 2018 International Champions Cup"
+  ],
+  "source": "Wikidata Q18741; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18741"
+ },
+ {
+  "league": "Premier League",
+  "name": "Newcastle United F.C.",
+  "short_code": "NUFC",
+  "aliases": [
+   "newcastle",
+   "newcastle united",
+   "newcastle united f.c.",
+   "newcastle united fc",
+   "newcastle united football club",
+   "nufc",
+   "the magpies"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#000000",
+  "stadium_name": "St James’ Park",
+  "stadium_lat": 54.97556,
+  "stadium_lng": -1.62167,
+  "history_summary": "Newcastle United Football Club is a professional association football club based in Newcastle upon Tyne, Tyne and Wear, England. The club competes in the Premier League, the top tier of English football.",
+  "key_achievements": [
+   "7× English Football League",
+   "6× FA Cup",
+   "5× Football League First Division"
+  ],
+  "best_moments": [
+   "Won the 2024–25 EFL Cup",
+   "Won the 2016–17 English Football League",
+   "Won the 2016–17 EFL Championship"
+  ],
+  "source": "Wikidata Q18716; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18716"
+ },
+ {
+  "league": "Premier League",
+  "name": "Aston Villa F.C.",
+  "short_code": "AVFC",
+  "aliases": [
+   "aston villa",
+   "aston villa f.c.",
+   "aston villa fc",
+   "aston villa football club",
+   "avfc",
+   "the villa",
+   "the villans",
+   "villa"
+  ],
+  "primary_color": "#B2FFFF",
+  "secondary_color": "#77B5FE",
+  "stadium_name": "Villa Park",
+  "stadium_lat": 52.50917,
+  "stadium_lng": -1.88472,
+  "history_summary": "Aston Villa Football Club is a professional football club based in Aston, Birmingham, England. Founded in 1874, it competes in the Premier League, the top tier of English football, and has played at its home ground, Villa Park, since 1897.",
+  "key_achievements": [
+   "7× English Football League",
+   "7× FA Cup",
+   "7× Football League First Division"
+  ],
+  "best_moments": [
+   "Won the 2025–26 UEFA Europa League",
+   "Won the 2012–13 NextGen Series",
+   "Won the 2009 Peace Cup"
+  ],
+  "source": "Wikidata Q18711; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18711"
+ },
+ {
+  "league": "Premier League",
+  "name": "Everton F.C.",
+  "short_code": "EFC",
+  "aliases": [
+   "efc",
+   "everton",
+   "everton f.c.",
+   "everton fc",
+   "everton football club",
+   "the blues",
+   "the toffees"
+  ],
+  "primary_color": "#002366",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Hill Dickinson Stadium",
+  "stadium_lat": 53.425,
+  "stadium_lng": -3.00278,
+  "history_summary": "Everton Football Club is a professional association football club based in Liverpool, England. The club competes in the Premier League, the top tier of English football.",
+  "key_achievements": [
+   "9× English Football League",
+   "8× Football League First Division",
+   "7× The Combination"
+  ],
+  "best_moments": [
+   "Won the 1994–95 FA Cup",
+   "Won the 1986–87 Football League",
+   "Won the 1986–87 Football League First Division"
+  ],
+  "source": "Wikidata Q5794; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q5794"
+ },
+ {
+  "league": "Premier League",
+  "name": "West Ham United F.C.",
+  "short_code": "WHU",
+  "aliases": [
+   "the hammers",
+   "the irons",
+   "united",
+   "west ham",
+   "west ham united",
+   "west ham united f.c.",
+   "west ham united fc",
+   "west ham united football club",
+   "whu",
+   "whufc"
+  ],
+  "primary_color": "#800032",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "London Stadium",
+  "stadium_lat": 51.53861,
+  "stadium_lng": -0.01639,
+  "history_summary": "West Ham United Football Club is a professional football club based in Stratford, East London, England. The club compete in the EFL Championship in the 2026–27 season.",
+  "key_achievements": [
+   "3× FA Cup",
+   "2× Football League Second Division",
+   "2× Football League play-offs"
+  ],
+  "best_moments": [
+   "Won the 2022–23 UEFA Europa Conference League",
+   "Won the 2015–16 Under-21 Premier League Cup",
+   "Won the 2012 Football League play-offs"
+  ],
+  "source": "Wikidata Q18747; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18747"
+ },
+ {
+  "league": "EFL Championship",
+  "name": "Sheffield Wednesday F.C.",
+  "short_code": "SHW",
+  "aliases": [
+   "sheff wed",
+   "sheffield wednesday",
+   "sheffield wednesday f.c.",
+   "sheffield wednesday fc",
+   "sheffield wednesday football club",
+   "shw",
+   "swfc",
+   "the owls",
+   "wednesday"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Hillsborough Stadium",
+  "stadium_lat": 53.41139,
+  "stadium_lng": -1.50056,
+  "history_summary": "Sheffield Wednesday Football Club is a professional football club based in Sheffield, South Yorkshire, England. The club competes in EFL League One, the third tier of English football, following relegation from the EFL Championship in 2025–26.",
+  "key_achievements": [
+   "5× Football League Second Division",
+   "4× English Football League",
+   "4× Football League First Division"
+  ],
+  "best_moments": [
+   "Won the 2010–11 Football League One",
+   "Won the 1990–91 Football League Cup",
+   "Won the 1958–59 Football League Second Division"
+  ],
+  "source": "Wikidata Q19498; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q19498"
+ },
+ {
+  "league": "EFL Championship",
+  "name": "Norwich City F.C.",
+  "short_code": "NCFC",
+  "aliases": [
+   "city",
+   "ncfc",
+   "norwich",
+   "norwich city",
+   "norwich city f.c.",
+   "norwich city fc",
+   "norwich city football club",
+   "the canaries"
+  ],
+  "primary_color": "#FFFF00",
+  "secondary_color": "#00FF00",
+  "stadium_name": "Carrow Road",
+  "stadium_lat": 52.62222,
+  "stadium_lng": 1.30917,
+  "history_summary": "Norwich City Football Club is a professional football club based in Norwich, Norfolk, England. The club competes in the EFL Championship, the second tier of English football.",
+  "key_achievements": [
+   "3× Southern Football League",
+   "2× Football League Second Division",
+   "2× English Football League"
+  ],
+  "best_moments": [
+   "Won the 2020–21 EFL Championship",
+   "Won the 2018–19 English Football League",
+   "Won the 2018–19 EFL Championship"
+  ],
+  "source": "Wikidata Q18721; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18721"
+ },
+ {
+  "league": "EFL Championship",
+  "name": "Middlesbrough F.C.",
+  "short_code": "MFC",
+  "aliases": [
+   "mfc",
+   "middlesbrough",
+   "middlesbrough f.c.",
+   "middlesbrough fc",
+   "middlesbrough football club",
+   "the boro"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Riverside Stadium",
+  "stadium_lat": 54.57833,
+  "stadium_lng": -1.21694,
+  "history_summary": "Middlesbrough Football Club is a professional association football club based in Middlesbrough, North Yorkshire. They compete in the Championship, the second tier of English football.",
+  "key_achievements": [
+   "6× Northern Football League",
+   "3× Football League Second Division",
+   "1× English Football League"
+  ],
+  "best_moments": [
+   "Won the 2003–04 Football League Cup",
+   "Won the 1994–95 Football League",
+   "Won the 1994–95 Football League First Division"
+  ],
+  "source": "Wikidata Q18661; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18661"
+ },
+ {
+  "league": "La Liga",
+  "name": "Atlético Madrid",
+  "short_code": "ATM",
+  "aliases": [
+   "atl. de madrid",
+   "atleti de madrid",
+   "atletico",
+   "atletico de madrid",
+   "atletico of madrid",
+   "atlético",
+   "atlético madrid",
+   "atléticodemadrid",
+   "atm",
+   "atm football club",
+   "club atlético de madrid",
+   "club atlético de madrid, sad",
+   "el atleti",
+   "the atletico"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FF0000",
+  "stadium_name": "Metropolitano Stadium",
+  "stadium_lat": 40.43611,
+  "stadium_lng": -3.59944,
+  "history_summary": "Club Atlético de Madrid, S.A.D., commonly referred to in English as Atlético Madrid or simply Atlético and colloquially as Atleti, is a Spanish professional football club based in Madrid that plays in La Liga. The club play their home games at the Riyadh Air Metropolitano, which has a capacity of 70,813.",
+  "key_achievements": [
+   "11× La Liga",
+   "10× Copa del Rey",
+   "6× Teresa Herrera Trophy"
+  ],
+  "best_moments": [
+   "Won the 2020–21 La Liga",
+   "Won the 2018 UEFA Super Cup",
+   "Won the 2017–18 UEFA Europa League"
+  ],
+  "source": "Wikidata Q8701; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q8701"
+ },
+ {
+  "league": "La Liga",
+  "name": "Sevilla FC",
+  "short_code": "SFC",
+  "aliases": [
+   "s.f.c.",
+   "sevilla",
+   "sevilla f.c.",
+   "sevilla fc",
+   "sevilla football club",
+   "sevilla futbol club",
+   "sevilla fútbol club",
+   "sevillaf.c.",
+   "sevillafc",
+   "sfc"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Ramón Sánchez Pizjuán Stadium",
+  "stadium_lat": 37.38388,
+  "stadium_lng": -5.97047,
+  "history_summary": "Sevilla Fútbol Club, S.A.D., commonly known as Sevilla or Sevilla FC, is a Spanish professional football club based in Seville, Andalusia, that competes in La Liga, the top flight of Spanish football. Since 1958, the club has played its home matches at the Ramón Sánchez-Pizjuán Stadium, located in the city's Nervión district and named…",
+  "key_achievements": [
+   "5× UEFA Europa League",
+   "5× Copa del Rey",
+   "4× LaLiga 2"
+  ],
+  "best_moments": [
+   "Won the 2022–23 UEFA Europa League",
+   "Won the 2019–20 UEFA Europa League",
+   "Won the 2016 Supercopa Euroamericana"
+  ],
+  "source": "Wikidata Q10329; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q10329"
+ },
+ {
+  "league": "La Liga",
+  "name": "Athletic Club",
+  "short_code": "ATH",
+  "aliases": [
+   "athletic",
+   "athletic bilbao",
+   "athletic club",
+   "athletic club de bilbao"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Lezama Facilities",
+  "stadium_lat": 43.2775,
+  "stadium_lng": -2.83932,
+  "history_summary": "Athletic Club, commonly known as Athletic Bilbao, or simply Athletic, is a professional football club based in the city of Bilbao, Spain. They are known as Lehoiak because their stadium was built near a church called San Mamés, which was named after Saint Mammes, an early Christian thrown to the lions by the Romans.",
+  "key_achievements": [
+   "24× Copa del Rey",
+   "8× La Liga",
+   "3× Teresa Herrera Trophy"
+  ],
+  "best_moments": [
+   "Won the 2023–24 Copa del Rey",
+   "Won the 2020 Supercopa de España",
+   "Won the 2018 Teresa Herrera Trophy"
+  ],
+  "source": "Wikidata Q8687; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q8687"
+ },
+ {
+  "league": "La Liga",
+  "name": "Real Sociedad",
+  "short_code": "RS",
+  "aliases": [
+   "donostia football club",
+   "real sociedad",
+   "real sociedad de futbol",
+   "real sociedad de fútbol",
+   "real sociedad de fútbol, s.a.d.",
+   "san sebastian foot-ball club",
+   "san sebastián foot-ball club"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Anoeta Stadium",
+  "stadium_lat": 43.30138,
+  "stadium_lng": -1.97362,
+  "history_summary": "Real Sociedad de Fútbol, S.A.D., commonly known as La Real or Real Sociedad in English and Erreala or Reala in Basque, is a Spanish professional sports club based in the city of San Sebastián, Basque Country. The club was founded on 7 September 1909 and is best known for its football team, which plays home matches at the 40,000-capacity…",
+  "key_achievements": [
+   "3× LaLiga 2",
+   "3× Copa del Rey",
+   "2× La Liga"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Copa del Rey",
+   "Won the 2019–20 Copa del Rey",
+   "Won the 2009–10 Segunda División"
+  ],
+  "source": "Wikidata Q10315; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q10315"
+ },
+ {
+  "league": "La Liga",
+  "name": "Valencia CF",
+  "short_code": "VCF",
+  "aliases": [
+   "v.c.f.",
+   "valencia",
+   "valencia c.f.",
+   "valencia cf",
+   "valencia club de futbol",
+   "valencia club de fútbol",
+   "valencia club de fútbol team",
+   "valencia club of football",
+   "valencia football club",
+   "valenciac.f.",
+   "valenciacf",
+   "vcf"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#000000",
+  "stadium_name": "Mestalla Stadium",
+  "stadium_lat": 39.47472,
+  "stadium_lng": -0.35833,
+  "history_summary": "Valencia Club de Fútbol, S. A.",
+  "key_achievements": [
+   "8× Copa del Rey",
+   "6× La Liga",
+   "2× LaLiga 2"
+  ],
+  "best_moments": [
+   "Won the 2018–19 Copa del Rey",
+   "Won the 2007–08 Copa del Rey",
+   "Won the 2003–04 UEFA Cup"
+  ],
+  "source": "Wikidata Q10333; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q10333"
+ },
+ {
+  "league": "La Liga",
+  "name": "Real Betis Balompié",
+  "short_code": "RBB",
+  "aliases": [
+   "balompédicos",
+   "beticos, verdiblancos",
+   "betis",
+   "real betis",
+   "real betis balompié",
+   "real betis balompié s.a.d.",
+   "real betis football",
+   "real betis soccer"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estadio Benito Villamarín",
+  "stadium_lat": 37.3564,
+  "stadium_lng": -5.98161,
+  "history_summary": "Real Betis Balompié, S.A.D., commonly known as Real Betis or simply Betis, is a Spanish professional football club based in Seville, Andalusia, that competes in La Liga, the top flight of Spanish football. The club traditionally plays its home matches at the Estadio Benito Villamarín, which had a capacity of 60,721 prior to its…",
+  "key_achievements": [
+   "5× LaLiga 2",
+   "3× Copa del Rey",
+   "2× La Liga"
+  ],
+  "best_moments": [
+   "Won the 2021–22 Copa del Rey",
+   "Won the 2018 Ramón de Carranza Trophy",
+   "Won the 2014–15 Segunda División"
+  ],
+  "source": "Wikidata Q8723; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q8723"
+ },
+ {
+  "league": "La Liga",
+  "name": "Villarreal CF",
+  "short_code": "VCF",
+  "aliases": [
+   "vcf",
+   "villarreal",
+   "villarreal 1923",
+   "villarreal c.f.",
+   "villarreal cf",
+   "villarreal cf 1923",
+   "villarreal club de futbol",
+   "villarreal club de fútbol 1923",
+   "villarreal club de fútbol, s.a.d.",
+   "villarreal club football",
+   "villarreal club of football"
+  ],
+  "primary_color": "#FFFF00",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Estadio de la Cerámica",
+  "stadium_lat": 39.94417,
+  "stadium_lng": -0.10361,
+  "history_summary": "Villarreal Club de Fútbol, S.A.D., usually abbreviated to Villarreal CF, are a Spanish professional football club based in Villarreal, in the Castellón province of eastern Spain, that plays in La Liga, the top flight of Spanish football.",
+  "key_achievements": [
+   "2× UEFA Intertoto Cup",
+   "1× UEFA Europa League"
+  ],
+  "best_moments": [
+   "Won the 2020–21 UEFA Europa League",
+   "Won the 2004 UEFA Intertoto Cup",
+   "Won the 2003 UEFA Intertoto Cup"
+  ],
+  "source": "Wikidata Q12297; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q12297"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "Borussia Dortmund",
+  "short_code": "BVB",
+  "aliases": [
+   "borussia dortmund",
+   "bvb",
+   "die borussen",
+   "die schwarzgelben",
+   "dortmund",
+   "the black and yellows"
+  ],
+  "primary_color": "#FFFF00",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Westfalenstadion",
+  "stadium_lat": 51.4925,
+  "stadium_lng": 7.45167,
+  "history_summary": "Ballspielverein Borussia 09 e. V.",
+  "key_achievements": [
+   "8× German football championship",
+   "5× Bundesliga",
+   "5× DFB-Pokal"
+  ],
+  "best_moments": [
+   "Won the 2020–21 DFB-Pokal",
+   "Won the 2019 DFL-Supercup",
+   "Won the 2016–17 DFB-Pokal"
+  ],
+  "source": "Wikidata Q41420; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q41420"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "Bayer 04 Leverkusen",
+  "short_code": "BL",
+  "aliases": [
+   "bayer",
+   "bayer 04 football",
+   "bayer 04 leverkusen",
+   "bayer 04 leverkusen fußball gmbh",
+   "bayer 04 leverkusen fußball gmbh soccer",
+   "bayer leverkusen",
+   "die werkself",
+   "leverkusen",
+   "the company xi"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "BayArena",
+  "stadium_lat": 51.03826,
+  "stadium_lng": 7.00221,
+  "history_summary": "Bayer 04 Leverkusen, officially known as Bayer 04 Leverkusen Fußball GmbH and commonly known as Bayer Leverkusen or simply Leverkusen, is a German professional football club based in Leverkusen, North Rhine-Westphalia. It competes in the Bundesliga, the top tier of German football, and plays its home matches at the BayArena.",
+  "key_achievements": [
+   "2× DFB-Pokal",
+   "1× UEFA Cup"
+  ],
+  "best_moments": [
+   "Won the 2023–24 DFB-Pokal",
+   "Won the 1992–93 DFB-Pokal",
+   "Won the 1987–88 UEFA Cup"
+  ],
+  "source": "Wikidata Q104761; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q104761"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "RB Leipzig",
+  "short_code": "RL",
+  "aliases": [
+   "die roten bullen",
+   "rasenballsport leipzig e.v.",
+   "rb leipzig",
+   "the red bulls"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Red Bull Arena",
+  "stadium_lat": 51.34583,
+  "stadium_lng": 12.34806,
+  "history_summary": "RasenBallsport Leipzig e.V., commonly known as RB Leipzig or informally as Red Bull Leipzig, or simply Leipzig, is a German professional football club based in Leipzig, Saxony. The club was founded in 2009 by the initiative of the company Red Bull GmbH, which purchased the playing rights of fifth-tier side SSV Markranstädt with the…",
+  "key_achievements": [
+   "2× DFB-Pokal",
+   "1× Regionalliga Nordost"
+  ],
+  "best_moments": [
+   "Won the 2022–23 DFB-Pokal",
+   "Won the 2021–22 DFB-Pokal",
+   "Won the 2012-13 Regionalliga Nordost"
+  ],
+  "source": "Wikidata Q702455; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q702455"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "Eintracht Frankfurt",
+  "short_code": "EF",
+  "aliases": [
+   "die adler",
+   "eintracht",
+   "eintracht frankfurt",
+   "eintracht frankfurt e. v.",
+   "frankfurt",
+   "the eagles"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Waldstadion",
+  "stadium_lat": 50.06861,
+  "stadium_lng": 8.64528,
+  "history_summary": "Eintracht Frankfurt e.V. is a German professional sports club based in Frankfurt, Hesse. It is best known for its football club, which was founded on 8 March 1899.",
+  "key_achievements": [
+   "5× DFB-Pokal",
+   "2× Hessenliga",
+   "1× Coppa delle Alpi"
+  ],
+  "best_moments": [
+   "Won the 2021–22 UEFA Europa League",
+   "Won the 2017–18 DFB-Pokal",
+   "Won the 1987–88 DFB-Pokal"
+  ],
+  "source": "Wikidata Q38245; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q38245"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "VfB Stuttgart",
+  "short_code": "VS",
+  "aliases": [
+   "die schwaben",
+   "the swabians",
+   "vfb stuttgart"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "MHPArena",
+  "stadium_lat": 48.79222,
+  "stadium_lng": 9.23194,
+  "history_summary": "Verein für Bewegungsspiele Stuttgart 1893 e. V., commonly known as VfB Stuttgart, is a German professional sports club based in Stuttgart, Baden-Württemberg.",
+  "key_achievements": [
+   "5× German football championship",
+   "4× DFB-Pokal",
+   "3× Bundesliga"
+  ],
+  "best_moments": [
+   "Won the 2024–25 DFB-Pokal",
+   "Won the 2016–17 2. Bundesliga",
+   "Won the 2006–07 Fußball-Bundesliga"
+  ],
+  "source": "Wikidata Q4512; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q4512"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "Borussia Mönchengladbach",
+  "short_code": "BM",
+  "aliases": [
+   "borussia mönchengladbach"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "ista-Borussia-Park",
+  "stadium_lat": 51.17458,
+  "stadium_lng": 6.38546,
+  "history_summary": "Borussia Verein für Leibesübungen 1900 e.V. Mönchengladbach, better known as Borussia Mönchengladbach and colloquially known as just Gladbach, is a professional football club based in Mönchengladbach, North Rhine-Westphalia, Germany.",
+  "key_achievements": [
+   "5× Bundesliga",
+   "5× German football championship",
+   "3× DFB-Pokal"
+  ],
+  "best_moments": [
+   "Won the 2017–18 2. Frauen-Bundesliga",
+   "Won the 1994–95 DFB-Pokal",
+   "Won the 1978–79 UEFA Cup"
+  ],
+  "source": "Wikidata Q101959; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q101959"
+ },
+ {
+  "league": "Bundesliga",
+  "name": "SV Werder Bremen",
+  "short_code": "SWB",
+  "aliases": [
+   "die grün-weißen",
+   "die werderaner",
+   "sv werder bremen",
+   "the green-whites",
+   "werder",
+   "werder bremen"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Weserstadion",
+  "stadium_lat": 53.06639,
+  "stadium_lng": 8.8375,
+  "history_summary": "Sportverein Werder Bremen von 1899 e. V., commonly known as Werder Bremen, Werder or simply Bremen, is a German professional sports club based in Bremen.",
+  "key_achievements": [
+   "6× DFB-Pokal",
+   "4× Bundesliga",
+   "4× German football championship"
+  ],
+  "best_moments": [
+   "Won the 2008–09 DFB-Pokal",
+   "Won the 2006 DFL-Ligapokal",
+   "Won the 2003–04 Fußball-Bundesliga"
+  ],
+  "source": "Wikidata Q51976; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q51976"
+ },
+ {
+  "league": "Serie A",
+  "name": "AC Milan",
+  "short_code": "ACM",
+  "aliases": [
+   "a.c. milan",
+   "a.c.m.",
+   "a.c.milan",
+   "ac milan",
+   "acm",
+   "acmilan",
+   "association football milan",
+   "associazione calcio milan",
+   "milan"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Giuseppe Meazza Stadium",
+  "stadium_lat": 45.47806,
+  "stadium_lng": 9.12389,
+  "history_summary": "Associazione Calcio Milan, commonly referred to as simply Milan in Italy or AC Milan outside of Italy, is an Italian professional football club based in Milan, Lombardy. Founded in 1899, the club competes in Serie A, the top tier of Italian football.",
+  "key_achievements": [
+   "19× Q15804",
+   "8× Torneo di Viareggio",
+   "7× UEFA Champions League"
+  ],
+  "best_moments": [
+   "Won the 2024 Supercoppa Italiana",
+   "Won the 2021–22 Serie A",
+   "Won the 2016 Supercoppa Italiana"
+  ],
+  "source": "Wikidata Q1543; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q1543"
+ },
+ {
+  "league": "Serie A",
+  "name": "Inter Milan",
+  "short_code": "IM",
+  "aliases": [
+   "f.c. inter",
+   "f.c. inter milan",
+   "f.c.i.m.",
+   "fc inter",
+   "fc internazionale milano",
+   "fcim",
+   "fcinter",
+   "football club inter",
+   "football club inter milan",
+   "football club internazionale milano",
+   "i m",
+   "im",
+   "inter",
+   "inter club",
+   "inter fc",
+   "inter football club",
+   "inter milan",
+   "inter milano",
+   "inter of milan",
+   "inter soccer club",
+   "internazionale",
+   "internazionale milano",
+   "the inter"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#000000",
+  "stadium_name": "Giuseppe Meazza Stadium",
+  "stadium_lat": 45.47806,
+  "stadium_lng": 9.12389,
+  "history_summary": "Football Club Internazionale Milano, widely referred to in Italian as Internazionale or simply Inter, and commonly known as Inter Milan in English-speaking countries, is an Italian professional football club based in Milan, Lombardy. Inter is the only team to have an unbroken presence in the top division of Italian football, currently…",
+  "key_achievements": [
+   "21× Q15804",
+   "10× Coppa Italia",
+   "6× Supercoppa Italiana"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Serie A",
+   "Won the 2025–26 Coppa Italia",
+   "Won the 2023–24 Serie A"
+  ],
+  "source": "Wikidata Q631; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q631"
+ },
+ {
+  "league": "Serie A",
+  "name": "AS Roma",
+  "short_code": "ASR",
+  "aliases": [
+   "a.s. roma",
+   "a.s. rome",
+   "a.s.r",
+   "a.s.r 1927",
+   "a.s.roma",
+   "a.s.rome",
+   "as roma",
+   "asr",
+   "asr 1927",
+   "asroma",
+   "associazione sportiva roma",
+   "la roma",
+   "rome sport association",
+   "the wolfs"
+  ],
+  "primary_color": "#FFFF00",
+  "secondary_color": "#FF0000",
+  "stadium_name": "Stadio Olimpico",
+  "stadium_lat": 41.93389,
+  "stadium_lng": 12.45472,
+  "history_summary": "Associazione Sportiva Roma is a professional football club based in Rome, Italy. Founded by a merger in 1927, Roma has participated in the top tier of Italian football for all of its existence, except for the 1951–52 season.",
+  "key_achievements": [
+   "9× Coppa Italia",
+   "3× Q15804",
+   "3× Torneo di Viareggio"
+  ],
+  "best_moments": [
+   "Won the 2021–22 UEFA Europa Conference League",
+   "Won the 2007–08 Coppa Italia",
+   "Won the 2006–07 Coppa Italia"
+  ],
+  "source": "Wikidata Q2739; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q2739"
+ },
+ {
+  "league": "Serie A",
+  "name": "SSC Napoli",
+  "short_code": "SSCN",
+  "aliases": [
+   "napoli",
+   "s.s.c. napoli",
+   "s.s.c.n.",
+   "societa sportiva calcio napoli",
+   "società sportiva calcio napoli",
+   "ssc naples",
+   "ssc napoli",
+   "sscn"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#B2FFFF",
+  "stadium_name": "Stadio Diego Armando Maradona",
+  "stadium_lat": 40.82797,
+  "stadium_lng": 14.19301,
+  "history_summary": "Società Sportiva Calcio Napoli, commonly known as SSC Napoli or simply Napoli, is an Italian professional football club based in Naples, Campania, that plays in Serie A, the top league of Italian football. They are among the most successful clubs in the nation, with four league titles, six Coppe Italia, three Supercoppe Italiane, and one…",
+  "key_achievements": [
+   "6× Coppa Italia",
+   "4× Q15804",
+   "1× UEFA Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Supercoppa Italiana",
+   "Won the 2024–25 Serie A",
+   "Won the 2022–23 Serie A"
+  ],
+  "source": "Wikidata Q2641; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q2641"
+ },
+ {
+  "league": "Serie A",
+  "name": "SS Lazio",
+  "short_code": "SSL",
+  "aliases": [
+   "lazio calcio",
+   "lazio sport society",
+   "lazio sports society",
+   "s.s. lazio",
+   "s.s.l.",
+   "s.s.lazio",
+   "societa sportiva lazio",
+   "società sportiva lazio",
+   "sport society lazio",
+   "sports society lazio",
+   "ss lazio",
+   "ssl",
+   "sslazio"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#B2FFFF",
+  "stadium_name": "Stadio Olimpico",
+  "stadium_lat": 41.93389,
+  "stadium_lng": 12.45472,
+  "history_summary": "Società Sportiva Lazio, commonly known as SS Lazio or simply Lazio, is an Italian professional sports club based in Rome, most known for its football activity. Founded in 1900, the club plays in the Serie A and has spent most of its history in the top tier of Italian football.",
+  "key_achievements": [
+   "7× Coppa Italia",
+   "2× Q15804",
+   "2× Supercoppa Italiana"
+  ],
+  "best_moments": [
+   "Won the 2019 Supercoppa Italiana",
+   "Won the 2018–19 Coppa Italia",
+   "Won the 2017 Supercoppa Italiana"
+  ],
+  "source": "Wikidata Q2609; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q2609"
+ },
+ {
+  "league": "Serie A",
+  "name": "Atalanta BC",
+  "short_code": "AB",
+  "aliases": [
+   "atalanta",
+   "atalanta b.c.",
+   "atalanta bc",
+   "atalanta bergamasca calcio",
+   "atalanta bergamo",
+   "atalantab.c.",
+   "atalantabc"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Stadio Atleti Azzurri d'Italia",
+  "stadium_lat": 45.70889,
+  "stadium_lng": 9.68083,
+  "history_summary": "Atalanta Bergamasca Calcio, commonly referred to as Atalanta, is a professional football club based in Bergamo, Lombardy, Italy, that competes in Serie A, the top tier of the Italian football league system. Founded in 1907, Atalanta holds the record for having played the most Serie A seasons (65) without being based in a regional capital…",
+  "key_achievements": [
+   "5× Serie B",
+   "2× Torneo di Viareggio",
+   "1× Coppa Italia"
+  ],
+  "best_moments": [
+   "Won the 2023–24 UEFA Europa League",
+   "Won the 2010–11 Serie B",
+   "Won the 2005–06 Serie B"
+  ],
+  "source": "Wikidata Q1886; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q1886"
+ },
+ {
+  "league": "Serie A",
+  "name": "ACF Fiorentina",
+  "short_code": "AF",
+  "aliases": [
+   "a.c. fiorentina",
+   "a.c.f.fiorentina",
+   "ac fiorentina",
+   "acf fiorentina",
+   "associazione calcio fiorentina",
+   "fiorentina",
+   "florentia viola"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#800080",
+  "stadium_name": "Stadio Artemio Franchi",
+  "stadium_lat": 43.78082,
+  "stadium_lng": 11.28226,
+  "history_summary": "Associazione Calcio Firenze Fiorentina, commonly referred to as Fiorentina, is an Italian professional football club based in Florence, Tuscany. The original team was founded by a merger in August 1926, while the current club was refounded in August 2002 following bankruptcy.",
+  "key_achievements": [
+   "8× Torneo di Viareggio",
+   "6× Coppa Italia",
+   "3× Serie B"
+  ],
+  "best_moments": [
+   "Won the 2000–01 Coppa Italia",
+   "Won the 1995–96 Coppa Italia",
+   "Won the 1993–94 Serie B"
+  ],
+  "source": "Wikidata Q2052; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q2052"
+ },
+ {
+  "league": "Ligue 1",
+  "name": "Olympique de Marseille",
+  "short_code": "OM",
+  "aliases": [
+   "marseille",
+   "o marseille",
+   "olympic marseille",
+   "olympic of marseille",
+   "olympique de marseille",
+   "olympique marseille",
+   "om"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#B2FFFF",
+  "stadium_name": "Stade Vélodrome",
+  "stadium_lat": 43.26924,
+  "stadium_lng": 5.39491,
+  "history_summary": "Olympique de Marseille, also known simply as Marseille, or by the abbreviation OM, is a French professional football club based in Marseille which competes in Ligue 1, the top flight of French football. Marseille play their home matches at the Stade Vélodrome.",
+  "key_achievements": [
+   "10× Ligue 1",
+   "10× Coupe de France",
+   "3× Coupe de la Ligue"
+  ],
+  "best_moments": [
+   "Won the Q97189082",
+   "Won the 2011 Trophée des Champions",
+   "Won the 2011–12 Coupe de la Ligue"
+  ],
+  "source": "Wikidata Q132885; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q132885"
+ },
+ {
+  "league": "Ligue 1",
+  "name": "Olympique Lyonnais",
+  "short_code": "OL",
+  "aliases": [
+   "lyon",
+   "o. lyon",
+   "o. lyonnais",
+   "o.l.",
+   "ol",
+   "olympique lyonnais"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FF0000",
+  "stadium_name": "Parc Olympique Lyonnais",
+  "stadium_lat": 45.76522,
+  "stadium_lng": 4.98213,
+  "history_summary": "Olympique Lyonnais, commonly referred to as simply Lyon or OL, is a men's professional football club based in Lyon, Auvergne-Rhône-Alpes, France. With origins dating back to 1899, they were founded in 1950.",
+  "key_achievements": [
+   "8× Trophée des Champions",
+   "7× Ligue 1",
+   "5× Coupe de France"
+  ],
+  "best_moments": [
+   "Won the Q2999187",
+   "Won the 2021–22 Coupe Gambardella",
+   "Won the 2012 Trophée des Champions"
+  ],
+  "source": "Wikidata Q704; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q704"
+ },
+ {
+  "league": "Ligue 1",
+  "name": "AS Monaco FC",
+  "short_code": "AM",
+  "aliases": [
+   "a.s. monaco",
+   "a.s. monaco f.c.",
+   "a.s.m.f.c.",
+   "as monaco",
+   "as monaco f.c.",
+   "as monaco fc",
+   "as monaco football club",
+   "asmfc",
+   "asmonaco",
+   "monaco"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Stade Louis II",
+  "stadium_lat": 43.72778,
+  "stadium_lng": 7.41556,
+  "history_summary": "Association Sportive de Monaco Football Club, commonly referred to as AS Monaco, is a professional football club based in Fontvieille, Monaco. Although not in France, due to the small size of Monaco, they are a member of the French Football Federation (FFF) and currently compete in Ligue 1, the top tier of French football.",
+  "key_achievements": [
+   "8× Ligue 1",
+   "5× Coupe de France",
+   "4× Trophée des Champions"
+  ],
+  "best_moments": [
+   "Won the Q24930772",
+   "Won the 2016–17 Ligue 1",
+   "Won the 2012–13 Ligue 2"
+  ],
+  "source": "Wikidata Q180305; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q180305"
+ },
+ {
+  "league": "Ligue 1",
+  "name": "Lille OSC",
+  "short_code": "LOSC",
+  "aliases": [
+   "lille",
+   "lille olympique sporting club",
+   "lille osc",
+   "losc"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Pierre Mauroy Stadium",
+  "stadium_lat": 50.61196,
+  "stadium_lng": 3.13063,
+  "history_summary": "Lille Olympique Sporting Club, commonly referred to as LOSC, LOSC Lille or simply Lille, is a professional football club based in Lille, Northern France competing in Ligue 1, the top division of French football. Lille have played their home matches since 2012 at the Stade Pierre-Mauroy.",
+  "key_achievements": [
+   "6× Coupe de France",
+   "4× Ligue 1",
+   "4× Ligue 2"
+  ],
+  "best_moments": [
+   "Won the 2021 Trophée des Champions",
+   "Won the 2020–21 Ligue 1",
+   "Won the 2010–11 Coupe de France"
+  ],
+  "source": "Wikidata Q19516; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q19516"
+ },
+ {
+  "league": "Ligue 1",
+  "name": "Stade Rennais F.C.",
+  "short_code": "SRFC",
+  "aliases": [
+   "rennais",
+   "rennes",
+   "srfc",
+   "stade rennais",
+   "stade rennais f.c.",
+   "stade rennais fc",
+   "stade rennais football club"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Roazhon Park",
+  "stadium_lat": 48.10743,
+  "stadium_lng": -1.71282,
+  "history_summary": "Stade Rennais Football Club, commonly referred to as Stade Rennais or simply Rennes, is a French professional football club based in Rennes, Brittany. It competes in Ligue 1, the top tier of French football, and plays its home matches at the Roazhon Park.",
+  "key_achievements": [
+   "3× Coupe de France",
+   "3× Coupe Gambardella",
+   "2× Ligue 2"
+  ],
+  "best_moments": [
+   "Won the Q2999193",
+   "Won the Q2999197",
+   "Won the 2018–19 Coupe de France"
+  ],
+  "source": "Wikidata Q19509; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q19509"
+ },
+ {
+  "league": "Scottish Premiership",
+  "name": "Rangers F.C.",
+  "short_code": "RFC",
+  "aliases": [
+   "glasgow rangers",
+   "rangers",
+   "rangers f.c.",
+   "rangers fc",
+   "rangers football club",
+   "rfc",
+   "the gers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Ibrox Stadium",
+  "stadium_lat": 55.85306,
+  "stadium_lng": -4.30917,
+  "history_summary": "Rangers Football Club is a professional football club in Glasgow, Scotland. The team competes in the Scottish Premiership, the top division of Scottish football.",
+  "key_achievements": [
+   "42× Scottish Football League",
+   "34× Scottish Cup",
+   "28× Scottish League Cup"
+  ],
+  "best_moments": [
+   "Won the 2023–24 Scottish League Cup",
+   "Won the 2021–22 Scottish Cup",
+   "Won the 2020–21 Scottish Premiership"
+  ],
+  "source": "Wikidata Q19597; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q19597"
+ },
+ {
+  "league": "Scottish Premiership",
+  "name": "Aberdeen F.C.",
+  "short_code": "AFC",
+  "aliases": [
+   "aberdeen",
+   "aberdeen f.c.",
+   "aberdeen fc",
+   "aberdeen football club",
+   "afc",
+   "the dons"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Pittodrie Stadium",
+  "stadium_lat": 57.15917,
+  "stadium_lng": -2.08889,
+  "history_summary": "Aberdeen Football Club is a Scottish professional football club based in Aberdeen, Scotland. They compete in the Scottish Premiership and have never been relegated from the top division of the Scottish football league system since they were elected to the top flight in 1905.",
+  "key_achievements": [
+   "8× Scottish Cup",
+   "6× Scottish League Cup",
+   "3× Scottish Football League Premier Division"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Scottish Cup",
+   "Won the 2013–14 Scottish League Cup",
+   "Won the 1995–96 Scottish League Cup"
+  ],
+  "source": "Wikidata Q187326; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q187326"
+ },
+ {
+  "league": "Scottish Premiership",
+  "name": "Heart of Midlothian F.C.",
+  "short_code": "HOM",
+  "aliases": [
+   "heart of midlothian f.c.",
+   "heart of midlothian football club",
+   "hearts"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Tynecastle Park",
+  "stadium_lat": 55.93906,
+  "stadium_lng": -3.23244,
+  "history_summary": "Heart of Midlothian Football Club, commonly known as Hearts, is a professional football club in Edinburgh, Scotland. The team competes in the Scottish Premiership, the top division of Scottish football.",
+  "key_achievements": [
+   "8× Scottish Cup",
+   "6× Scottish Football League",
+   "4× Scottish League Cup"
+  ],
+  "best_moments": [
+   "Won the 2014–15 Scottish Championship",
+   "Won the 2011–12 Scottish Cup",
+   "Won the 2005–06 Scottish Cup"
+  ],
+  "source": "Wikidata Q202093; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q202093"
+ },
+ {
+  "league": "Süper Lig",
+  "name": "Trabzonspor",
+  "short_code": "TRA",
+  "aliases": [
+   "trabzonspor"
+  ],
+  "primary_color": "#B2FFFF",
+  "secondary_color": "#77B5FE",
+  "stadium_name": "Papara Park",
+  "stadium_lat": 40.9987,
+  "stadium_lng": 39.6463,
+  "history_summary": "Trabzonspor Kulübü is a Turkish professional sports club located in the city of Trabzon, located in northeastern Turkey. Established in 1967 through the merger of several local clubs, Trabzonspor is one of the most prominent football clubs in Turkish history.",
+  "key_achievements": [
+   "6× Süper Lig",
+   "5× Turkish Cup"
+  ],
+  "best_moments": [
+   "Won the 2019–20 Turkish Cup",
+   "Won the 2009–10 Turkish Cup",
+   "Won the 2003–04 Turkish Cup"
+  ],
+  "source": "Wikidata Q192641; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q192641"
+ },
+ {
+  "league": "Eredivisie",
+  "name": "AFC Ajax",
+  "short_code": "AA",
+  "aliases": [
+   "afc ajax",
+   "ajax",
+   "ajax amsterdam",
+   "amsterdamsche football club ajax"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Johan Cruyff Arena",
+  "stadium_lat": 52.31417,
+  "stadium_lng": 4.94194,
+  "history_summary": "Amsterdamsche Football Club Ajax, also known as AFC Ajax, Ajax Amsterdam, or simply Ajax, is a Dutch professional football club based in Amsterdam, that plays in the Eredivisie, the top tier in Dutch football. Historically, Ajax is the most successful club in the Netherlands, with 36 Eredivisie titles and 20 KNVB Cups, both records.",
+  "key_achievements": [
+   "36× Eredivisie",
+   "15× KNVB Cup",
+   "8× Johan Cruijff Shield"
+  ],
+  "best_moments": [
+   "Won the 2021–22 Eredivisie",
+   "Won the 2020–21 Eredivisie",
+   "Won the 2020–21 KNVB Cup"
+  ],
+  "source": "Wikidata Q81888; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q81888"
+ },
+ {
+  "league": "Eredivisie",
+  "name": "PSV Eindhoven",
+  "short_code": "PE",
+  "aliases": [
+   "eindhoven football club",
+   "philips sport vereniging",
+   "psv eindhoven"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Philips Stadion",
+  "stadium_lat": 51.4417,
+  "stadium_lng": 5.4674,
+  "history_summary": "Philips Sport Vereniging, abbreviated as PSV and internationally known as PSV Eindhoven, is a Dutch sports club from Eindhoven, Netherlands. It is best known for its professional football department, which has played in the Eredivisie, the top tier in Dutch football, since its inception in 1956.",
+  "key_achievements": [
+   "27× Eredivisie",
+   "11× Johan Cruijff Shield",
+   "10× KNVB Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Eredivisie",
+   "Won the 2024–25 Eredivisie",
+   "Won the 2023–24 Eredivisie"
+  ],
+  "source": "Wikidata Q11938; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q11938"
+ },
+ {
+  "league": "Eredivisie",
+  "name": "Feyenoord Rotterdam",
+  "short_code": "FR",
+  "aliases": [
+   "feyenoord",
+   "feyenoord rotterdam",
+   "feyenoordrotterdam"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "De Kuip",
+  "stadium_lat": 51.89389,
+  "stadium_lng": 4.52325,
+  "history_summary": "Feyenoord Rotterdam is a Dutch professional football club based in Rotterdam, which plays in the Eredivisie, the top tier in Dutch football. Founded as Wilhelmina in 1908, the club changed to various names before settling on being called after its neighbourhood in 1912 as SC Feijenoord, updated in 1974 to SC Feyenoord, and then to…",
+  "key_achievements": [
+   "16× Eredivisie",
+   "10× KNVB Cup",
+   "3× Johan Cruijff Shield"
+  ],
+  "best_moments": [
+   "Won the 2022–23 Eredivisie",
+   "Won the 2017 Johan Cruyff Shield",
+   "Won the 2017–18 KNVB Cup"
+  ],
+  "source": "Wikidata Q134241; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q134241"
+ },
+ {
+  "league": "Primeira Liga",
+  "name": "S.L. Benfica",
+  "short_code": "SLB",
+  "aliases": [
+   "benfica",
+   "s.l. benfica",
+   "sl benfica",
+   "slb",
+   "sport lisboa e benfica"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Estádio da Luz",
+  "stadium_lat": 38.75278,
+  "stadium_lng": -9.18472,
+  "history_summary": "Sport Lisboa e Benfica, commonly known as Benfica, is a professional football club based in Lisbon, Portugal, that competes in the Primeira Liga, the top flight of Portuguese football.",
+  "key_achievements": [
+   "18× Primeira Liga",
+   "4× Taça de Portugal",
+   "3× Taça da Liga"
+  ],
+  "best_moments": [
+   "Won the Q65275825",
+   "Won the 2022–23 Primeira Liga",
+   "Won the 2022 Algarve Football Cup"
+  ],
+  "source": "Wikidata Q131499; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q131499"
+ },
+ {
+  "league": "Primeira Liga",
+  "name": "FC Porto",
+  "short_code": "FCP",
+  "aliases": [
+   "f.c. porto",
+   "f.c.p.",
+   "f.c.porto",
+   "fc porto",
+   "fcp",
+   "fcporto",
+   "futebol clube do porto",
+   "porto"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Estádio do Dragão",
+  "stadium_lat": 41.16176,
+  "stadium_lng": -8.58393,
+  "history_summary": "Futebol Clube do Porto, MHIH, OM, commonly known as FC Porto, or simply Porto, is a Portuguese professional sports club based in Porto. It is best known for the professional football team playing in the Primeira Liga, the top flight of Portuguese football.",
+  "key_achievements": [
+   "32× Primeira Liga",
+   "16× Taça de Portugal",
+   "2× UEFA Champions League"
+  ],
+  "best_moments": [
+   "Won the Q9684527",
+   "Won the Q31840384",
+   "Won the 2025–26 Primeira Liga"
+  ],
+  "source": "Wikidata Q128446; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q128446"
+ },
+ {
+  "league": "Primeira Liga",
+  "name": "Sporting CP",
+  "short_code": "SCP",
+  "aliases": [
+   "scp",
+   "sporting club portugal",
+   "sporting cp",
+   "sporting lisbon",
+   "sporting portugal"
+  ],
+  "primary_color": "#00FF00",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Estádio José Alvalade",
+  "stadium_lat": 38.76119,
+  "stadium_lng": -9.16078,
+  "history_summary": "Sporting Clube de Portugal, otherwise referred to as Sporting CP or Sporting, or known as Sporting Lisbon in other countries, is a Portuguese sports club based in Lisbon. Having various sports departments and sporting disciplines, it is best known for its men's professional football team playing in the Primeira Liga, the top flight of…",
+  "key_achievements": [
+   "20× Primeira Liga",
+   "13× Taça de Portugal",
+   "4× Taça da Liga"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Primeira Liga",
+   "Won the 2021–22 Taça da Liga",
+   "Won the 2020–21 Primeira Liga"
+  ],
+  "source": "Wikidata Q75729; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q75729"
+ },
+ {
+  "league": "Belgian Pro League",
+  "name": "Club Brugge K.V.",
+  "short_code": "BKV",
+  "aliases": [
+   "club bruges",
+   "club bruges kv",
+   "club brugge",
+   "club brugge k.v.",
+   "club brugge kv"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#000000",
+  "stadium_name": "Jan Breydel Stadium",
+  "stadium_lat": 51.19327,
+  "stadium_lng": 3.18131,
+  "history_summary": "Club Brugge Koninklijke Voetbalvereniging, known simply as Club Brugge, is a Belgian professional football club based in Bruges, Belgium. It was founded in 1891 and its home ground is the Jan Breydel Stadium, which has a capacity of 29,042.",
+  "key_achievements": [
+   "16× Belgian Pro League",
+   "6× Belgian Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Belgian Pro League",
+   "Won the 2017–18 Belgian First Division A",
+   "Won the 2015–16 Belgian Pro League"
+  ],
+  "source": "Wikidata Q190916; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q190916"
+ },
+ {
+  "league": "Belgian Pro League",
+  "name": "R.S.C. Anderlecht",
+  "short_code": "RSCA",
+  "aliases": [
+   "anderlecht",
+   "r.s.c. anderlecht",
+   "royal sporting club anderlecht",
+   "rsc anderlecht",
+   "rsca"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#E0B0FF",
+  "stadium_name": "Lotto Park",
+  "stadium_lat": 50.83417,
+  "stadium_lng": 4.29833,
+  "history_summary": "Royal Sporting Club Anderlecht, commonly abbreviated to RSC Anderlecht, is a Belgian professional football club based in Anderlecht, Brussels. Anderlecht plays in the Belgian Pro League, of which it is the most successful club with 34 championship wins.",
+  "key_achievements": [
+   "34× Belgian Pro League",
+   "2× UEFA Cup Winners' Cup",
+   "2× UEFA Super Cup"
+  ],
+  "best_moments": [
+   "Won the 2016–17 Belgian First Division A",
+   "Won the 2013 Torneo di Viareggio",
+   "Won the 2013–14 Belgian Pro League"
+  ],
+  "source": "Wikidata Q187528; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q187528"
+ },
+ {
+  "league": "Brasileirão Série A",
+  "name": "Sociedade Esportiva Palmeiras",
+  "short_code": "SEP",
+  "aliases": [
+   "se palmeiras",
+   "sociedade esportiva palmeiras"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Allianz Parque",
+  "stadium_lat": -23.52756,
+  "stadium_lng": -46.67842,
+  "history_summary": "The Sociedade Esportiva Palmeiras, commonly known as Palmeiras, is a Brazilian professional football club based in the city of São Paulo, in the district of Perdizes. Palmeiras is one of the most popular clubs in Brazil, with around 15 million fans.",
+  "key_achievements": [
+   "24× Campeonato Paulista de Futebol",
+   "11× Campeonato Brasileiro Série A",
+   "4× Copa Libertadores"
+  ],
+  "best_moments": [
+   "Won the 2026 Copa Libertadores",
+   "Won the 2022 Campeonato Brasileiro Série A",
+   "Won the 2021 Copa Libertadores"
+  ],
+  "source": "Wikidata Q80964; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q80964"
+ },
+ {
+  "league": "Brasileirão Série A",
+  "name": "São Paulo FC",
+  "short_code": "SP",
+  "aliases": [
+   "são paulo fc",
+   "são paulo futebol clube"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estádio do Morumbi",
+  "stadium_lat": -23.60012,
+  "stadium_lng": -46.72016,
+  "history_summary": "São Paulo Futebol Clube is a Brazilian professional football club based in the Morumbi district of São Paulo. It plays in Campeonato Paulista, the São Paulo's premier state league, and in the Campeonato Brasileiro Série A, the top tier of Brazilian football.",
+  "key_achievements": [
+   "21× Campeonato Paulista de Futebol",
+   "6× Campeonato Brasileiro Série A",
+   "2× Copa Libertadores"
+  ],
+  "best_moments": [
+   "Won the 2016 U-20 Copa Libertadores",
+   "Won the 2012 Copa Sudamericana",
+   "Won the 2008 Campeonato Brasileiro Série A"
+  ],
+  "source": "Wikidata Q38568; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q38568"
+ },
+ {
+  "league": "Brasileirão Série A",
+  "name": "S.C. Corinthians Paulista",
+  "short_code": "SCCP",
+  "aliases": [
+   "corinthians",
+   "corinthians paulista",
+   "s.c. corinthians paulista",
+   "sc corinthians paulista",
+   "sccp",
+   "sport club corinthians paulista"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Neo Química Arena",
+  "stadium_lat": -23.54556,
+  "stadium_lng": -46.474,
+  "history_summary": "Sport Club Corinthians Paulista is a Brazilian professional sports club based in São Paulo, in the district of Tatuapé. Although it competes in multiple sports modalities, it is best known for its professional men's football team, which plays in the Campeonato Brasileiro Série A, the top tier of Brazilian football, as well as in the…",
+  "key_achievements": [
+   "29× Campeonato Paulista de Futebol",
+   "6× Campeonato Brasileiro Série A",
+   "3× Copa do Brasil"
+  ],
+  "best_moments": [
+   "Won the 2019 Campeonato Paulista",
+   "Won the 2018 Campeonato Paulista",
+   "Won the 2017 Campeonato Paulista"
+  ],
+  "source": "Wikidata Q35933; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q35933"
+ },
+ {
+  "league": "Brasileirão Série A",
+  "name": "Santos F.C.",
+  "short_code": "SAN",
+  "aliases": [
+   "santos f.c.",
+   "santos fc",
+   "santos futebol clube"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estádio Urbano Caldeira",
+  "stadium_lat": -23.95111,
+  "stadium_lng": -46.33889,
+  "history_summary": "Santos Futebol Clube is a Brazilian sports club based in Vila Belmiro, a bairro in the city of Santos. It plays in the Campeonato Paulista, the state of São Paulo's premier state league, as well as the Campeonato Brasileiro Série A, the top flight of the Brazilian football league system, after winning the 2024 Série B title.",
+  "key_achievements": [
+   "23× Campeonato Paulista de Futebol",
+   "7× Campeonato Brasileiro Série A",
+   "3× Copa Libertadores"
+  ],
+  "best_moments": [
+   "Won the 2024 Campeonato Brasileiro Série B",
+   "Won the 2016 Campeonato Paulista",
+   "Won the 2015 Campeonato Paulista"
+  ],
+  "source": "Wikidata Q80955; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q80955"
+ },
+ {
+  "league": "Brasileirão Série A",
+  "name": "Grêmio FBPA",
+  "short_code": "GF",
+  "aliases": [
+   "g.f.b.p.a.",
+   "gfbpa",
+   "gremio",
+   "gremio f.b.p.a.",
+   "gremio fbpa",
+   "gremio foot-ball porto alegrense",
+   "gremio porto alegre",
+   "grêmio f.b.p.a.",
+   "grêmio fbpa",
+   "grêmio foot-ball porto alegrense",
+   "grêmio football porto alegrense"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Arena do Grêmio",
+  "stadium_lat": -29.97344,
+  "stadium_lng": -51.1944,
+  "history_summary": "Grêmio Foot-Ball Porto Alegrense, commonly known as Grêmio, is a Brazilian professional football club based in Porto Alegre, the capital city of the Brazilian state of Rio Grande do Sul. The club plays in the Campeonato Brasileiro Série A, the first division of the Brazilian football league system, and the Campeonato Gaúcho, Rio Grande…",
+  "key_achievements": [
+   "23× Campeonato Gaúcho",
+   "5× Copa do Brasil",
+   "3× Copa Libertadores"
+  ],
+  "best_moments": [
+   "Won the 2024 Campeonato Gaúcho",
+   "Won the 2023 Campeonato Gaúcho",
+   "Won the 2022 Campeonato Gaúcho"
+  ],
+  "source": "Wikidata Q221695; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q221695"
+ },
+ {
+  "league": "Argentine Liga Profesional",
+  "name": "Club Atlético River Plate",
+  "short_code": "CARP",
+  "aliases": [
+   "c.a. river plate",
+   "c.a.r.p.",
+   "ca river plate",
+   "carp",
+   "club atlético river plate",
+   "river",
+   "river plate",
+   "riverplate"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Monumental Stadium, Buenos Aires",
+  "stadium_lat": -34.54528,
+  "stadium_lng": -58.44972,
+  "history_summary": "Club Atlético River Plate (CARP) is an Argentine professional sports club based in the Belgrano neighborhood of Buenos Aires. Founded in 1901, the club is named after the English-language name for the city's estuary, Río de la Plata.",
+  "key_achievements": [
+   "22× Argentine Primera División",
+   "4× Copa Libertadores",
+   "3× Recopa Sudamericana"
+  ],
+  "best_moments": [
+   "Won the 2019 Recopa Sudamericana",
+   "Won the 2018 Copa Libertadores",
+   "Won the 2018–19 Copa Argentina"
+  ],
+  "source": "Wikidata Q15799; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q15799"
+ },
+ {
+  "league": "Argentine Liga Profesional",
+  "name": "Racing Club",
+  "short_code": "RAC",
+  "aliases": [
+   "racing avellaneda",
+   "racing club",
+   "racing club avellaneda",
+   "racing club de avellaneda"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "El Cilindro",
+  "stadium_lat": -34.6675,
+  "stadium_lng": -58.36861,
+  "history_summary": "Racing Club is a professional sports club based in Avellaneda, Argentina. The institution is best known for its football teams, with its men's team competing in the Primera División, the top tier of the Argentine football league system.",
+  "key_achievements": [
+   "17× Argentine Primera División",
+   "2× Torneo de Reserva (Argentina)",
+   "1× Supercopa Sudamericana"
+  ],
+  "best_moments": [
+   "Won the 2018–19 Argentine Primera División",
+   "Won the 2014–15 Argentine Primera División season",
+   "Won the 1988 Supercopa Libertadores"
+  ],
+  "source": "Wikidata Q276533; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q276533"
+ },
+ {
+  "league": "Argentine Liga Profesional",
+  "name": "Club Atlético Independiente",
+  "short_code": "AI",
+  "aliases": [
+   "ca independiente",
+   "club atlético independiente",
+   "independiente",
+   "independiente de avellaneda"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Libertadores de América Stadium",
+  "stadium_lat": -34.67027,
+  "stadium_lng": -58.37097,
+  "history_summary": "Club Atlético Independiente (CAI) is an Argentine professional sports club, which has its headquarters and stadium in Avellaneda, a city of the Buenos Aires Province. The club is best known for its football team, which plays in the Primera División and is considered one of Argentina's Big Five football clubs.",
+  "key_achievements": [
+   "12× Argentine Primera División",
+   "7× Copa Libertadores",
+   "3× Copa Interamericana"
+  ],
+  "best_moments": [
+   "Won the Q40170111",
+   "Won the 2018 Suruga Bank Championship",
+   "Won the 2010 Copa Sudamericana"
+  ],
+  "source": "Wikidata Q214978; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q214978"
+ },
+ {
+  "league": "Liga MX",
+  "name": "Club América",
+  "short_code": "AMÉ",
+  "aliases": [
+   "américa",
+   "c.f. américa",
+   "club américa",
+   "club de fútbol américa",
+   "club de fútbol américa s.a. de c.v."
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estadio Azteca",
+  "stadium_lat": 19.30306,
+  "stadium_lng": -99.15056,
+  "history_summary": "Club de Fútbol América S.A. de C.V., also known as Club América, is a professional football club based in Mexico City. The club competes in Liga MX, the highest level of Mexican football.",
+  "key_achievements": [
+   "11× Liga MX",
+   "7× CONCACAF Champions Cup",
+   "4× Primera Fuerza"
+  ],
+  "best_moments": [
+   "Won the 2015–16 CONCACAF Champions League",
+   "Won the 2014–15 CONCACAF Champions League",
+   "Won the 2014–15 Liga MX season"
+  ],
+  "source": "Wikidata Q459090; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q459090"
+ },
+ {
+  "league": "Liga MX",
+  "name": "C.D. Guadalajara",
+  "short_code": "DG",
+  "aliases": [
+   "c.d. guadalajara",
+   "cd guadalajara",
+   "chivas del guadalajara",
+   "club deportivo guadalajara",
+   "las chivas, campeonísimo"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estadio Akron",
+  "stadium_lat": 20.68167,
+  "stadium_lng": -103.46278,
+  "history_summary": "Club Deportivo Guadalajara S.A de C.V., also known as Chivas de Guadalajara, is a professional football club based in the Guadalajara metropolitan area, Jalisco. The club competes in Liga MX, the highest level of Mexican football, and plays its home matches at Estadio Akron.",
+  "key_achievements": [
+   "11× Liga MX",
+   "4× Copa MX",
+   "2× CONCACAF Champions Cup"
+  ],
+  "best_moments": [
+   "Won the Q27969996",
+   "Won the 2018 CONCACAF Champions League",
+   "Won the Clausura 2017 Copa MX"
+  ],
+  "source": "Wikidata Q503321; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q503321"
+ },
+ {
+  "league": "Liga MX",
+  "name": "Club de Fútbol Monterrey",
+  "short_code": "FM",
+  "aliases": [
+   "albiazúles",
+   "c.f. monterrey",
+   "club de fútbol monterrey",
+   "pingüinos",
+   "rayados",
+   "rayados de monterrey"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estadio Monterrey",
+  "stadium_lat": 25.67017,
+  "stadium_lng": -100.2437,
+  "history_summary": "Club de Fútbol Monterrey Rayados, A.C., also known as Rayados de Monterrey, is a professional football club based in the Monterrey metropolitan area, Nuevo León. The club competes in Liga MX, the highest level of Mexican football, and plays its home matches at Estadio BBVA.",
+  "key_achievements": [
+   "4× CONCACAF Champions Cup",
+   "3× Liga MX",
+   "2× Copa MX"
+  ],
+  "best_moments": [
+   "Won the 2019 CONCACAF Champions League",
+   "Won the Apertura 2017 Copa MX",
+   "Won the 2017–18 Liga MX season"
+  ],
+  "source": "Wikidata Q768253; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q768253"
+ },
+ {
+  "league": "Liga MX",
+  "name": "Tigres UANL",
+  "short_code": "TU",
+  "aliases": [
+   "tigres uanl"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estadio Universitario",
+  "stadium_lat": 25.72281,
+  "stadium_lng": -100.31206,
+  "history_summary": "Club Tigres de la Universidad Autónoma de Nuevo León, simply known as Tigres UANL, is a professional football club based in the Monterrey metropolitan area, Nuevo León. The club competes in Liga MX, the highest level of Mexican football, and plays its home matches at Estadio Universitario.",
+  "key_achievements": [
+   "3× Liga MX",
+   "2× Copa MX",
+   "1× Los perros de Chivas"
+  ],
+  "best_moments": [
+   "Won the Clausura 2014 Copa MX",
+   "Won the 2011 Mexican Primera División Championship Round",
+   "Won the 2009 North American SuperLiga"
+  ],
+  "source": "Wikidata Q849823; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q849823"
+ },
+ {
+  "league": "Saudi Pro League",
+  "name": "Al Hilal SFC",
+  "short_code": "AHS",
+  "aliases": [
+   "al hilal",
+   "al hilal saudi club",
+   "al hilal sc",
+   "al hilal sfc",
+   "al-hilal",
+   "al-hilal saudi club",
+   "al-hilal sc",
+   "al-hilal sfc"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "King Fahd Sports City",
+  "stadium_lat": 24.78821,
+  "stadium_lng": 46.83924,
+  "history_summary": "Al-Hilal Saudi Football Club commonly known simply as Al-Hilal, is a Saudi Arabian professional multi-sports club based in Riyadh. Its football team competes in the Saudi Pro League.",
+  "key_achievements": [
+   "16× Saudi Pro League",
+   "3× AFC Champions League Elite",
+   "3× Saudi Crown Prince Cup"
+  ],
+  "best_moments": [
+   "Won the 2023–24 Saudi Professional League",
+   "Won the 2021 AFC Champions League",
+   "Won the 2017 King Cup"
+  ],
+  "source": "Wikidata Q73965; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q73965"
+ },
+ {
+  "league": "Saudi Pro League",
+  "name": "Al-Nassr",
+  "short_code": "AN",
+  "aliases": [
+   "al nassr",
+   "al nassr fc",
+   "al nassr football club",
+   "al-nassr",
+   "al-nassr f.c.",
+   "al-nassr fc"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "KSU Stadium",
+  "stadium_lat": 24.72931,
+  "stadium_lng": 46.62369,
+  "history_summary": "Al-Nassr Football Club, commonly known as Al-Nassr or simply Nassr, is a Saudi Arabian professional association football club based in Riyadh. Founded in 1955, the club competes in the Saudi Pro League, the top tier of football in Saudi Arabia, and is one of three teams never relegated from the top flight.",
+  "key_achievements": [
+   "10× Saudi Pro League",
+   "1× Asian Cup Winners' Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Saudi Pro League",
+   "Won the 2018–19 Saudi Professional League",
+   "Won the 2014–15 Saudi Professional League"
+  ],
+  "source": "Wikidata Q482764; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q482764"
+ },
+ {
+  "league": "Saudi Pro League",
+  "name": "Al Ittihad FC",
+  "short_code": "AI",
+  "aliases": [
+   "al ittihad fc",
+   "al-ittihad",
+   "al-ittihad club (jeddah)",
+   "al-ittihad club saudi arabia",
+   "al-ittihad football club",
+   "al-ittihad jeddah",
+   "ittihad fc"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "King Abdullah Sports City",
+  "stadium_lat": 21.76263,
+  "stadium_lng": 39.1651,
+  "history_summary": "Al-Ittihad Club, commonly known as Al-Ittihad, or simply Ittihad, is a Saudi Arabian professional association football club based in Jeddah, Saudi Arabia. Founded in 1927, the club competes in the Saudi Pro League, the top tier of football in Saudi Arabia, and is one of three clubs to have spent its entire history in the top flight…",
+  "key_achievements": [
+   "10× Saudi Pro League",
+   "2× AFC Champions League Elite",
+   "2× King Cup of Champions"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Saudi Pro League",
+   "Won the 2022–23 Saudi Professional League",
+   "Won the 2017–18 Saudi Crown Prince Cup"
+  ],
+  "source": "Wikidata Q309480; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q309480"
+ },
+ {
+  "league": "Major League Soccer",
+  "name": "Inter Miami CF",
+  "short_code": "IM",
+  "aliases": [
+   "inter miami",
+   "inter miami cf",
+   "inter miami fc",
+   "internacional de miami",
+   "internacional of miami",
+   "miami fc",
+   "miami football club",
+   "miami soccer club",
+   "the herons",
+   "vice city"
+  ],
+  "primary_color": "#FFC0DB",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Inter Miami CF Stadium",
+  "stadium_lat": 26.19306,
+  "stadium_lng": -80.16111,
+  "history_summary": "Club Internacional de Fútbol Miami, commonly referred to as Inter Miami, is an American professional soccer club based in Miami. The club competes in Major League Soccer (MLS) as a member of the Eastern Conference.",
+  "key_achievements": [
+   "1× Major League Soccer",
+   "1× MLS Cup"
+  ],
+  "best_moments": [
+   "Won the 2025 Major League Soccer season",
+   "Won the MLS Cup 2025",
+   "Founded in 2018"
+  ],
+  "source": "Wikidata Q16844931; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q16844931"
+ },
+ {
+  "league": "Major League Soccer",
+  "name": "Seattle Sounders FC",
+  "short_code": "SS",
+  "aliases": [
+   "seattle sounders",
+   "seattle sounders fc",
+   "seattle sounders football club",
+   "sounders fc",
+   "sounders football club"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Lumen Field",
+  "stadium_lat": 47.59528,
+  "stadium_lng": -122.33167,
+  "history_summary": "Seattle Sounders FC is an American professional soccer club based in Seattle. The Sounders compete in Major League Soccer (MLS) as a member of the Western Conference.",
+  "key_achievements": [
+   "4× U.S. Open Cup",
+   "2× Major League Soccer",
+   "1× MLS Cup playoffs"
+  ],
+  "best_moments": [
+   "Won the 2019 Major League Soccer season",
+   "Won the 2019 MLS Cup playoffs",
+   "Won the MLS Cup 2019"
+  ],
+  "source": "Wikidata Q632511; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q632511"
+ },
+ {
+  "league": "Major League Soccer",
+  "name": "Los Angeles FC",
+  "short_code": "LAFC",
+  "aliases": [
+   "la fc",
+   "la football club",
+   "lafc",
+   "los angeles fc",
+   "los angeles football club"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "BMO Stadium",
+  "stadium_lat": 34.013,
+  "stadium_lng": -118.285,
+  "history_summary": "Los Angeles Football Club, also known as LAFC, is an American professional soccer club based in Los Angeles. The club competes in Major League Soccer (MLS) as a member of the Western Conference.",
+  "key_achievements": [
+   "1× MLS Cup",
+   "1× MLS Cup playoffs"
+  ],
+  "best_moments": [
+   "Won the MLS Cup 2022",
+   "Won the 2022 MLS Cup playoffs",
+   "Founded in 2014"
+  ],
+  "source": "Wikidata Q18380286; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q18380286"
+ },
+ {
+  "league": "Major League Soccer",
+  "name": "Toronto FC",
+  "short_code": "TOR",
+  "aliases": [
+   "football club of toronto",
+   "soccer club of toronto",
+   "toronto f.c.",
+   "toronto fc",
+   "toronto football club",
+   "toronto soccer",
+   "toronto soccer club",
+   "torontofc"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "BMO Field",
+  "stadium_lat": 43.63278,
+  "stadium_lng": -79.41861,
+  "history_summary": "Toronto Football Club is a Canadian professional soccer club based in Toronto. The club competes in Major League Soccer (MLS) as a member of the Eastern Conference.",
+  "key_achievements": [
+   "7× Canadian Championship",
+   "2× MLS Cup",
+   "1× Major League Soccer"
+  ],
+  "best_moments": [
+   "Won the 2018 Canadian Championship",
+   "Won the 2017 Major League Soccer season",
+   "Won the 2017 Canadian Championship"
+  ],
+  "source": "Wikidata Q327238; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q327238"
+ },
+ {
+  "league": "Greek Super League",
+  "name": "Olympiacos F.C.",
+  "short_code": "OLY",
+  "aliases": [
+   "olympiacos f.c.",
+   "olympiacos fc",
+   "olympiacos football",
+   "olympiacos football club",
+   "olympiacos piraeus",
+   "olympiakos football"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Karaiskakis Stadium",
+  "stadium_lat": 37.94617,
+  "stadium_lng": 23.66454,
+  "history_summary": "Olympiacos Football Club, known simply as Olympiacos or Olympiacos Piraeus, are a Greek professional football club based in Piraeus. Part of the major multi-sport club Olympiacos CFP, their name was inspired by the ancient Olympic Games and along with the club's emblem, the laurel-crowned Olympic athlete, symbolise the Olympic ideals of…",
+  "key_achievements": [
+   "29× Greek Football Cup",
+   "29× Super League Greece",
+   "1× Balkans Cup"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Greek Football Cup",
+   "Won the 2023–24 UEFA Europa Conference League",
+   "Won the 2023–24 UEFA Youth League"
+  ],
+  "source": "Wikidata Q19628; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q19628"
+ },
+ {
+  "league": "Austrian Bundesliga",
+  "name": "FC Red Bull Salzburg",
+  "short_code": "RBS",
+  "aliases": [
+   "fc red bull salzburg",
+   "fcrbs",
+   "football club red bull salzburg",
+   "red bull",
+   "red bull salzburg",
+   "salzburg"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Red Bull Arena",
+  "stadium_lat": 47.81625,
+  "stadium_lng": 12.99822,
+  "history_summary": "Fußballclub Red Bull Salzburg, commonly known as simply Red Bull Salzburg, is an Austrian professional football club based in Wals-Siezenheim, that competes in the Austrian Bundesliga, the top flight of Austrian Football. Their home ground is the Red Bull Arena.",
+  "key_achievements": [
+   "13× Bundesliga",
+   "8× Austrian Cup",
+   "1× UEFA Youth League"
+  ],
+  "best_moments": [
+   "Won the 2021–22 Austrian Cup",
+   "Won the 2020–21 Austrian Cup",
+   "Won the 2019–20 Austrian Cup"
+  ],
+  "source": "Wikidata Q994811; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q994811"
+ },
+ {
+  "league": "Danish Superliga",
+  "name": "F.C. Copenhagen",
+  "short_code": "FCK",
+  "aliases": [
+   "f.c. copenhagen",
+   "fc copenhagen",
+   "fc københavn",
+   "fck",
+   "football club copenhagen"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Parken Stadium",
+  "stadium_lat": 55.70247,
+  "stadium_lng": 12.5722,
+  "history_summary": "Football Club Copenhagen, commonly known as F.C. København, F.C.",
+  "key_achievements": [
+   "14× Danish Superliga",
+   "8× Danish Cup",
+   "2× Royal League"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Danish Superliga",
+   "Won the 2022–23 Danish Cup",
+   "Won the 2018–19 Danish Superliga"
+  ],
+  "source": "Wikidata Q188430; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q188430"
+ },
+ {
+  "league": "Allsvenskan",
+  "name": "Malmö FF",
+  "short_code": "MFF",
+  "aliases": [
+   "malmo f.f.",
+   "malmo ff",
+   "malmo fotbollforening",
+   "malmö f.f.",
+   "malmö ff",
+   "malmö fotbollförening",
+   "mff"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Eleda Stadion",
+  "stadium_lat": 55.58361,
+  "stadium_lng": 12.98778,
+  "history_summary": "Malmö Fotbollförening, commonly known simply as Malmö FF or MFF, is a Swedish professional football club based in Malmö, Scania. They compete in the Allsvenskan, the top division of Swedish football, and play home matches at the Eleda Stadion.",
+  "key_achievements": [
+   "26× Allsvenskan",
+   "15× Svenska Cupen",
+   "2× Svenska Supercupen"
+  ],
+  "best_moments": [
+   "Won the 2024 Allsvenskan",
+   "Won the 2021 Allsvenskan",
+   "Won the 2021-22 Svenska Cupen"
+  ],
+  "source": "Wikidata Q204881; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q204881"
+ },
+ {
+  "league": "Eliteserien",
+  "name": "Rosenborg BK",
+  "short_code": "RB",
+  "aliases": [
+   "rosenborg",
+   "rosenborg bk"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#000000",
+  "stadium_name": "Lerkendal Stadion",
+  "stadium_lat": 63.4125,
+  "stadium_lng": 10.405,
+  "history_summary": "Rosenborg Ballklub, commonly referred to simply as Rosenborg or RBK, is a Norwegian professional football club from Trondheim that plays in Eliteserien. The club has won a record 26 league titles, a shared record 12 Norwegian Football Cup titles and have played more UEFA matches than any other Norwegian team.",
+  "key_achievements": [
+   "26× Eliteserien",
+   "12× Norwegian Football Cup"
+  ],
+  "best_moments": [
+   "Won the 2018 Eliteserien",
+   "Won the 2018 Norwegian Football Cup",
+   "Won the 2017 Eliteserien"
+  ],
+  "source": "Wikidata Q186785; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q186785"
+ },
+ {
+  "league": "Swiss Super League",
+  "name": "FC Basel",
+  "short_code": "FCB",
+  "aliases": [
+   "f.c.b.",
+   "fc basel",
+   "fc basel 1893",
+   "fcb",
+   "fcb 1893",
+   "fcb1893",
+   "football club basel",
+   "football club basel 1893"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "St. Jakob-Park",
+  "stadium_lat": 47.54139,
+  "stadium_lng": 7.62,
+  "history_summary": "Fussball Club Basel 1893, widely known as FC Basel, FCB, or just Basel, is a Swiss professional football club based in Basel, in the Canton of Basel-Stadt. Formed in 1893, the club has been Swiss national champions 21 times, Swiss Cup winners 14 times, and Swiss League Cup winners once.",
+  "key_achievements": [
+   "12× Swiss Super League",
+   "10× Swiss Cup",
+   "2× Coppa delle Alpi"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Swiss Super League",
+   "Won the 2024–25 Swiss Cup",
+   "Won the 2018–19 Swiss Cup"
+  ],
+  "source": "Wikidata Q189671; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q189671"
+ },
+ {
+  "league": "Croatian HNL",
+  "name": "GNK Dinamo Zagreb",
+  "short_code": "GDZ",
+  "aliases": [
+   "croatia zagreb",
+   "dinamo zagreb",
+   "gnk dinamo",
+   "gnk dinamo zagreb",
+   "građanski nogometni klub dinamo zagreb",
+   "nk dinamo zagreb"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Stadion Maksimir",
+  "stadium_lat": 45.81886,
+  "stadium_lng": 16.01808,
+  "history_summary": "Građanski nogometni klub Dinamo Zagreb, commonly referred to as Dinamo Zagreb, is a Croatian professional football club based in Zagreb. They compete in the Croatian Football League (HNL), the top tier of Croatian football.",
+  "key_achievements": [
+   "21× Croatian Football League",
+   "16× Croatian Cup",
+   "7× Yugoslav Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Croatian Football League",
+   "Won the 2020–21 Croatian Football Cup",
+   "Won the 2018–19 Croatian First Football League"
+  ],
+  "source": "Wikidata Q172803; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q172803"
+ },
+ {
+  "league": "Serbian SuperLiga",
+  "name": "FK Crvena zvezda",
+  "short_code": "FCZ",
+  "aliases": [
+   "crvena zvezda",
+   "f.c. red star",
+   "f.k. crvena zvezda",
+   "fc red star",
+   "fc red star belgrade",
+   "fk crvena zvezda",
+   "red star belgrade",
+   "red star of belgrade"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Rajko Mitić Stadium",
+  "stadium_lat": 44.78333,
+  "stadium_lng": 20.46472,
+  "history_summary": "Fudbalski klub Crvena zvezda, commonly referred to as Crvena zvezda and colloquially referred to as Red Star Belgrade in Anglophone media, is a Serbian professional football club based in Belgrade, and a major part of the Red Star multi-sport society.",
+  "key_achievements": [
+   "19× Yugoslav First League",
+   "9× Serbia and Montenegro Cup",
+   "7× Serbian SuperLiga"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Serbian SuperLiga",
+   "Won the 2024–25 Serbian SuperLiga",
+   "Won the 2018–19 Serbian SuperLiga"
+  ],
+  "source": "Wikidata Q173009; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q173009"
+ },
+ {
+  "league": "Ukrainian Premier League",
+  "name": "FC Shakhtar Donetsk",
+  "short_code": "SD",
+  "aliases": [
+   "fc shakhtar donetsk",
+   "shakhtar",
+   "shakhtar donetsk"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Donbass Arena",
+  "stadium_lat": 48.02083,
+  "stadium_lng": 37.80972,
+  "history_summary": "Football Club Shakhtar Donetsk is a Ukrainian professional football club, currently playing out of Lviv. It was based in the city of Donetsk until 2014, when the War in Donbas forced the club to relocate.",
+  "key_achievements": [
+   "14× Premier League",
+   "13× Ukrainian Cup",
+   "4× Soviet Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Ukrainian Premier League",
+   "Won the 2022–23 Ukrainian Premier League",
+   "Won the 2021 Ukrainian Super Cup"
+  ],
+  "source": "Wikidata Q172969; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q172969"
+ },
+ {
+  "league": "Egyptian Premier League",
+  "name": "Al Ahly SC",
+  "short_code": "AA",
+  "aliases": [
+   "al ahly",
+   "al ahly s.c.",
+   "al ahly sc",
+   "al ahly sporting club",
+   "al-ahly",
+   "al-ahly s.c.",
+   "al-ahly sc",
+   "al-ahly sporting club"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Al Salam Stadium",
+  "stadium_lat": 30.1745,
+  "stadium_lng": 31.435,
+  "history_summary": "Al Ahly Sporting Club, commonly known as Al Ahly, is a professional sports club based in Cairo, Egypt. The club is mainly known for its professional football team which plays in the Egyptian Premier League, the highest tier in the Egyptian league system.",
+  "key_achievements": [
+   "16× Egyptian Premier League",
+   "8× CAF Champions League",
+   "4× African Cup Winners' Cup"
+  ],
+  "best_moments": [
+   "Won the 2018–19 Egyptian Premier League",
+   "Won the 2017–18 Egyptian Premier League",
+   "Won the 2016–17 Egyptian Premier League"
+  ],
+  "source": "Wikidata Q223566; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q223566"
+ },
+ {
+  "league": "South African Premiership",
+  "name": "Kaizer Chiefs F.C.",
+  "short_code": "KC",
+  "aliases": [
+   "chiefs",
+   "kaizer chiefs",
+   "kaizer chiefs f.c.",
+   "kaizer chiefs fc",
+   "kaizer chiefs football club"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "FNB Stadium",
+  "stadium_lat": -26.23481,
+  "stadium_lng": 27.98238,
+  "history_summary": "Kaizer Chiefs Football Club is a South African professional football club based in Naturena, Johannesburg South, that plays in the Premiership. The team is nicknamed AmaKhosi, which means 'Kings' or 'Chiefs' in Zulu, and the Phefeni Glamour Boys.",
+  "key_achievements": [
+   "4× MTN 8",
+   "3× Premier Soccer League",
+   "2× Nedbank Cup"
+  ],
+  "best_moments": [
+   "Won the 2024–25 Nedbank Cup",
+   "Won the 2014 MTN 8",
+   "Won the 2014–15 South African Premier Division"
+  ],
+  "source": "Wikidata Q247731; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q247731"
+ },
+ {
+  "league": "J1 League",
+  "name": "Urawa Red Diamonds",
+  "short_code": "URD",
+  "aliases": [
+   "urawa red diamonds",
+   "urawa reds"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Saitama Stadium 2002",
+  "stadium_lat": 35.90314,
+  "stadium_lng": 139.71749,
+  "history_summary": "The Urawa Red Diamonds  or simply the Urawa Reds, also known as Mitsubishi Urawa Football Club from April 1992 to January 1996, are a professional football club in the city of Saitama, part of the Greater Tokyo Area in Japan, who play in the J1 League, the top tier of Japanese football.",
+  "key_achievements": [
+   "8× Emperor's Cup",
+   "2× AFC Champions League Elite",
+   "2× J.League Cup"
+  ],
+  "best_moments": [
+   "Won the 2021 Emperor's Cup",
+   "Won the 2018 Emperor's Cup",
+   "Won the 2017 AFC Champions League"
+  ],
+  "source": "Wikidata Q218883; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q218883"
+ },
+ {
+  "league": "A-League Men",
+  "name": "Melbourne Victory FC",
+  "short_code": "MV",
+  "aliases": [
+   "melbourne victory",
+   "melbourne victory f.c.",
+   "melbourne victory fc",
+   "melbourne victory football club"
+  ],
+  "primary_color": "#C0C0C0",
+  "secondary_color": "#000080",
+  "stadium_name": "Melbourne Rectangular Stadium",
+  "stadium_lat": -37.82528,
+  "stadium_lng": 144.98389,
+  "history_summary": "Melbourne Victory Football Club is an Australian professional association football club based in Melbourne, Victoria. Competing in the country's premier men's competition, the A-League Men, under licence from Australian Professional Leagues (APL), Victory entered the competition in the inaugural season as the only Victorian-based club in…",
+  "key_achievements": [
+   "2× A-League Men",
+   "2× Australia Cup"
+  ],
+  "best_moments": [
+   "Won the 2021 FFA Cup",
+   "Won the 2015 FFA Cup",
+   "Won the 2014–15 A-League"
+  ],
+  "source": "Wikidata Q316789; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q316789"
+ },
+ {
+  "league": "Colombian Primera A",
+  "name": "Atlético Nacional",
+  "short_code": "AN",
+  "aliases": [
+   "atlético nacional"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Estadio Atanasio Girardot",
+  "stadium_lat": 6.2568,
+  "stadium_lng": -75.59017,
+  "history_summary": "Club Atlético Nacional, best known as Atlético Nacional, or simply Nacional, is a Colombian professional football club based in Medellín. The club is one of only three clubs to have played in every first division tournament in the country's history, the other two being Millonarios and Santa Fe.",
+  "key_achievements": [
+   "12× Categoría Primera A",
+   "7× Copa Colombia",
+   "3× Superliga Colombiana"
+  ],
+  "best_moments": [
+   "Won the 2025 Copa Colombia",
+   "Won the 2024 Copa Colombia",
+   "Won the 2023 Superliga Colombiana"
+  ],
+  "source": "Wikidata Q332605; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q332605"
+ },
+ {
+  "league": "Uruguayan Primera División",
+  "name": "Club Nacional de Football",
+  "short_code": "NF",
+  "aliases": [
+   "c. nacional de f.",
+   "c.n. de f.",
+   "club nacional",
+   "club nacional de f.",
+   "club nacional de football",
+   "nacional",
+   "nacional de football",
+   "nacional montevideo",
+   "nacional of montevideo",
+   "national club of football"
+  ],
+  "primary_color": "#0000FF",
+  "secondary_color": "#FF0000",
+  "stadium_name": "Estadio Gran Parque Central",
+  "stadium_lat": -34.8845,
+  "stadium_lng": -56.159,
+  "history_summary": "Club Nacional de Football is a professional sports club based in La Blanqueada, Montevideo, Uruguay including basketball, futsal, tennis, cycling, volleyball, and chess, but are primarily known for their focus on association football. The football branch currently competes in the Uruguayan Primera División, the highest tier in the…",
+  "key_achievements": [
+   "10× Uruguayan Primera División",
+   "3× Copa Libertadores",
+   "3× Intercontinental Cup"
+  ],
+  "best_moments": [
+   "Won the Q28663133",
+   "Won the 2025 Uruguayan Primera División season",
+   "Won the 2025 Supercopa Uruguaya"
+  ],
+  "source": "Wikidata Q499616; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q499616"
+ },
+ {
+  "league": "Chilean Primera División",
+  "name": "Club Social y Deportivo Colo-Colo",
+  "short_code": "SYD",
+  "aliases": [
+   "club social y deportivo colo-colo",
+   "colo-colo"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#000000",
+  "stadium_name": "Estadio Monumental (Chile)",
+  "stadium_lat": -33.50661,
+  "stadium_lng": -70.60594,
+  "history_summary": "Colo-Colo, officially Club Social y Deportivo Colo-Colo, is a Chilean professional football club based in Macul, Santiago. Founded in 1925 by David Arellano, it competes in the Chilean Primera División, from which the club has never been relegated.",
+  "key_achievements": [
+   "35× Chilean Primera División",
+   "2× Copa Chile",
+   "1× Copa Interamericana"
+  ],
+  "best_moments": [
+   "Won the Liga de Primera 2026",
+   "Won the 2024 Chilean Primera División",
+   "Won the Torneo de Transición 2017"
+  ],
+  "source": "Wikidata Q207373; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q207373"
+ },
+ {
+  "league": "League of Ireland Premier Division",
+  "name": "Shamrock Rovers F.C.",
+  "short_code": "SR",
+  "aliases": [
+   "shamrock rovers f.c.",
+   "shamrock rovers football club"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Tallaght Stadium",
+  "stadium_lat": 53.2835,
+  "stadium_lng": -6.37374,
+  "history_summary": "Shamrock Rovers Football Club are an Irish professional football club based in the South Dublin suburb of Tallaght. The club's senior team competes in the League of Ireland Premier Division and it is the most successful club in the Republic of Ireland.",
+  "key_achievements": [
+   "12× League of Ireland",
+   "10× FAI Cup",
+   "7× League of Ireland Premier Division"
+  ],
+  "best_moments": [
+   "Won the 2026 League of Ireland Premier Division",
+   "Won the 2025 League of Ireland Premier Division",
+   "Won the 2025 FAI Cup"
+  ],
+  "source": "Wikidata Q203976; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q203976"
+ },
+ {
+  "league": "Botola Pro",
+  "name": "Wydad Athletic Club",
+  "short_code": "WA",
+  "aliases": [
+   "wydad ac",
+   "wydad athletic club"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Mohammed V Stadium",
+  "stadium_lat": 33.58287,
+  "stadium_lng": -7.64682,
+  "history_summary": "Wydad Athletic Club, often known outside Morocco as Wydad AC, or simply WAC, is a Moroccan sports club based in Casablanca. Wydad AC is best known for its professional football team that competes in Botola Pro, the top tier of the Moroccan football league system.",
+  "key_achievements": [
+   "15× Botola Pro 1",
+   "3× North African Championship",
+   "2× CAF Champions League"
+  ],
+  "best_moments": [
+   "Won the 2018–19 Botola",
+   "Won the 2017 CAF Champions League",
+   "Won the 2016–17 Botola"
+  ],
+  "source": "Wikidata Q1139095; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q1139095"
+ },
+ {
+  "league": "Ekstraklasa",
+  "name": "Legia Warsaw",
+  "short_code": "LW",
+  "aliases": [
+   "legia s.a.",
+   "legia warsaw"
+  ],
+  "primary_color": "#00FF00",
+  "secondary_color": "#FF0000",
+  "stadium_name": "Polish Army Stadium",
+  "stadium_lat": 52.22046,
+  "stadium_lng": 21.04063,
+  "history_summary": "Legia Warszawa, commonly referred to as Legia Warsaw or simply Legia, is a professional football club based in Warsaw, Poland. Legia is the most successful Polish football club in history, winning a record 15 Ekstraklasa champions titles, a record 21 Polish Cup and 6 Polish Super Cup trophies.",
+  "key_achievements": [
+   "13× Ekstraklasa",
+   "7× Polish Cup",
+   "4× Polish SuperCup"
+  ],
+  "best_moments": [
+   "Won the Q3000278",
+   "Won the 2017-18 Ekstraklasa",
+   "Won the 2017–18 Polish Cup"
+  ],
+  "source": "Wikidata Q193749; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q193749"
+ },
+ {
+  "league": "Czech First League",
+  "name": "AC Sparta Prague",
+  "short_code": "ACS",
+  "aliases": [
+   "a.c. sparta prague",
+   "a.c.s.",
+   "ac sparta prague",
+   "acs",
+   "acsparta",
+   "athletic club sparta prague",
+   "sparta prague",
+   "spartaprague"
+  ],
+  "primary_color": "#800000",
+  "secondary_color": "#C32148",
+  "stadium_name": "Letná Stadium",
+  "stadium_lat": 50.09972,
+  "stadium_lng": 14.41612,
+  "history_summary": "Athletic Club Sparta Praha, commonly known as Sparta Prague and Sparta Praha, is a professional football club based in Prague.",
+  "key_achievements": [
+   "20× Czechoslovak First League",
+   "12× Czech First League",
+   "7× Czech Cup"
+  ],
+  "best_moments": [
+   "Won the 2019–20 Czech Cup",
+   "Won the 2013–14 Gambrinus liga",
+   "Won the 2013–14 Czech Cup"
+  ],
+  "source": "Wikidata Q193481; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q193481"
+ },
+ {
+  "league": "Chinese Super League",
+  "name": "Shanghai Port F.C.",
+  "short_code": "SP",
+  "aliases": [
+   "shanghai dongya f.c.",
+   "shanghai dongya fc",
+   "shanghai haigang f.c.",
+   "shanghai port f.c.",
+   "shanghai sipg f.c.",
+   "shanghai sipg fc",
+   "sipg f.c.",
+   "sipg fc"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#FFFFFF",
+  "stadium_name": "Shanghai Stadium",
+  "stadium_lat": 31.1835,
+  "stadium_lng": 121.43728,
+  "history_summary": "Shanghai Port Football Club is a Chinese professional football club based in Shanghai that competes in the Chinese Super League, the top tier of Chinese football. Shanghai Port plays its home matches at the Pudong Football Stadium, located within Pudong.",
+  "key_achievements": [
+   "3× Chinese Super League",
+   "2× Chinese FA Cup",
+   "1× China League One"
+  ],
+  "best_moments": [
+   "Won the 2026 Chinese FA Cup",
+   "Won the 2025 Chinese Super League",
+   "Won the 2024 Chinese Super League"
+  ],
+  "source": "Wikidata Q564216; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q564216"
+ },
+ {
+  "league": "UAE Pro League",
+  "name": "Al Ain FC",
+  "short_code": "AA",
+  "aliases": [
+   "al ain fc"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Hazza bin Zayed Stadium",
+  "stadium_lat": 24.2456,
+  "stadium_lng": 55.7166,
+  "history_summary": "Al-Ain Football Club is a professional football club based in the city of Al Ain, in the Eastern Region of the Emirate of Abu Dhabi, the United Arab Emirates. It is one of many sport sections of the multi-sports club Al Ain Sports and Cultural Club.",
+  "key_achievements": [
+   "4× UAE Pro League",
+   "1× AFC Champions League Elite",
+   "1× UAE League Cup"
+  ],
+  "best_moments": [
+   "Won the 2017–18 UAE Pro-League",
+   "Won the 2017–18 UAE President's Cup",
+   "Won the 2014–15 Arabian Gulf League"
+  ],
+  "source": "Wikidata Q812720; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q812720"
+ },
+ {
+  "league": "Qatar Stars League",
+  "name": "Al Sadd Sports Club",
+  "short_code": "ASS",
+  "aliases": [
+   "al sadd sc",
+   "al sadd sports club",
+   "al-sadd s.c."
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Jassim Bin Hamad Stadium",
+  "stadium_lat": 25.26736,
+  "stadium_lng": 51.48425,
+  "history_summary": "Al-Sadd Sports Club is a Qatari sports club based in the Al-Sadd district of the capital city Doha. It is best known for its association football team, which competes in the top level of Qatari football, the Qatar Stars League.",
+  "key_achievements": [
+   "5× Qatar Stars League",
+   "4× Emir Cup",
+   "2× AFC Champions League Elite"
+  ],
+  "best_moments": [
+   "Won the 2025–26 Qatar Stars League",
+   "Won the 2021 Emir of Qatar Cup",
+   "Won the 2020 Emir of Qatar Cup"
+  ],
+  "source": "Wikidata Q283545; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q283545"
+ },
+ {
+  "league": "Tunisian Ligue 1",
+  "name": "Espérance Sportive de Tunis",
+  "short_code": "EST",
+  "aliases": [
+   "es tunis",
+   "espérance de tunis",
+   "espérance sportive de tunis",
+   "espérance tunis",
+   "est"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Olympic Stadium of Radès",
+  "stadium_lat": 36.74778,
+  "stadium_lng": 10.27278,
+  "history_summary": "Espérance Sportive de Tunis and in Arabic: الترجي الرياضي التونسي, romanized: (Attaraji ar-Riyāḍi Attūnisī ), or simply as Attaraji, is a Tunisian professional sports club founded on 15 January 1919 in the Bab Souika neighborhood of Tunis. Its football section has competed in the Tunisian Professional League 1 continuously since 1936.",
+  "key_achievements": [
+   "20× Tunisian Ligue Professionnelle 1",
+   "5× Tunisian Super Cup",
+   "4× CAF Champions League"
+  ],
+  "best_moments": [
+   "Won the 2023–24 Tunisian Super Cup",
+   "Won the 2020–21 Tunisian Super Cup",
+   "Won the 2018 CAF Champions League"
+  ],
+  "source": "Wikidata Q44897; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q44897"
+ },
+ {
+  "league": "Indian Super League",
+  "name": "Mumbai City FC",
+  "short_code": "MC",
+  "aliases": [
+   "mumbai city fc",
+   "mumbai city football club"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Mumbai Football Arena",
+  "stadium_lat": 19.12945,
+  "stadium_lng": 72.83616,
+  "history_summary": "Mumbai City FC is an Indian professional football club based in Mumbai, Maharashtra. They compete in the Indian Super League, the top tier of the Indian football league system.",
+  "key_achievements": [
+   "Founded in 2014"
+  ],
+  "best_moments": [
+   "Founded in 2014",
+   "Plays home games at Mumbai Football Arena"
+  ],
+  "source": "Wikidata Q16845355; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q16845355"
+ },
+ {
+  "league": "K League 1",
+  "name": "Ulsan HD FC",
+  "short_code": "UH",
+  "aliases": [
+   "hyundai horang-i football club",
+   "ulsan hd fc",
+   "ulsan hyundai fc",
+   "ulsan hyundai football club",
+   "ulsan hyundai horang-i",
+   "ulsan hyundai horang-i fc"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Ulsan Munsu Football Stadium",
+  "stadium_lat": 35.53528,
+  "stadium_lng": 129.25944,
+  "history_summary": "Ulsan HD FC, formerly Ulsan Hyundai FC, is a South Korean professional football club based in Ulsan that competes in the K League 1, the top tier of South Korean football league system. Founded in 1983 as Hyundai Horang-i, they joined the K League in 1984.",
+  "key_achievements": [
+   "3× K League 1",
+   "2× AFC Champions League Elite",
+   "2× Adidas Cup"
+  ],
+  "best_moments": [
+   "Won the 2024 K League 1",
+   "Won the 2020 AFC Champions League",
+   "Won the 2017 Korean FA Cup"
+  ],
+  "source": "Wikidata Q129673; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q129673"
+ },
+ {
+  "league": "NFL",
+  "name": "New England Patriots",
+  "short_code": "NEP",
+  "aliases": [
+   "boston patriots",
+   "new england patriots",
+   "patriots",
+   "pats",
+   "the new england patriots"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Gillette Stadium",
+  "stadium_lat": 42.09094,
+  "stadium_lng": -71.26434,
+  "history_summary": "The New England Patriots are a professional American football team based in the Greater Boston area. The Patriots compete in the National Football League (NFL) as a member of the American Football Conference (AFC) East division.",
+  "key_achievements": [
+   "Founded in 1959"
+  ],
+  "best_moments": [
+   "Founded in 1959",
+   "Plays home games at Gillette Stadium"
+  ],
+  "source": "Wikidata Q193390; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q193390"
+ },
+ {
+  "league": "NFL",
+  "name": "Pittsburgh Steelers",
+  "short_code": "PS",
+  "aliases": [
+   "pittsburgh pirates",
+   "pittsburgh steelers",
+   "rooneymen",
+   "steelers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Acrisure Stadium",
+  "stadium_lat": 40.44667,
+  "stadium_lng": -80.01583,
+  "history_summary": "The Pittsburgh Steelers are a professional American football team based in Pittsburgh. The Steelers compete in the National Football League (NFL) as a member of the American Football Conference (AFC) North division.",
+  "key_achievements": [
+   "Founded in 1933"
+  ],
+  "best_moments": [
+   "Founded in 1933",
+   "Plays home games at Acrisure Stadium"
+  ],
+  "source": "Wikidata Q191477; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q191477"
+ },
+ {
+  "league": "NFL",
+  "name": "San Francisco 49ers",
+  "short_code": "SFE",
+  "aliases": [
+   "49ers",
+   "forty niners football co. llc",
+   "forty niners football company llc",
+   "san francisco 49ers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Levi's Stadium",
+  "stadium_lat": 37.4034,
+  "stadium_lng": -121.97,
+  "history_summary": "The San Francisco 49ers are a professional American football team based in the San Francisco Bay Area. The 49ers compete in the National Football League (NFL) as a member of the National Football Conference (NFC) West division.",
+  "key_achievements": [
+   "Founded in 1946"
+  ],
+  "best_moments": [
+   "Founded in 1946",
+   "Plays home games at Levi's Stadium"
+  ],
+  "source": "Wikidata Q337758; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q337758"
+ },
+ {
+  "league": "NFL",
+  "name": "Philadelphia Eagles",
+  "short_code": "PE",
+  "aliases": [
+   "eagles",
+   "philadelphia eagles",
+   "the birds"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Lincoln Financial Field",
+  "stadium_lat": 39.90089,
+  "stadium_lng": -75.16776,
+  "history_summary": "The Philadelphia Eagles are a professional American football team based in Philadelphia. The Eagles compete in the National Football League (NFL) as a member of the National Football Conference (NFC) East division.",
+  "key_achievements": [
+   "1× NFC Championship Game"
+  ],
+  "best_moments": [
+   "Won the 2024 NFC Championship Game",
+   "Founded in 1933",
+   "Plays home games at Lincoln Financial Field"
+  ],
+  "source": "Wikidata Q219714; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q219714"
+ },
+ {
+  "league": "NFL",
+  "name": "Buffalo Bills",
+  "short_code": "BB",
+  "aliases": [
+   "buffalo bills"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Ralph Wilson Stadium",
+  "stadium_lat": 42.77361,
+  "stadium_lng": -78.78694,
+  "history_summary": "The Buffalo Bills are a professional American football team based in the Buffalo–Niagara Falls metropolitan area. The Bills compete in the National Football League (NFL) as a member of the American Football Conference (AFC) East division.",
+  "key_achievements": [
+   "Founded in 1960"
+  ],
+  "best_moments": [
+   "Founded in 1960",
+   "Plays home games at Ralph Wilson Stadium"
+  ],
+  "source": "Wikidata Q221626; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q221626"
+ },
+ {
+  "league": "NBA",
+  "name": "Chicago Bulls",
+  "short_code": "CB",
+  "aliases": [
+   "bulls",
+   "chicago bulls",
+   "the bulls"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "United Center",
+  "stadium_lat": 41.88056,
+  "stadium_lng": -87.67417,
+  "history_summary": "The Chicago Bulls are an American professional basketball team based in Chicago. The Bulls compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference.",
+  "key_achievements": [
+   "6× National Basketball Association",
+   "1× McDonald's Championship"
+  ],
+  "best_moments": [
+   "Won the 1997–98 NBA season",
+   "Won the 1997 McDonald's Championship",
+   "Won the 1996–97 NBA season"
+  ],
+  "source": "Wikidata Q128109; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q128109"
+ },
+ {
+  "league": "NBA",
+  "name": "Miami Heat",
+  "short_code": "MH",
+  "aliases": [
+   "heat",
+   "miami heat"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Kaseya Center",
+  "stadium_lat": 25.78139,
+  "stadium_lng": -80.18806,
+  "history_summary": "The Miami Heat are an American professional basketball team based in Miami. The Heat compete in the National Basketball Association (NBA) as a member of the Southeast Division of the Eastern Conference.",
+  "key_achievements": [
+   "3× National Basketball Association"
+  ],
+  "best_moments": [
+   "Won the 2012–13 NBA season",
+   "Won the 2011–12 NBA season",
+   "Won the 2005–06 NBA season"
+  ],
+  "source": "Wikidata Q169138; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q169138"
+ },
+ {
+  "league": "NBA",
+  "name": "New York Knicks",
+  "short_code": "NYK",
+  "aliases": [
+   "knicks",
+   "minutemen",
+   "new york knickerbockers",
+   "new york knicks",
+   "nyk"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Madison Square Garden",
+  "stadium_lat": 40.7505,
+  "stadium_lng": -73.99345,
+  "history_summary": "The New York Knickerbockers, commonly called the New York Knicks, are an American professional basketball team based in the New York City borough of Manhattan. The Knicks compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference.",
+  "key_achievements": [
+   "2× National Basketball Association",
+   "1× McDonald's Championship",
+   "1× NBA Cup"
+  ],
+  "best_moments": [
+   "Won the 2025 NBA Cup",
+   "Won the 1990 McDonald's Championship",
+   "Won the 1972–73 NBA season"
+  ],
+  "source": "Wikidata Q131364; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q131364"
+ },
+ {
+  "league": "NBA",
+  "name": "San Antonio Spurs",
+  "short_code": "SAS",
+  "aliases": [
+   "dallas chaparrals",
+   "san antonio spurs",
+   "texas chaparrals"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Frost Bank Center",
+  "stadium_lat": 29.42694,
+  "stadium_lng": -98.4375,
+  "history_summary": "The San Antonio Spurs are an American professional basketball team based in San Antonio. The Spurs compete in the National Basketball Association (NBA) as a member of the Southwest Division of the Western Conference.",
+  "key_achievements": [
+   "5× National Basketball Association",
+   "1× McDonald's Championship"
+  ],
+  "best_moments": [
+   "Won the 2013–14 NBA season",
+   "Won the 2006–07 NBA season",
+   "Won the 2004–05 NBA season"
+  ],
+  "source": "Wikidata Q159729; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q159729"
+ },
+ {
+  "league": "NBA",
+  "name": "Oklahoma City Thunder",
+  "short_code": "OCT",
+  "aliases": [
+   "okc thunder",
+   "oklahoma city thunder"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Paycom Center",
+  "stadium_lat": 35.46333,
+  "stadium_lng": -97.515,
+  "history_summary": "The Oklahoma City Thunder are an American professional basketball team based in Oklahoma City. The Thunder compete in the National Basketball Association (NBA) as a member of the Northwest Division of the Western Conference.",
+  "key_achievements": [
+   "1× NBA Finals"
+  ],
+  "best_moments": [
+   "Won the 2025 NBA Finals",
+   "Founded in 1967",
+   "Plays home games at Paycom Center"
+  ],
+  "source": "Wikidata Q180950; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q180950"
+ },
+ {
+  "league": "MLB",
+  "name": "Chicago Cubs",
+  "short_code": "CC",
+  "aliases": [
+   "chicago colts",
+   "chicago cubs",
+   "chicago orphans",
+   "chicago white stockings",
+   "chicago whites",
+   "colts",
+   "cubbies",
+   "cubs",
+   "north siders",
+   "orphans",
+   "remnants"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Wrigley Field",
+  "stadium_lat": 41.94806,
+  "stadium_lng": -87.65556,
+  "history_summary": "The Chicago Cubs are an American professional baseball team based in Chicago. The Cubs compete in Major League Baseball (MLB) as a member club of the National League (NL) Central Division.",
+  "key_achievements": [
+   "3× Major League Baseball",
+   "2× World Series",
+   "1× 1908 Major League Baseball season"
+  ],
+  "best_moments": [
+   "Won the 2016 Major League Baseball season",
+   "Won the 2016 World Series",
+   "Won the 2016 National League Championship Series"
+  ],
+  "source": "Wikidata Q246782; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q246782"
+ },
+ {
+  "league": "MLB",
+  "name": "St. Louis Cardinals",
+  "short_code": "SLC",
+  "aliases": [
+   "brown stockings",
+   "browns",
+   "cardinals",
+   "cards",
+   "perfectos",
+   "red birds",
+   "saint louis cardinals",
+   "st. louis brown stockings",
+   "st. louis browns",
+   "st. louis cardinals",
+   "st. louis perfectos"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Busch Stadium",
+  "stadium_lat": 38.6225,
+  "stadium_lng": -90.19306,
+  "history_summary": "The St. Louis Cardinals are an American professional baseball team based in St.",
+  "key_achievements": [
+   "11× Major League Baseball",
+   "11× World Series",
+   "7× National League Championship Series"
+  ],
+  "best_moments": [
+   "Won the 2013 National League Championship Series",
+   "Won the 2012 National League Wild Card Game",
+   "Won the 2011 Major League Baseball season"
+  ],
+  "source": "Wikidata Q504309; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q504309"
+ },
+ {
+  "league": "MLB",
+  "name": "San Francisco Giants",
+  "short_code": "SFG",
+  "aliases": [
+   "giants",
+   "gothams",
+   "new york giants",
+   "new york gothams",
+   "san francisco giants",
+   "sf giants",
+   "sfg"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Oracle Park",
+  "stadium_lat": 37.77833,
+  "stadium_lng": -122.38944,
+  "history_summary": "The San Francisco Giants are an American professional baseball team based in San Francisco. The Giants compete in Major League Baseball (MLB) as a member club of the National League (NL) West Division.",
+  "key_achievements": [
+   "5× National League Championship Series",
+   "3× Major League Baseball",
+   "3× World Series"
+  ],
+  "best_moments": [
+   "Won the 2014 Major League Baseball season",
+   "Won the 2014 World Series",
+   "Won the 2014 National League Championship Series"
+  ],
+  "source": "Wikidata Q308966; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q308966"
+ },
+ {
+  "league": "MLB",
+  "name": "Toronto Blue Jays",
+  "short_code": "TBJ",
+  "aliases": [
+   "blue jays",
+   "bluejays",
+   "jays",
+   "tbj",
+   "toronto blue jays",
+   "toronto bluejays",
+   "toronto jays"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Rogers Centre",
+  "stadium_lat": 43.64139,
+  "stadium_lng": -79.38917,
+  "history_summary": "The Toronto Blue Jays are a Canadian professional baseball team based in Toronto. The Blue Jays compete in Major League Baseball (MLB) as a member club of the American League (AL) East Division.",
+  "key_achievements": [
+   "3× American League Championship Series",
+   "2× World Series",
+   "2× Major League Baseball"
+  ],
+  "best_moments": [
+   "Won the 2025 American League Championship Series",
+   "Won the 1993 World Series",
+   "Won the 1993 American League Championship Series"
+  ],
+  "source": "Wikidata Q650829; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q650829"
+ },
+ {
+  "league": "NHL",
+  "name": "Montreal Canadiens",
+  "short_code": "MC",
+  "aliases": [
+   "canadiens de montreal",
+   "canadiens de montréal",
+   "club de hockey canadien, inc.",
+   "habs",
+   "le club de hockey canadien",
+   "montreal canadiens"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Bell Centre",
+  "stadium_lat": 45.49611,
+  "stadium_lng": -73.56944,
+  "history_summary": "The Montreal Canadiens, officially Club de hockey Canadien and colloquially known as the Habs, are a professional ice hockey team based in Montreal. The Canadiens compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference.",
+  "key_achievements": [
+   "25× Q1215892",
+   "2× National Hockey Association"
+  ],
+  "best_moments": [
+   "Won the 1992-93 NHL season",
+   "Won the 1985–86 NHL season",
+   "Won the 1978–79 NHL season"
+  ],
+  "source": "Wikidata Q188143; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q188143"
+ },
+ {
+  "league": "NHL",
+  "name": "Toronto Maple Leafs",
+  "short_code": "TML",
+  "aliases": [
+   "maple leafs",
+   "the toronto maple leafs",
+   "toronto maple leafs"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Scotiabank Arena",
+  "stadium_lat": 43.64333,
+  "stadium_lng": -79.37917,
+  "history_summary": "The Toronto Maple Leafs, officially the Toronto Maple Leaf Hockey Club and colloquially known as the Leafs, are a professional ice hockey team based in Toronto. The Maple Leafs compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference.",
+  "key_achievements": [
+   "11× Q1215892"
+  ],
+  "best_moments": [
+   "Won the 1966–67 NHL season",
+   "Won the 1963–64 NHL season",
+   "Won the 1962–63 NHL season"
+  ],
+  "source": "Wikidata Q203384; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q203384"
+ },
+ {
+  "league": "NHL",
+  "name": "Detroit Red Wings",
+  "short_code": "DRW",
+  "aliases": [
+   "detroit red wings"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Little Caesars Arena",
+  "stadium_lat": 42.3412,
+  "stadium_lng": -83.0549,
+  "history_summary": "The Detroit Red Wings are a professional ice hockey team based in Detroit. The Red Wings compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference.",
+  "key_achievements": [
+   "11× Q1215892"
+  ],
+  "best_moments": [
+   "Won the 2007–08 NHL season",
+   "Won the 2001–02 NHL season",
+   "Won the 1997–98 NHL season"
+  ],
+  "source": "Wikidata Q194116; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q194116"
+ },
+ {
+  "league": "NHL",
+  "name": "Edmonton Oilers",
+  "short_code": "EO",
+  "aliases": [
+   "alberta oilers",
+   "edmonton oilers",
+   "oilers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Rogers Place",
+  "stadium_lat": 53.54694,
+  "stadium_lng": -113.49778,
+  "history_summary": "The Edmonton Oilers are a professional ice hockey team based in Edmonton. The Oilers compete in the National Hockey League (NHL) as a member of the Pacific Division in the Western Conference.",
+  "key_achievements": [
+   "5× Q1215892"
+  ],
+  "best_moments": [
+   "Won the 1989–90 NHL season",
+   "Won the 1987–88 NHL season",
+   "Won the 1986–87 NHL season"
+  ],
+  "source": "Wikidata Q205973; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q205973"
+ },
+ {
+  "league": "NHL",
+  "name": "Boston Bruins",
+  "short_code": "BB",
+  "aliases": [
+   "boston bruins",
+   "bruins"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "TD Garden",
+  "stadium_lat": 42.36639,
+  "stadium_lng": -71.06222,
+  "history_summary": "The Boston Bruins are a professional ice hockey team based in Boston. The Bruins compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference.",
+  "key_achievements": [
+   "6× Q1215892"
+  ],
+  "best_moments": [
+   "Won the 2010–11 NHL season",
+   "Won the 1971–72 NHL season",
+   "Won the 1969–70 NHL season"
+  ],
+  "source": "Wikidata Q194121; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q194121"
+ },
+ {
+  "league": "NHL",
+  "name": "Chicago Blackhawks",
+  "short_code": "CB",
+  "aliases": [
+   "chicago black hawks",
+   "chicago blackhawks",
+   "chicago stadium corporation",
+   "hawks"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "United Center",
+  "stadium_lat": 41.88056,
+  "stadium_lng": -87.67417,
+  "history_summary": "The Chicago Blackhawks are a professional ice hockey team based in Chicago. The Blackhawks compete in the National Hockey League (NHL) as a member of the Central Division in the Western Conference.",
+  "key_achievements": [
+   "6× Q1215892",
+   "1× Stanley Cup Finals"
+  ],
+  "best_moments": [
+   "Won the 2014–15 NHL season",
+   "Won the 2012–13 NHL season",
+   "Won the 2010 Stanley Cup Finals"
+  ],
+  "source": "Wikidata Q209636; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q209636"
+ },
+ {
+  "league": "NHL",
+  "name": "New York Rangers",
+  "short_code": "NYR",
+  "aliases": [
+   "new york rangers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Madison Square Garden",
+  "stadium_lat": 40.7505,
+  "stadium_lng": -73.99345,
+  "history_summary": "The New York Rangers are a professional ice hockey team based in New York City. The Rangers compete in the National Hockey League (NHL) as a member of the Metropolitan Division in the Eastern Conference.",
+  "key_achievements": [
+   "4× Q1215892"
+  ],
+  "best_moments": [
+   "Won the 1993-94 NHL season",
+   "Won the 1939–40 NHL season",
+   "Won the 1932-33 NHL season"
+  ],
+  "source": "Wikidata Q188984; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q188984"
+ },
+ {
+  "league": "NHL",
+  "name": "Florida Panthers",
+  "short_code": "FP",
+  "aliases": [
+   "florida panthers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Amerant Bank Arena",
+  "stadium_lat": 26.15833,
+  "stadium_lng": -80.32556,
+  "history_summary": "The Florida Panthers are a professional ice hockey team based in the Miami metropolitan area. The Panthers compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference.",
+  "key_achievements": [
+   "2× Stanley Cup playoffs",
+   "2× Stanley Cup Finals",
+   "1× Q1215892"
+  ],
+  "best_moments": [
+   "Won the 2025 Stanley Cup playoffs",
+   "Won the 2025 Stanley Cup Finals",
+   "Won the 2024 Stanley Cup playoffs"
+  ],
+  "source": "Wikidata Q204623; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q204623"
+ },
+ {
+  "league": "Canadian Football League",
+  "name": "Montreal Alouettes",
+  "short_code": "MA",
+  "aliases": [
+   "alouettes de montréal",
+   "als",
+   "la machine",
+   "les alouettes",
+   "les concordes",
+   "montreal alouette football club",
+   "montreal alouettes",
+   "montréal concordes"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Jarry Park Stadium",
+  "stadium_lat": 45.53278,
+  "stadium_lng": -73.62694,
+  "history_summary": "The Montreal Alouettes, colloquially known as the Als, are a professional Canadian football team based in Montreal. Founded in 1946, the team has disbanded and been re-established twice.",
+  "key_achievements": [
+   "7× Canadian Football League"
+  ],
+  "best_moments": [
+   "Won the 2010 CFL season",
+   "Won the 2009 CFL season",
+   "Won the 2002 CFL season"
+  ],
+  "source": "Wikidata Q576837; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q576837"
+ },
+ {
+  "league": "Canadian Football League",
+  "name": "BC Lions",
+  "short_code": "BL",
+  "aliases": [
+   "bc lions",
+   "british columbia lions"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "BC Place",
+  "stadium_lat": 49.27667,
+  "stadium_lng": -123.11194,
+  "history_summary": "The BC Lions are a professional Canadian football team based in Vancouver, British Columbia. The Lions compete in the West Division of the Canadian Football League (CFL), and play their home games at BC Place.",
+  "key_achievements": [
+   "8× Canadian Football League"
+  ],
+  "best_moments": [
+   "Won the 2011 CFL season",
+   "Won the 2006 CFL season",
+   "Won the 2000 CFL season"
+  ],
+  "source": "Wikidata Q919062; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q919062"
+ },
+ {
+  "league": "Canadian Football League",
+  "name": "Winnipeg Blue Bombers",
+  "short_code": "WBB",
+  "aliases": [
+   "winnipeg blue bombers"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Winnipeg Stadium",
+  "stadium_lat": 49.88957,
+  "stadium_lng": -97.19832,
+  "history_summary": "The Winnipeg Blue Bombers are a professional Canadian football team based in Winnipeg. The Blue Bombers compete in the Canadian Football League (CFL) as a member club of the league's West division.",
+  "key_achievements": [
+   "10× Canadian Football League",
+   "1× Grey Cup"
+  ],
+  "best_moments": [
+   "Won the 2021 CFL season",
+   "Won the 1990 CFL season",
+   "Won the 1988 CFL season"
+  ],
+  "source": "Wikidata Q2117549; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q2117549"
+ },
+ {
+  "league": "United Rugby Championship",
+  "name": "Leinster Rugby",
+  "short_code": "LR",
+  "aliases": [
+   "leinster",
+   "leinster rugby"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "RDS Arena",
+  "stadium_lat": 53.32561,
+  "stadium_lng": -6.22939,
+  "history_summary": "Leinster Rugby is one of the four professional provincial club rugby union teams from the island of Ireland. They compete in the United Rugby Championship and the European Rugby Champions Cup.",
+  "key_achievements": [
+   "10× United Rugby Championship",
+   "4× European Rugby Champions Cup",
+   "1× European Challenge Cup"
+  ],
+  "best_moments": [
+   "Won the 2025–26 United Rugby Championship",
+   "Won the 2024–25 United Rugby Championship",
+   "Won the 2020–21 Pro14"
+  ],
+  "source": "Wikidata Q1473374; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q1473374"
+ },
+ {
+  "league": "Top 14",
+  "name": "Stade Toulousain",
+  "short_code": "ST",
+  "aliases": [
+   "les rouge et noir",
+   "stade toulousain"
+  ],
+  "primary_color": "#FF0000",
+  "secondary_color": "#000000",
+  "stadium_name": "Stade Ernest-Wallon",
+  "stadium_lat": 43.62194,
+  "stadium_lng": 1.41556,
+  "history_summary": "Stade Toulousain, also referred to as Toulouse, is a professional rugby union club based in Toulouse, France. They compete in the Top 14, France's top division of rugby, and the European Rugby Champions Cup.",
+  "key_achievements": [
+   "24× Top 14",
+   "6× European Rugby Champions Cup",
+   "3× Challenge Yves du Manoir"
+  ],
+  "best_moments": [
+   "Won the Q47805177",
+   "Won the Q47807994",
+   "Won the 2024–25 Top 14 season"
+  ],
+  "source": "Wikidata Q431412; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q431412"
+ },
+ {
+  "league": "Super Rugby Pacific",
+  "name": "Crusaders",
+  "short_code": "CRU",
+  "aliases": [
+   "crusaders",
+   "crusaders (rugby union)",
+   "the crusaders"
+  ],
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#0B1017",
+  "stadium_name": "Rugby League Park",
+  "stadium_lat": -43.5437,
+  "stadium_lng": 172.6041,
+  "history_summary": "The Crusaders are a New Zealand professional rugby union team based in Christchurch, who compete in the Super Rugby competition. They are the most successful team in the competition's history and have won a total of 13 titles as well as two regionalised Super Rugby titles in 2020 and 2021.",
+  "key_achievements": [
+   "7× Super Rugby"
+  ],
+  "best_moments": [
+   "Won the Super Rugby Pacific 2023",
+   "Won the 2022 Super Rugby Pacific season",
+   "Won the Super Rugby Aotearoa 2021"
+  ],
+  "source": "Wikidata Q959847; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q959847"
+ }
+]

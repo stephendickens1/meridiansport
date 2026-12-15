@@ -8,10 +8,13 @@ from backend.chat.fx import FXConverter
 from backend.chat.matcher import EntityMatcher
 from backend.chat.youtube_provider import parse_item
 from backend.providers.thesportsdb import RateLimiter, TheSportsDBProvider
-from seed_data.dossiers import PLAYERS, TEAMS
-from seed_data.leagues import parse_leagues
+import json
+from pathlib import Path
 
-LEAGUES = [dict(lg, id=i + 1, is_mens_verified=1) for i, lg in enumerate(parse_leagues())]
+SEED = Path(__file__).resolve().parent.parent / "seed_data"
+TEAMS = json.loads((SEED / "teams.json").read_text(encoding="utf-8"))
+PLAYERS = json.loads((SEED / "players.json").read_text(encoding="utf-8"))
+LEAGUES = [dict(lg, id=i + 1, is_mens_verified=1) for i, lg in enumerate(json.loads((SEED / "leagues.json").read_text(encoding="utf-8")))]
 LID = {lg["name"]: lg["id"] for lg in LEAGUES}
 
 
@@ -94,3 +97,15 @@ def test_health_and_superchat_flow():
         assert c.get("/api/leaderboard").json()[0]["name"] == "Kansas City Chiefs"
         state = c.get("/api/state").json()
         assert "tier" not in str(state["slide"]["payload"].get("league", {}))   # tiers never reach the page
+
+
+def test_dossier_library_size_and_shape():
+    assert len(TEAMS) == 150 and len(PLAYERS) == 100
+    names = {l["name"] for l in LEAGUES}
+    for t in TEAMS:
+        assert t["league"] in names
+        assert -90 <= t["stadium_lat"] <= 90 and -180 <= t["stadium_lng"] <= 180
+        assert len(t["best_moments"]) >= 1
+    for p in PLAYERS:
+        assert p["career_clubs"], p["name"]
+        assert all(-90 <= c["lat"] <= 90 and -180 <= c["lng"] <= 180 for c in p["career_clubs"])

@@ -1,0 +1,4866 @@
+[
+ {
+  "name": "Lionel Messi",
+  "aliases": [
+   "messi",
+   "leo messi",
+   "lionel messi",
+   "la pulga",
+   "goat"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Barcelona",
+  "career_clubs": [
+   {
+    "name": "Barcelona",
+    "from": 2004,
+    "to": 2021,
+    "lat": 41.3809,
+    "lng": 2.1228
+   },
+   {
+    "name": "Paris Saint-Germain",
+    "from": 2021,
+    "to": 2023,
+    "lat": 48.8414,
+    "lng": 2.253
+   },
+   {
+    "name": "Inter Miami",
+    "from": 2023,
+    "to": null,
+    "lat": 26.1931,
+    "lng": -80.1611
+   }
+  ],
+  "honours": [
+   "FIFA World Cup 2022",
+   "8 Ballon d'Or awards",
+   "4 Champions Leagues",
+   "10 La Liga titles"
+  ],
+  "summary": "Barcelona's all-time top scorer and Argentina's World Cup-winning captain, widely regarded as one of the greatest players ever.",
+  "wikidata": "Q615"
+ },
+ {
+  "name": "Cristiano Ronaldo",
+  "aliases": [
+   "ronaldo",
+   "cristiano",
+   "cr7",
+   "cristiano ronaldo"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "Sporting CP",
+    "from": 2002,
+    "to": 2003,
+    "lat": 38.7614,
+    "lng": -9.1608
+   },
+   {
+    "name": "Manchester United",
+    "from": 2003,
+    "to": 2009,
+    "lat": 53.4631,
+    "lng": -2.2913
+   },
+   {
+    "name": "Real Madrid",
+    "from": 2009,
+    "to": 2018,
+    "lat": 40.4531,
+    "lng": -3.6883
+   },
+   {
+    "name": "Juventus",
+    "from": 2018,
+    "to": 2021,
+    "lat": 45.1096,
+    "lng": 7.6413
+   },
+   {
+    "name": "Al Nassr",
+    "from": 2023,
+    "to": null,
+    "lat": 24.72931,
+    "lng": 46.62369
+   }
+  ],
+  "honours": [
+   "5 Champions Leagues",
+   "5 Ballon d'Or awards",
+   "UEFA Euro 2016",
+   "All-time top international scorer"
+  ],
+  "summary": "Prolific Portuguese forward and Real Madrid's record goalscorer, with league titles in England, Spain and Italy.",
+  "wikidata": "Q11571"
+ },
+ {
+  "name": "Erling Haaland",
+  "aliases": [
+   "haaland",
+   "erling haaland",
+   "erling"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Manchester City",
+  "best_known_for": "Manchester City",
+  "career_clubs": [
+   {
+    "name": "Molde",
+    "from": 2017,
+    "to": 2019,
+    "lat": 62.7347,
+    "lng": 7.153
+   },
+   {
+    "name": "RB Salzburg",
+    "from": 2019,
+    "to": 2020,
+    "lat": 47.8164,
+    "lng": 12.9983
+   },
+   {
+    "name": "Borussia Dortmund",
+    "from": 2020,
+    "to": 2022,
+    "lat": 51.4926,
+    "lng": 7.4519
+   },
+   {
+    "name": "Manchester City",
+    "from": 2022,
+    "to": null,
+    "lat": 53.4831,
+    "lng": -2.2004
+   }
+  ],
+  "honours": [
+   "UEFA Champions League 2023",
+   "Premier League titles",
+   "Premier League single-season scoring record (36)"
+  ],
+  "summary": "Norwegian striker who broke the Premier League's single-season scoring record in his debut campaign.",
+  "wikidata": "Q28967995"
+ },
+ {
+  "name": "Kylian Mbappé",
+  "aliases": [
+   "mbappe",
+   "mbappé",
+   "kylian mbappe",
+   "kylian"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Real Madrid",
+  "best_known_for": "Paris Saint-Germain",
+  "career_clubs": [
+   {
+    "name": "Monaco",
+    "from": 2015,
+    "to": 2018,
+    "lat": 43.7276,
+    "lng": 7.4155
+   },
+   {
+    "name": "Paris Saint-Germain",
+    "from": 2017,
+    "to": 2024,
+    "lat": 48.8414,
+    "lng": 2.253
+   },
+   {
+    "name": "Real Madrid",
+    "from": 2024,
+    "to": null,
+    "lat": 40.4531,
+    "lng": -3.6883
+   }
+  ],
+  "honours": [
+   "FIFA World Cup 2018",
+   "PSG's all-time top scorer",
+   "World Cup final hat-trick (2022)"
+  ],
+  "summary": "French forward who won the World Cup at 19 and scored a hat-trick in the 2022 final.",
+  "wikidata": "Q21621995"
+ },
+ {
+  "name": "Thierry Henry",
+  "aliases": [
+   "henry",
+   "thierry henry",
+   "titi"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Arsenal",
+  "career_clubs": [
+   {
+    "name": "Monaco",
+    "from": 1994,
+    "to": 1999,
+    "lat": 43.7276,
+    "lng": 7.4155
+   },
+   {
+    "name": "Juventus",
+    "from": 1999,
+    "to": 1999,
+    "lat": 45.1096,
+    "lng": 7.6413
+   },
+   {
+    "name": "Arsenal",
+    "from": 1999,
+    "to": 2007,
+    "lat": 51.5549,
+    "lng": -0.1084
+   },
+   {
+    "name": "Barcelona",
+    "from": 2007,
+    "to": 2010,
+    "lat": 41.3809,
+    "lng": 2.1228
+   },
+   {
+    "name": "New York Red Bulls",
+    "from": 2010,
+    "to": 2014,
+    "lat": 40.7369,
+    "lng": -74.1503
+   }
+  ],
+  "honours": [
+   "FIFA World Cup 1998",
+   "UEFA Euro 2000",
+   "Champions League 2009",
+   "Arsenal's all-time top scorer"
+  ],
+  "summary": "Arsenal's record goalscorer and talisman of the unbeaten 'Invincibles'.",
+  "wikidata": "Q45901"
+ },
+ {
+  "name": "Zinedine Zidane",
+  "aliases": [
+   "zidane",
+   "zizou",
+   "zinedine zidane"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "Cannes",
+    "from": 1989,
+    "to": 1992,
+    "lat": 43.55083,
+    "lng": 6.96556
+   },
+   {
+    "name": "Bordeaux",
+    "from": 1992,
+    "to": 1996,
+    "lat": 44.89735,
+    "lng": -0.56128
+   },
+   {
+    "name": "Juventus",
+    "from": 1996,
+    "to": 2001,
+    "lat": 45.1096,
+    "lng": 7.6413
+   },
+   {
+    "name": "Real Madrid",
+    "from": 2001,
+    "to": 2006,
+    "lat": 40.4531,
+    "lng": -3.6883
+   }
+  ],
+  "honours": [
+   "FIFA World Cup 1998",
+   "UEFA Euro 2000",
+   "Champions League 2002",
+   "Ballon d'Or 1998"
+  ],
+  "summary": "Two headers in the 1998 World Cup final and a famous volley in the 2002 Champions League final defined a magical career.",
+  "wikidata": "Q1835"
+ },
+ {
+  "name": "Steven Gerrard",
+  "aliases": [
+   "gerrard",
+   "stevie g",
+   "steven gerrard"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Liverpool",
+  "career_clubs": [
+   {
+    "name": "Liverpool",
+    "from": 1998,
+    "to": 2015,
+    "lat": 53.4308,
+    "lng": -2.9608
+   },
+   {
+    "name": "LA Galaxy",
+    "from": 2015,
+    "to": 2016,
+    "lat": 33.8644,
+    "lng": -118.2611
+   }
+  ],
+  "honours": [
+   "Champions League 2005",
+   "UEFA Cup 2001",
+   "2 FA Cups"
+  ],
+  "summary": "Liverpool's inspirational captain who led the Istanbul comeback in 2005.",
+  "wikidata": "Q459830"
+ },
+ {
+  "name": "Tom Brady",
+  "aliases": [
+   "brady",
+   "tom brady",
+   "tb12"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "New England Patriots",
+    "from": 2000,
+    "to": 2019,
+    "lat": 42.0909,
+    "lng": -71.2643
+   },
+   {
+    "name": "Tampa Bay Buccaneers",
+    "from": 2020,
+    "to": 2022,
+    "lat": 27.9759,
+    "lng": -82.5033
+   }
+  ],
+  "honours": [
+   "7 Super Bowl titles (record)",
+   "5 Super Bowl MVPs",
+   "3 NFL MVPs"
+  ],
+  "summary": "The most decorated quarterback in NFL history, winning six titles in New England and a seventh in Tampa Bay.",
+  "wikidata": "Q313381"
+ },
+ {
+  "name": "Patrick Mahomes",
+  "aliases": [
+   "mahomes",
+   "patrick mahomes",
+   "pat mahomes",
+   "showtime"
+  ],
+  "sport": "nfl",
+  "is_retired": 0,
+  "current_team": "Kansas City Chiefs",
+  "best_known_for": "Kansas City Chiefs",
+  "career_clubs": [
+   {
+    "name": "Kansas City Chiefs",
+    "from": 2017,
+    "to": null,
+    "lat": 39.08583,
+    "lng": -94.55694
+   }
+  ],
+  "honours": [
+   "3 Super Bowl titles",
+   "3 Super Bowl MVPs",
+   "2 NFL MVPs"
+  ],
+  "summary": "Improvising quarterback who turned the Chiefs into the NFL's dominant force of the 2020s.",
+  "wikidata": "Q19667998"
+ },
+ {
+  "name": "LeBron James",
+  "aliases": [
+   "lebron",
+   "lebron james",
+   "king james",
+   "bron",
+   "lbj"
+  ],
+  "sport": "nba",
+  "is_retired": 0,
+  "current_team": "Los Angeles Lakers",
+  "best_known_for": "Los Angeles Lakers",
+  "career_clubs": [
+   {
+    "name": "Cleveland Cavaliers",
+    "from": 2003,
+    "to": 2010,
+    "lat": 41.4965,
+    "lng": -81.6882
+   },
+   {
+    "name": "Miami Heat",
+    "from": 2010,
+    "to": 2014,
+    "lat": 25.7814,
+    "lng": -80.187
+   },
+   {
+    "name": "Cleveland Cavaliers",
+    "from": 2014,
+    "to": 2018,
+    "lat": 41.4965,
+    "lng": -81.6882
+   },
+   {
+    "name": "Los Angeles Lakers",
+    "from": 2018,
+    "to": null,
+    "lat": 34.043,
+    "lng": -118.2673
+   }
+  ],
+  "honours": [
+   "4 NBA championships",
+   "4 NBA MVPs",
+   "NBA all-time leading scorer"
+  ],
+  "summary": "NBA's all-time leading scorer, champion with three different franchises.",
+  "wikidata": "Q36159"
+ },
+ {
+  "name": "Stephen Curry",
+  "aliases": [
+   "curry",
+   "steph curry",
+   "stephen curry",
+   "chef curry",
+   "steph"
+  ],
+  "sport": "nba",
+  "is_retired": 0,
+  "current_team": "Golden State Warriors",
+  "best_known_for": "Golden State Warriors",
+  "career_clubs": [
+   {
+    "name": "Golden State Warriors",
+    "from": 2009,
+    "to": null,
+    "lat": 37.768,
+    "lng": -122.3877
+   }
+  ],
+  "honours": [
+   "4 NBA championships",
+   "2 NBA MVPs (one unanimous)",
+   "NBA all-time three-point leader"
+  ],
+  "summary": "The greatest shooter in basketball history, whose range redefined the modern game.",
+  "wikidata": "Q352159"
+ },
+ {
+  "name": "Michael Jordan",
+  "aliases": [
+   "jordan",
+   "michael jordan",
+   "mj",
+   "air jordan"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Chicago Bulls",
+    "from": 1984,
+    "to": 1998,
+    "lat": 41.8807,
+    "lng": -87.6742
+   },
+   {
+    "name": "Washington Wizards",
+    "from": 2001,
+    "to": 2003,
+    "lat": 38.8981,
+    "lng": -77.0209
+   }
+  ],
+  "honours": [
+   "6 NBA championships",
+   "6 Finals MVPs",
+   "5 NBA MVPs"
+  ],
+  "summary": "Led the Chicago Bulls to two three-peats in the 1990s; a global icon of the sport.",
+  "wikidata": "Q41421"
+ },
+ {
+  "name": "Shohei Ohtani",
+  "aliases": [
+   "ohtani",
+   "shohei ohtani",
+   "shotime",
+   "sho"
+  ],
+  "sport": "mlb",
+  "is_retired": 0,
+  "current_team": "Los Angeles Dodgers",
+  "best_known_for": "Los Angeles Dodgers",
+  "career_clubs": [
+   {
+    "name": "Hokkaido Nippon-Ham Fighters",
+    "from": 2013,
+    "to": 2017,
+    "lat": 42.99,
+    "lng": 141.55
+   },
+   {
+    "name": "Los Angeles Angels",
+    "from": 2018,
+    "to": 2023,
+    "lat": 33.8003,
+    "lng": -117.8827
+   },
+   {
+    "name": "Los Angeles Dodgers",
+    "from": 2024,
+    "to": null,
+    "lat": 34.0739,
+    "lng": -118.24
+   }
+  ],
+  "honours": [
+   "World Series titles with the Dodgers",
+   "Multiple MVP awards",
+   "First 50 HR / 50 SB season (2024)"
+  ],
+  "summary": "Two-way phenomenon who pitches and hits at an elite level, recalling Babe Ruth.",
+  "wikidata": "Q4391858"
+ },
+ {
+  "name": "Derek Jeter",
+  "aliases": [
+   "jeter",
+   "derek jeter",
+   "the captain",
+   "mr november"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "New York Yankees",
+  "career_clubs": [
+   {
+    "name": "New York Yankees",
+    "from": 1995,
+    "to": 2014,
+    "lat": 40.8296,
+    "lng": -73.9262
+   }
+  ],
+  "honours": [
+   "5 World Series titles",
+   "14× All-Star",
+   "Hall of Fame (2020)"
+  ],
+  "summary": "The Yankees' captain and shortstop for two decades, defined by clutch October moments.",
+  "wikidata": "Q353511"
+ },
+ {
+  "name": "Arda Güler",
+  "aliases": [
+   "arda guler",
+   "arda güler",
+   "guler",
+   "güler",
+   "arda"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Real Madrid",
+  "best_known_for": "Fenerbahçe",
+  "career_clubs": [
+   {
+    "name": "Fenerbahçe",
+    "from": 2021,
+    "to": 2023,
+    "lat": 40.9878,
+    "lng": 29.0369
+   },
+   {
+    "name": "Real Madrid",
+    "from": 2023,
+    "to": null,
+    "lat": 40.4531,
+    "lng": -3.6883
+   }
+  ],
+  "honours": [
+   "La Liga title 2024",
+   "Champions League 2024",
+   "Turkish Cup 2023"
+  ],
+  "summary": "Gifted Turkish playmaker who left Fenerbahçe for Real Madrid as a teenager.",
+  "wikidata": "Q108159340"
+ },
+ {
+  "name": "Pelé",
+  "aliases": [
+   "pele"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Santos F.C.",
+  "career_clubs": [
+   {
+    "name": "Santos F.C.",
+    "from": 1956,
+    "to": 1974,
+    "lat": -23.95111,
+    "lng": -46.33889
+   },
+   {
+    "name": "New York Cosmos",
+    "from": 1975,
+    "to": 1977,
+    "lat": 40.81373,
+    "lng": -74.07443
+   }
+  ],
+  "honours": [
+   "World Cup Golden Ball",
+   "Ballon d'Or Dream Team",
+   "FIFA Player of the Century",
+   "Marca Leyenda"
+  ],
+  "summary": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward. Widely regarded as one of the greatest players in history, he was among the most successful and popular sports figures of the 20th century.",
+  "source": "Wikidata Q12897; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q12897"
+ },
+ {
+  "name": "Diego Maradona",
+  "aliases": [
+   "diego maradona",
+   "maradona"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "SSC Napoli",
+  "career_clubs": [
+   {
+    "name": "Argentinos Juniors",
+    "from": 1969,
+    "to": 1981,
+    "lat": -34.60603,
+    "lng": -58.47258
+   },
+   {
+    "name": "Boca Juniors",
+    "from": 1981,
+    "to": 1982,
+    "lat": -34.62956,
+    "lng": -58.35958
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 1982,
+    "to": 1984,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "SSC Napoli",
+    "from": 1984,
+    "to": 1991,
+    "lat": 40.82797,
+    "lng": 14.19301
+   },
+   {
+    "name": "Sevilla FC",
+    "from": 1992,
+    "to": 1993,
+    "lat": 37.38388,
+    "lng": -5.97047
+   },
+   {
+    "name": "Newell's Old Boys",
+    "from": 1993,
+    "to": 1994,
+    "lat": -32.95606,
+    "lng": -60.66144
+   },
+   {
+    "name": "Boca Juniors",
+    "from": 1995,
+    "to": 1997,
+    "lat": -34.62956,
+    "lng": -58.35958
+   }
+  ],
+  "honours": [
+   "World Cup Golden Ball",
+   "FIFA Player of the Century",
+   "diamond Konex award",
+   "L'Équipe Champion of Champions"
+  ],
+  "summary": "Diego Armando Maradona was an Argentine professional football player and manager. Widely regarded as one of the greatest players of all time, he was an attacking midfielder renowned for his exceptional creativity, vision, passing, ball control, dribbling, and free-kick taking.",
+  "source": "Wikidata Q17515; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q17515"
+ },
+ {
+  "name": "Johan Cruyff",
+  "aliases": [
+   "cruyff",
+   "johan cruyff"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "AFC Ajax",
+  "career_clubs": [
+   {
+    "name": "AFC Ajax",
+    "from": 1964,
+    "to": 1973,
+    "lat": 52.31417,
+    "lng": 4.94194
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 1973,
+    "to": 1978,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Los Angeles Aztecs",
+    "from": 1979,
+    "to": 1979,
+    "lat": 34.0429,
+    "lng": -118.152
+   },
+   {
+    "name": "Washington Diplomats",
+    "from": 1980,
+    "to": 1981,
+    "lat": 38.89,
+    "lng": -76.97194
+   },
+   {
+    "name": "Levante UD",
+    "from": 1981,
+    "to": 1981,
+    "lat": 39.49472,
+    "lng": -0.36417
+   },
+   {
+    "name": "AFC Ajax",
+    "from": 1981,
+    "to": 1983,
+    "lat": 52.31417,
+    "lng": 4.94194
+   },
+   {
+    "name": "Feyenoord Rotterdam",
+    "from": 1983,
+    "to": 1984,
+    "lat": 51.89389,
+    "lng": 4.52325
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "Don Balón Award",
+   "Saint George's Cross",
+   "UEFA President's Award"
+  ],
+  "summary": "Hendrik Johannes Cruijff, internationally known as Johan Cruyff was a Dutch professional football player and manager. Regarded as one of the greatest players in history and as the greatest Dutch footballer ever, he won the Ballon d'Or three times, in 1971, 1973, and 1974.",
+  "source": "Wikidata Q17163; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q17163"
+ },
+ {
+  "name": "Franz Beckenbauer",
+  "aliases": [
+   "beckenbauer",
+   "franz beckenbauer"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Bayern Munich",
+  "career_clubs": [
+   {
+    "name": "FC Bayern Munich",
+    "from": 1965,
+    "to": 1977,
+    "lat": 48.21878,
+    "lng": 11.62475
+   },
+   {
+    "name": "New York Cosmos",
+    "from": 1977,
+    "to": 1980,
+    "lat": 40.81373,
+    "lng": -74.07443
+   },
+   {
+    "name": "Hamburger SV",
+    "from": 1980,
+    "to": 1982,
+    "lat": 53.58694,
+    "lng": 9.89861
+   },
+   {
+    "name": "New York Cosmos",
+    "from": 1983,
+    "to": 1983,
+    "lat": 40.81373,
+    "lng": -74.07443
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "German Football Hall of Fame",
+   "Germany's Sports Hall of Fame",
+   "Bravo Otto"
+  ],
+  "summary": "Franz Anton Beckenbauer was a German professional football player, manager, and official. Nicknamed der Kaiser, he is widely regarded as one of the greatest and most influential players of all time.",
+  "source": "Wikidata Q4457; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q4457"
+ },
+ {
+  "name": "Ronaldo",
+  "aliases": [
+   "ronaldo",
+   "ronaldo brazilian footballer"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Inter Milan",
+  "career_clubs": [
+   {
+    "name": "Cruzeiro E.C.",
+    "from": 1993,
+    "to": 1994,
+    "lat": -19.86583,
+    "lng": -43.97083
+   },
+   {
+    "name": "PSV Eindhoven",
+    "from": 1994,
+    "to": 1996,
+    "lat": 51.4417,
+    "lng": 5.4674
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 1996,
+    "to": 1997,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Inter Milan",
+    "from": 1997,
+    "to": 2002,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2002,
+    "to": 2007,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "AC Milan",
+    "from": 2007,
+    "to": 2008,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "S.C. Corinthians Paulista",
+    "from": 2009,
+    "to": 2011,
+    "lat": -23.54556,
+    "lng": -46.474
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "European Golden Shoe",
+   "World Cup Golden Ball",
+   "Ballon d'Or Dream Team"
+  ],
+  "summary": "Ronaldo Luís Nazário de Lima, mononymously known as Ronaldo, is a Brazilian former professional footballer who played as a striker. He is the former owner and president of Segunda División club Real Valladolid.",
+  "source": "Wikidata Q529207; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q529207"
+ },
+ {
+  "name": "Ronaldinho",
+  "aliases": [
+   "ronaldinho"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Barcelona",
+  "career_clubs": [
+   {
+    "name": "Grêmio FBPA",
+    "from": 1998,
+    "to": 2001,
+    "lat": -29.97344,
+    "lng": -51.1944
+   },
+   {
+    "name": "Paris Saint-Germain FC",
+    "from": 2001,
+    "to": 2003,
+    "lat": 48.84145,
+    "lng": 2.25305
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2003,
+    "to": 2008,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "AC Milan",
+    "from": 2008,
+    "to": 2010,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Clube de Regatas do Flamengo",
+    "from": 2011,
+    "to": 2012,
+    "lat": -22.91222,
+    "lng": -43.23028
+   },
+   {
+    "name": "Clube Atlético Mineiro",
+    "from": 2012,
+    "to": 2014,
+    "lat": -19.93056,
+    "lng": -44.01611
+   },
+   {
+    "name": "Querétaro F.C.",
+    "from": 2014,
+    "to": 2015,
+    "lat": 20.57778,
+    "lng": -100.36639
+   },
+   {
+    "name": "Fluminense F.C.",
+    "from": 2015,
+    "to": 2015,
+    "lat": -22.91222,
+    "lng": -43.23028
+   },
+   {
+    "name": "S.C. Ravenna Sport",
+    "from": 2026,
+    "to": null,
+    "lat": 44.40639,
+    "lng": 12.19472
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "FIFA World Player of the Year",
+   "Prêmio Machado de Assis",
+   "South American Footballer of the Year"
+  ],
+  "summary": "Ronaldo de Assis Moreira, commonly known as Ronaldinho Gaúcho or simply Ronaldinho, is a Brazilian professional footballer who plays as an attacking midfielder or left winger for Serie C club Ravenna. Widely regarded as one of the greatest players of all time, he is the only player in history to have won a FIFA World Cup, a Copa América,…",
+  "source": "Wikidata Q39444; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q39444"
+ },
+ {
+  "name": "Kaká",
+  "aliases": [
+   "kaka"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "AC Milan",
+  "career_clubs": [
+   {
+    "name": "Clube de Regatas do Flamengo",
+    "from": 1999,
+    "to": 2003,
+    "lat": -22.91222,
+    "lng": -43.23028
+   },
+   {
+    "name": "AC Milan",
+    "from": 2003,
+    "to": 2009,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2009,
+    "to": 2013,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "AC Milan",
+    "from": 2013,
+    "to": 2014,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "São Paulo FC",
+    "from": 2014,
+    "to": 2014,
+    "lat": -23.60012,
+    "lng": -46.72016
+   },
+   {
+    "name": "Orlando City SC",
+    "from": 2014,
+    "to": 2017,
+    "lat": 28.54106,
+    "lng": -81.38904
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "FIFA World Player of the Year",
+   "Samba Gold",
+   "Serie A Footballer of the Year"
+  ],
+  "summary": "Ricardo Izecson dos Santos Leite, commonly known as Kaká or Ricardo Kaká, is a Brazilian former professional footballer who played as an attacking midfielder. Kaká was known for his explosive pace, dribbling, passing, and goalscoring, and is considered one of the greatest players of all time.",
+  "source": "Wikidata Q531814; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q531814"
+ },
+ {
+  "name": "Paolo Maldini",
+  "aliases": [
+   "maldini",
+   "paolo maldini"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "AC Milan",
+  "career_clubs": [
+   {
+    "name": "AC Milan",
+    "from": 1985,
+    "to": 2009,
+    "lat": 45.47806,
+    "lng": 9.12389
+   }
+  ],
+  "honours": [
+   "Ballon d'Or Dream Team",
+   "Bravo Award",
+   "UEFA Team of the Year",
+   "UEFA President's Award"
+  ],
+  "summary": "Paolo Cesare Maldini  is an Italian football executive and former professional footballer who most recently served as the president of the technical sector of the Italian Football Federation. He spent his entire career playing as a left-back or as a centre-back for AC Milan and the Italy national team.",
+  "source": "Wikidata Q483027; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q483027"
+ },
+ {
+  "name": "Andrea Pirlo",
+  "aliases": [
+   "andrea pirlo",
+   "pirlo"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "AC Milan",
+  "career_clubs": [
+   {
+    "name": "Brescia Calcio",
+    "from": 1995,
+    "to": 1998,
+    "lat": 45.57056,
+    "lng": 10.23694
+   },
+   {
+    "name": "Inter Milan",
+    "from": 1998,
+    "to": 2001,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "AS Reggina 1914",
+    "from": 1999,
+    "to": 2000,
+    "lat": 38.09278,
+    "lng": 15.63528
+   },
+   {
+    "name": "Brescia Calcio",
+    "from": 2001,
+    "to": 2001,
+    "lat": 45.57056,
+    "lng": 10.23694
+   },
+   {
+    "name": "AC Milan",
+    "from": 2001,
+    "to": 2011,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Juventus FC",
+    "from": 2011,
+    "to": 2015,
+    "lat": 45.10959,
+    "lng": 7.64125
+   },
+   {
+    "name": "New York City FC",
+    "from": 2015,
+    "to": 2017,
+    "lat": 40.82957,
+    "lng": -73.92639
+   }
+  ],
+  "honours": [
+   "Knight of the Order of Merit of the Italian Republic",
+   "Officer of the Order of Merit of the Italian Republic"
+  ],
+  "summary": "Andrea Pirlo is an Italian football manager and former player who is currently the head coach of UAE Pro League club United. Widely considered one of the greatest midfielders of all time, Pirlo was known for his vision, technique, creativity, passing, and free kick ability.",
+  "source": "Wikidata Q43926; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q43926"
+ },
+ {
+  "name": "Francesco Totti",
+  "aliases": [
+   "francesco totti",
+   "totti"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "AS Roma",
+  "career_clubs": [
+   {
+    "name": "Trastevere Calcio",
+    "from": 1985,
+    "to": 1986,
+    "lat": 41.89306,
+    "lng": 12.48278
+   },
+   {
+    "name": "AS Roma",
+    "from": 1993,
+    "to": 2017,
+    "lat": 41.93389,
+    "lng": 12.45472
+   }
+  ],
+  "honours": [
+   "European Golden Shoe",
+   "Golden Foot",
+   "UEFA President's Award",
+   "Serie A Footballer of the Year"
+  ],
+  "summary": "Francesco Totti is an Italian former professional footballer who played for Roma and the Italy national team. He was a technically gifted and creative number 10, regarded as one of the greatest in the role, who played as an offensive playmaker (trequartista) and as a forward.",
+  "source": "Wikidata Q20110; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q20110"
+ },
+ {
+  "name": "Alessandro Del Piero",
+  "aliases": [
+   "alessandro del piero",
+   "piero"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Juventus",
+  "career_clubs": [
+   {
+    "name": "Calcio Padova",
+    "from": 1991,
+    "to": 1993,
+    "lat": 45.43222,
+    "lng": 11.85833
+   },
+   {
+    "name": "Juventus FC",
+    "from": 1993,
+    "to": 2012,
+    "lat": 45.10959,
+    "lng": 7.64125
+   },
+   {
+    "name": "Sydney FC",
+    "from": 2012,
+    "to": 2014,
+    "lat": -33.86861,
+    "lng": 151.15472
+   },
+   {
+    "name": "Odisha FC",
+    "from": 2014,
+    "to": 2014,
+    "lat": 20.29092,
+    "lng": 85.825
+   }
+  ],
+  "honours": [
+   "Italian Football Hall of Fame",
+   "Golden Foot",
+   "Bravo Award",
+   "Gold Collar for Sports Merit"
+  ],
+  "summary": "Alessandro Del Piero is an Italian former professional footballer who mainly played as a second striker, although he was capable of playing in several offensive positions. Since 2015, he has worked as a pundit for Sky Sport Italia.",
+  "source": "Wikidata Q624; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q624"
+ },
+ {
+  "name": "Andrés Iniesta",
+  "aliases": [
+   "andres iniesta",
+   "iniesta"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Barcelona",
+  "career_clubs": [
+   {
+    "name": "FC Barcelona Atlètic",
+    "from": 2001,
+    "to": 2003,
+    "lat": 41.37422,
+    "lng": 2.05051
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2002,
+    "to": 2018,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Vissel Kobe",
+    "from": 2018,
+    "to": 2023,
+    "lat": 34.65667,
+    "lng": 135.16889
+   },
+   {
+    "name": "Emirates Club",
+    "from": 2023,
+    "to": 2024,
+    "lat": 25.74853,
+    "lng": 55.92811
+   }
+  ],
+  "honours": [
+   "Gold Medal of the Royal Order of Sports Merit"
+  ],
+  "summary": "Andrés Iniesta Luján is a Spanish professional football manager and former player who is currently the manager of UAE First Division League club Gulf United. Widely regarded as one of the greatest midfielders of all time, he was lauded for his balance, ball control and agility in close spaces, combined with his skill, composure, and…",
+  "source": "Wikidata Q43729; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q43729"
+ },
+ {
+  "name": "Xavi Hernández",
+  "aliases": [
+   "hernandez",
+   "xavi footballer born 1980",
+   "xavi hernandez"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Barcelona",
+  "career_clubs": [
+   {
+    "name": "FC Barcelona Atlètic",
+    "from": 1997,
+    "to": 2000,
+    "lat": 41.37422,
+    "lng": 2.05051
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 1998,
+    "to": 2015,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Al Sadd Sports Club",
+    "from": 2015,
+    "to": 2019,
+    "lat": 25.26736,
+    "lng": 51.48425
+   }
+  ],
+  "honours": [
+   "Princess of Asturias Award for Sports",
+   "Gold Medal of the Royal Order of Sports Merit",
+   "Knight Grand Cross of the Order of Sports Merit"
+  ],
+  "summary": "Xavier Hernández Creus, commonly known as Xavi Hernández or simply Xavi, is a Spanish professional football manager and former player from Catalonia who is currently head coach of the Netherlands national team. Widely regarded as one of the greatest midfielders of all time, he was renowned for his exceptional passing and vision.",
+  "source": "Wikidata Q17500; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q17500"
+ },
+ {
+  "name": "Sergio Ramos",
+  "aliases": [
+   "ramos",
+   "sergio ramos"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "Sevilla FC",
+    "from": 2004,
+    "to": 2005,
+    "lat": 37.38388,
+    "lng": -5.97047
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2005,
+    "to": 2021,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "Paris Saint-Germain FC",
+    "from": 2021,
+    "to": 2023,
+    "lat": 48.84145,
+    "lng": 2.25305
+   },
+   {
+    "name": "Sevilla FC",
+    "from": 2023,
+    "to": 2024,
+    "lat": 37.38388,
+    "lng": -5.97047
+   },
+   {
+    "name": "Club de Fútbol Monterrey",
+    "from": 2025,
+    "to": 2025,
+    "lat": 25.67017,
+    "lng": -100.2437
+   }
+  ],
+  "honours": [
+   "Medal of Andalusia",
+   "Gold Medal of the Royal Order of Sports Merit"
+  ],
+  "summary": "Sergio Ramos García is a Spanish professional footballer who plays as a centre-back. Widely regarded as one of the greatest centre-backs of all time, he is known for his aerial abilities, speed, physicality, leadership, and goalscoring abilities, having scored more than 100 goals for Real Madrid.",
+  "source": "Wikidata Q483309; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q483309"
+ },
+ {
+  "name": "Luka Modrić",
+  "aliases": [
+   "luka modric",
+   "modric"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "AC Milan",
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "HŠK Zrinjski Mostar",
+    "from": 2003,
+    "to": 2004,
+    "lat": 43.34556,
+    "lng": 17.79528
+   },
+   {
+    "name": "GNK Dinamo Zagreb",
+    "from": 2003,
+    "to": 2008,
+    "lat": 45.81886,
+    "lng": 16.01808
+   },
+   {
+    "name": "NK Inter Zaprešić",
+    "from": 2004,
+    "to": 2005,
+    "lat": 45.86472,
+    "lng": 15.79972
+   },
+   {
+    "name": "Tottenham Hotspur F.C.",
+    "from": 2008,
+    "to": 2012,
+    "lat": 51.60444,
+    "lng": -0.06639
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2012,
+    "to": 2025,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "AC Milan",
+    "from": 2025,
+    "to": null,
+    "lat": 45.47806,
+    "lng": 9.12389
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "World Cup Golden Ball",
+   "FIFA World Player of the Year",
+   "UEFA Men's Player of the Year Award"
+  ],
+  "summary": "Luka Modrić is a Croatian professional footballer who plays as a central midfielder for Serie A club AC Milan and captains the Croatia national team. He is widely regarded as one of the greatest midfielders of all time and as the greatest Croatian footballer in history.",
+  "source": "Wikidata Q483837; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q483837"
+ },
+ {
+  "name": "Karim Benzema",
+  "aliases": [
+   "benzema",
+   "karim benzema"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "Olympique Lyonnais",
+    "from": 2004,
+    "to": 2009,
+    "lat": 45.76522,
+    "lng": 4.98213
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2009,
+    "to": 2023,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "Al Ittihad FC",
+    "from": 2023,
+    "to": 2026,
+    "lat": 21.76263,
+    "lng": 39.1651
+   },
+   {
+    "name": "Al Hilal SFC",
+    "from": 2026,
+    "to": 2026,
+    "lat": 24.78821,
+    "lng": 46.83924
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "French Player of the Year",
+   "Bravo Award",
+   "Trophées UNFP du football"
+  ],
+  "summary": "Karim Mostafa Benzema is a French professional footballer who plays as a striker. He is a free agent.",
+  "source": "Wikidata Q1912; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q1912"
+ },
+ {
+  "name": "Robert Lewandowski",
+  "aliases": [
+   "lewandowski",
+   "robert lewandowski"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Bayern Munich",
+  "career_clubs": [
+   {
+    "name": "Znicz Pruszków",
+    "from": 2006,
+    "to": 2008,
+    "lat": 52.1691,
+    "lng": 20.813
+   },
+   {
+    "name": "Lech Poznań",
+    "from": 2008,
+    "to": 2010,
+    "lat": 52.39722,
+    "lng": 16.85806
+   },
+   {
+    "name": "Borussia Dortmund",
+    "from": 2010,
+    "to": 2014,
+    "lat": 51.4925,
+    "lng": 7.45167
+   },
+   {
+    "name": "FC Bayern Munich",
+    "from": 2014,
+    "to": 2022,
+    "lat": 48.21878,
+    "lng": 11.62475
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2022,
+    "to": 2026,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Chicago Fire FC",
+    "from": 2026,
+    "to": null,
+    "lat": 41.8625,
+    "lng": -87.61667
+   }
+  ],
+  "honours": [
+   "European Golden Shoe",
+   "The Best FIFA Football Awards 2020",
+   "UEFA Men's Player of the Year Award",
+   "German Footballer of the Year"
+  ],
+  "summary": "Robert Lewandowski is a Polish professional footballer who plays as a striker for Major League Soccer club Chicago Fire and captains the Poland national team. Widely regarded as one of the greatest strikers of all time, he is one of only five players to have scored 100 goals with three different clubs, ranks third for the all-time top…",
+  "source": "Wikidata Q151269; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q151269"
+ },
+ {
+  "name": "Mohamed Salah",
+  "aliases": [
+   "mohamed salah",
+   "salah"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Trabzonspor",
+  "best_known_for": "Liverpool",
+  "career_clubs": [
+   {
+    "name": "Al Mokawloon Al Arab SC",
+    "from": 2010,
+    "to": 2012,
+    "lat": 30.0512,
+    "lng": 31.297
+   },
+   {
+    "name": "FC Basel",
+    "from": 2012,
+    "to": 2014,
+    "lat": 47.54139,
+    "lng": 7.62
+   },
+   {
+    "name": "Chelsea F.C.",
+    "from": 2014,
+    "to": 2015,
+    "lat": 51.48167,
+    "lng": -0.19111
+   },
+   {
+    "name": "ACF Fiorentina",
+    "from": 2015,
+    "to": 2015,
+    "lat": 43.78082,
+    "lng": 11.28226
+   },
+   {
+    "name": "AS Roma",
+    "from": 2015,
+    "to": 2017,
+    "lat": 41.93389,
+    "lng": 12.45472
+   },
+   {
+    "name": "Liverpool F.C.",
+    "from": 2017,
+    "to": 2026,
+    "lat": 53.43083,
+    "lng": -2.96083
+   },
+   {
+    "name": "Trabzonspor",
+    "from": 2026,
+    "to": null,
+    "lat": 40.9987,
+    "lng": 39.6463
+   }
+  ],
+  "honours": [
+   "The Best FIFA Men's Player",
+   "Premier League Golden Boot",
+   "PFA Players' Player of the Year",
+   "Onze d'Or"
+  ],
+  "summary": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team. He is widely regarded as one of the best players of his generation and one of the greatest African players of all time.",
+  "source": "Wikidata Q1354960; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q1354960"
+ },
+ {
+  "name": "Kevin De Bruyne",
+  "aliases": [
+   "bruyne",
+   "kevin de bruyne"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "SSC Napoli",
+  "best_known_for": "Manchester City",
+  "career_clubs": [
+   {
+    "name": "K.R.C. Genk",
+    "from": 2008,
+    "to": 2012,
+    "lat": 51.005,
+    "lng": 5.53333
+   },
+   {
+    "name": "SV Werder Bremen",
+    "from": 2012,
+    "to": 2013,
+    "lat": 53.06639,
+    "lng": 8.8375
+   },
+   {
+    "name": "Chelsea F.C.",
+    "from": 2012,
+    "to": 2014,
+    "lat": 51.48167,
+    "lng": -0.19111
+   },
+   {
+    "name": "VfL Wolfsburg",
+    "from": 2014,
+    "to": 2015,
+    "lat": 52.43194,
+    "lng": 10.80389
+   },
+   {
+    "name": "Manchester City F.C.",
+    "from": 2015,
+    "to": 2025,
+    "lat": 53.48306,
+    "lng": -2.20028
+   },
+   {
+    "name": "SSC Napoli",
+    "from": 2025,
+    "to": null,
+    "lat": 40.82797,
+    "lng": 14.19301
+   }
+  ],
+  "honours": [
+   "German Footballer of the Year"
+  ],
+  "summary": "Kevin De Bruyne is a Belgian professional footballer who plays as an attacking midfielder for Serie A club Napoli and the Belgium national team. Widely regarded as one of the greatest players of his generation and one of the best players in Premier League history, he has been described as a \"complete\" footballer.",
+  "source": "Wikidata Q357984; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q357984"
+ },
+ {
+  "name": "Harry Kane",
+  "aliases": [
+   "harry kane",
+   "kane"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Bayern Munich",
+  "best_known_for": "Tottenham Hotspur F.C.",
+  "career_clubs": [
+   {
+    "name": "Tottenham Hotspur F.C.",
+    "from": 2009,
+    "to": 2023,
+    "lat": 51.60444,
+    "lng": -0.06639
+   },
+   {
+    "name": "Leyton Orient F.C.",
+    "from": 2011,
+    "to": 2011,
+    "lat": 51.56014,
+    "lng": -0.01264
+   },
+   {
+    "name": "Millwall F.C.",
+    "from": 2012,
+    "to": 2012,
+    "lat": 51.48583,
+    "lng": -0.05083
+   },
+   {
+    "name": "Norwich City F.C.",
+    "from": 2012,
+    "to": 2013,
+    "lat": 52.62222,
+    "lng": 1.30917
+   },
+   {
+    "name": "Leicester City F.C.",
+    "from": 2013,
+    "to": 2013,
+    "lat": 52.62028,
+    "lng": -1.14222
+   },
+   {
+    "name": "FC Bayern Munich",
+    "from": 2023,
+    "to": null,
+    "lat": 48.21878,
+    "lng": 11.62475
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "European Golden Shoe",
+   "Member of the Order of the British Empire"
+  ],
+  "summary": "Harry Edward Kane is an English professional footballer who plays as a striker for Bundesliga club Bayern Munich and captains the England national team. Known for his clinical finishing, passing, vision, and tactical versatility, he is widely regarded as one of the best players in the world.",
+  "source": "Wikidata Q969725; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q969725"
+ },
+ {
+  "name": "Vinícius Júnior",
+  "aliases": [
+   "junior",
+   "vinicius junior"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Real Madrid",
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "Clube de Regatas do Flamengo",
+    "from": 2017,
+    "to": 2018,
+    "lat": -22.91222,
+    "lng": -43.23028
+   },
+   {
+    "name": "Real Madrid Castilla",
+    "from": 2018,
+    "to": 2018,
+    "lat": 40.47667,
+    "lng": -3.61417
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2018,
+    "to": null,
+    "lat": 40.45306,
+    "lng": -3.68835
+   }
+  ],
+  "honours": [
+   "3-club career"
+  ],
+  "summary": "Vinícius José Paixão de Oliveira Júnior, known mononymously as Vinícius, is a Brazilian professional footballer who primarily plays as a left winger for La Liga club Real Madrid and the Brazil national team.",
+  "source": "Wikidata Q28973866; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q28973866"
+ },
+ {
+  "name": "Jude Bellingham",
+  "aliases": [
+   "bellingham",
+   "jude bellingham"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Real Madrid",
+  "best_known_for": "Borussia Dortmund",
+  "career_clubs": [
+   {
+    "name": "Birmingham City F.C.",
+    "from": 2019,
+    "to": 2020,
+    "lat": 52.4757,
+    "lng": -1.86819
+   },
+   {
+    "name": "Borussia Dortmund",
+    "from": 2020,
+    "to": 2023,
+    "lat": 51.4925,
+    "lng": 7.45167
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2023,
+    "to": null,
+    "lat": 40.45306,
+    "lng": -3.68835
+   }
+  ],
+  "honours": [
+   "Kopa Trophy"
+  ],
+  "summary": "Jude Victor William Bellingham is an English professional footballer who plays as an attacking midfielder for La Liga club Real Madrid and the England national team. Widely regarded as one of the best players in the world, he is known for his dribbling, finishing and ball-winning ability.",
+  "source": "Wikidata Q66241169; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q66241169"
+ },
+ {
+  "name": "Lamine Yamal",
+  "aliases": [
+   "lamine yamal",
+   "yamal"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Barcelona",
+  "best_known_for": "Barcelona",
+  "career_clubs": [
+   {
+    "name": "FC Barcelona Juvenil A",
+    "from": 2014,
+    "to": 2023,
+    "lat": 41.37583,
+    "lng": 2.05222
+   },
+   {
+    "name": "FC Barcelona Atlètic",
+    "from": 2023,
+    "to": 2023,
+    "lat": 41.37422,
+    "lng": 2.05051
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2023,
+    "to": null,
+    "lat": 41.38083,
+    "lng": 2.12278
+   }
+  ],
+  "honours": [
+   "Kopa Trophy",
+   "La Liga Player of the Month"
+  ],
+  "summary": "Lamine Yamal Nasraoui Ebana is a Spanish professional footballer who plays as a right winger for the La Liga club Barcelona and the Spain national team. He is widely regarded as one of the best players in the world.",
+  "source": "Wikidata Q113704154; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q113704154"
+ },
+ {
+  "name": "Neymar",
+  "aliases": [
+   "neymar"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Santos F.C.",
+  "best_known_for": "Paris Saint-Germain",
+  "career_clubs": [
+   {
+    "name": "Associação Atlética Portuguesa",
+    "from": 1999,
+    "to": 2003,
+    "lat": -23.94711,
+    "lng": -46.33736
+   },
+   {
+    "name": "Santos F.C.",
+    "from": 2009,
+    "to": 2013,
+    "lat": -23.95111,
+    "lng": -46.33889
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2013,
+    "to": 2017,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Paris Saint-Germain FC",
+    "from": 2017,
+    "to": 2023,
+    "lat": 48.84145,
+    "lng": 2.25305
+   },
+   {
+    "name": "Al Hilal SFC",
+    "from": 2023,
+    "to": 2025,
+    "lat": 24.78821,
+    "lng": 46.83924
+   },
+   {
+    "name": "Santos F.C.",
+    "from": 2025,
+    "to": null,
+    "lat": -23.95111,
+    "lng": -46.33889
+   }
+  ],
+  "honours": [
+   "Samba Gold",
+   "South American Footballer of the Year"
+  ],
+  "summary": "Neymar da Silva Santos Júnior, is a Brazilian professional footballer who plays as an attacking midfielder and a forward for the Campeonato Brasileiro Série A club Santos, which he also captains. He is known for his dribbling, technical ability, agility, passing, and finishing.",
+  "source": "Wikidata Q142794; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q142794"
+ },
+ {
+  "name": "Luis Suárez",
+  "aliases": [
+   "luis suarez",
+   "luis suarez uruguayan footballer",
+   "suarez"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Inter Miami CF",
+  "best_known_for": "Barcelona",
+  "career_clubs": [
+   {
+    "name": "Club Nacional de Football",
+    "from": 2005,
+    "to": 2006,
+    "lat": -34.8845,
+    "lng": -56.159
+   },
+   {
+    "name": "FC Groningen",
+    "from": 2006,
+    "to": 2007,
+    "lat": 53.20611,
+    "lng": 6.59139
+   },
+   {
+    "name": "AFC Ajax",
+    "from": 2007,
+    "to": 2011,
+    "lat": 52.31417,
+    "lng": 4.94194
+   },
+   {
+    "name": "Liverpool F.C.",
+    "from": 2011,
+    "to": 2014,
+    "lat": 53.43083,
+    "lng": -2.96083
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2014,
+    "to": 2020,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Atlético Madrid",
+    "from": 2020,
+    "to": 2022,
+    "lat": 40.43611,
+    "lng": -3.59944
+   },
+   {
+    "name": "Club Nacional de Football",
+    "from": 2022,
+    "to": 2022,
+    "lat": -34.8845,
+    "lng": -56.159
+   },
+   {
+    "name": "Grêmio FBPA",
+    "from": 2023,
+    "to": 2023,
+    "lat": -29.97344,
+    "lng": -51.1944
+   },
+   {
+    "name": "Inter Miami CF",
+    "from": 2024,
+    "to": null,
+    "lat": 26.19306,
+    "lng": -80.16111
+   }
+  ],
+  "honours": [
+   "European Golden Shoe",
+   "Premier League Golden Boot",
+   "PFA Players' Player of the Year",
+   "Pichichi Trophy"
+  ],
+  "summary": "Luis Alberto Suárez Díaz is a Uruguayan professional footballer who plays as a striker for Major League Soccer club Inter Miami. He is regarded as one of the best players of his generation and one of the greatest strikers of all time.",
+  "source": "Wikidata Q26517; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q26517"
+ },
+ {
+  "name": "Zlatan Ibrahimović",
+  "aliases": [
+   "ibrahimovic",
+   "zlatan ibrahimovic"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "AFC Ajax",
+  "career_clubs": [
+   {
+    "name": "Malmö FF",
+    "from": 1999,
+    "to": 2001,
+    "lat": 55.58361,
+    "lng": 12.98778
+   },
+   {
+    "name": "AFC Ajax",
+    "from": 2000,
+    "to": 2004,
+    "lat": 52.31417,
+    "lng": 4.94194
+   },
+   {
+    "name": "Juventus FC",
+    "from": 2004,
+    "to": 2006,
+    "lat": 45.10959,
+    "lng": 7.64125
+   },
+   {
+    "name": "Inter Milan",
+    "from": 2006,
+    "to": 2009,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 2009,
+    "to": 2010,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "AC Milan",
+    "from": 2010,
+    "to": 2012,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Paris Saint-Germain FC",
+    "from": 2012,
+    "to": 2016,
+    "lat": 48.84145,
+    "lng": 2.25305
+   },
+   {
+    "name": "Manchester United F.C.",
+    "from": 2016,
+    "to": 2018,
+    "lat": 53.46306,
+    "lng": -2.29139
+   },
+   {
+    "name": "LA Galaxy",
+    "from": 2018,
+    "to": 2019,
+    "lat": 33.86444,
+    "lng": -118.26111
+   },
+   {
+    "name": "AC Milan",
+    "from": 2020,
+    "to": 2023,
+    "lat": 45.47806,
+    "lng": 9.12389
+   }
+  ],
+  "honours": [
+   "Guldbollen",
+   "Golden Foot",
+   "FIFA Puskás Award",
+   "UEFA President's Award"
+  ],
+  "summary": "Zlatan Ibrahimović is a Swedish former professional footballer who played as a striker. He is known for his acrobatic strikes and volleys, technique, ball control, and physical dominance.",
+  "source": "Wikidata Q46896; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q46896"
+ },
+ {
+  "name": "Wayne Rooney",
+  "aliases": [
+   "rooney",
+   "wayne rooney"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Manchester United",
+  "career_clubs": [
+   {
+    "name": "Everton F.C.",
+    "from": 2002,
+    "to": 2004,
+    "lat": 53.425,
+    "lng": -3.00278
+   },
+   {
+    "name": "Manchester United F.C.",
+    "from": 2004,
+    "to": 2017,
+    "lat": 53.46306,
+    "lng": -2.29139
+   },
+   {
+    "name": "Everton F.C.",
+    "from": 2017,
+    "to": 2018,
+    "lat": 53.425,
+    "lng": -3.00278
+   },
+   {
+    "name": "D.C. United",
+    "from": 2018,
+    "to": 2019,
+    "lat": 38.8685,
+    "lng": -77.01293
+   },
+   {
+    "name": "Derby County F.C.",
+    "from": 2019,
+    "to": 2021,
+    "lat": 52.915,
+    "lng": -1.44722
+   }
+  ],
+  "honours": [
+   "Premier League Hall of Fame",
+   "PFA Players' Player of the Year",
+   "Golden Boy",
+   "Bravo Award"
+  ],
+  "summary": "Wayne Mark Rooney is an English former professional football player and manager. Widely regarded as one of the best players of his generation and one of the greatest players in Premier League history, Rooney won five league titles and remains the only player to have recorded both 200 goals and 100 assists in the competition.",
+  "source": "Wikidata Q266613; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q266613"
+ },
+ {
+  "name": "David Beckham",
+  "aliases": [
+   "beckham",
+   "david beckham"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Manchester United",
+  "career_clubs": [
+   {
+    "name": "Manchester United F.C.",
+    "from": 1992,
+    "to": 2003,
+    "lat": 53.46306,
+    "lng": -2.29139
+   },
+   {
+    "name": "Preston North End F.C.",
+    "from": 1994,
+    "to": 1995,
+    "lat": 53.77222,
+    "lng": -2.68806
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 2003,
+    "to": 2007,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "LA Galaxy",
+    "from": 2007,
+    "to": 2012,
+    "lat": 33.86444,
+    "lng": -118.26111
+   },
+   {
+    "name": "AC Milan",
+    "from": 2009,
+    "to": 2010,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Paris Saint-Germain FC",
+    "from": 2013,
+    "to": 2013,
+    "lat": 48.84145,
+    "lng": 2.25305
+   }
+  ],
+  "honours": [
+   "Premier League Hall of Fame",
+   "PFA Young Player of the Year",
+   "English Football Hall of Fame",
+   "Sir Matt Busby Player of the Year"
+  ],
+  "summary": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C.. Primarily a right midfielder and known for his range of passing, crossing ability and set-piece taking, Beckham is considered one of the best players of his generation and one of…",
+  "source": "Wikidata Q10520; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q10520"
+ },
+ {
+  "name": "Frank Lampard",
+  "aliases": [
+   "frank lampard",
+   "lampard"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Chelsea F.C.",
+  "career_clubs": [
+   {
+    "name": "Swansea City A.F.C.",
+    "from": 1995,
+    "to": 1996,
+    "lat": 51.6422,
+    "lng": -3.9351
+   },
+   {
+    "name": "West Ham United F.C.",
+    "from": 1995,
+    "to": 2001,
+    "lat": 51.53861,
+    "lng": -0.01639
+   },
+   {
+    "name": "Chelsea F.C.",
+    "from": 2001,
+    "to": 2014,
+    "lat": 51.48167,
+    "lng": -0.19111
+   },
+   {
+    "name": "Manchester City F.C.",
+    "from": 2014,
+    "to": 2015,
+    "lat": 53.48306,
+    "lng": -2.20028
+   },
+   {
+    "name": "New York City FC",
+    "from": 2015,
+    "to": 2016,
+    "lat": 40.82957,
+    "lng": -73.92639
+   }
+  ],
+  "honours": [
+   "Premier League Hall of Fame",
+   "FWA Footballer of the Year",
+   "Premier League Player of the Season",
+   "Officer of the Order of the British Empire"
+  ],
+  "summary": "Frank James Lampard is an English football manager and former midfielder who is the head coach of Premier League club Coventry City. Widely regarded as one of the greatest midfielders of all time and one of Chelsea's and the Premier League's greatest ever players, Lampard holds the record of the most Premier League goals (177) by a…",
+  "source": "Wikidata Q41533; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q41533"
+ },
+ {
+  "name": "Didier Drogba",
+  "aliases": [
+   "didier drogba",
+   "drogba"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Chelsea F.C.",
+  "career_clubs": [
+   {
+    "name": "Levallois SC",
+    "from": 1993,
+    "to": 1997,
+    "lat": 48.89333,
+    "lng": 2.28778
+   },
+   {
+    "name": "Le Mans F.C.",
+    "from": 1998,
+    "to": 2002,
+    "lat": 47.95958,
+    "lng": 0.22129
+   },
+   {
+    "name": "En Avant de Guingamp",
+    "from": 2002,
+    "to": 2003,
+    "lat": 48.56516,
+    "lng": -3.16552
+   },
+   {
+    "name": "Olympique de Marseille",
+    "from": 2003,
+    "to": 2004,
+    "lat": 43.26924,
+    "lng": 5.39491
+   },
+   {
+    "name": "Chelsea F.C.",
+    "from": 2004,
+    "to": 2012,
+    "lat": 51.48167,
+    "lng": -0.19111
+   },
+   {
+    "name": "Shanghai Shenhua F.C.",
+    "from": 2012,
+    "to": 2013,
+    "lat": 31.2733,
+    "lng": 121.4762
+   },
+   {
+    "name": "Galatasaray S.K.",
+    "from": 2013,
+    "to": 2014,
+    "lat": 41.10339,
+    "lng": 28.991
+   },
+   {
+    "name": "Chelsea F.C.",
+    "from": 2014,
+    "to": 2015,
+    "lat": 51.48167,
+    "lng": -0.19111
+   },
+   {
+    "name": "CF Montréal",
+    "from": 2015,
+    "to": 2016,
+    "lat": 45.56306,
+    "lng": -73.5525
+   },
+   {
+    "name": "Phoenix Rising FC",
+    "from": 2017,
+    "to": 2018,
+    "lat": 33.27011,
+    "lng": -111.97847
+   }
+  ],
+  "honours": [
+   "Premier League Golden Boot",
+   "Premier League Hall of Fame",
+   "gold medal",
+   "Golden Foot"
+  ],
+  "summary": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+  "source": "Wikidata Q48892; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q48892"
+ },
+ {
+  "name": "Ryan Giggs",
+  "aliases": [
+   "giggs",
+   "ryan giggs"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Manchester United",
+  "career_clubs": [
+   {
+    "name": "Manchester United F.C.",
+    "from": 1990,
+    "to": 2014,
+    "lat": 53.46306,
+    "lng": -2.29139
+   }
+  ],
+  "honours": [
+   "BBC Sports Personality of the Year Award",
+   "Officer of the Order of the British Empire"
+  ],
+  "summary": "Ryan Joseph Giggs is a Welsh football coach, co-owner of Salford City, and former player who played as a left midfielder or winger. Regarded as one of the greatest players of his generation, Giggs spent his entire professional career at Manchester United, where he also served as the club's interim player-manager and assistant manager.",
+  "source": "Wikidata Q10524; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q10524"
+ },
+ {
+  "name": "Paul Scholes",
+  "aliases": [
+   "paul scholes",
+   "scholes"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Manchester United",
+  "career_clubs": [
+   {
+    "name": "Manchester United F.C.",
+    "from": 1993,
+    "to": 2013,
+    "lat": 53.46306,
+    "lng": -2.29139
+   }
+  ],
+  "honours": [
+   "Premier League Hall of Fame",
+   "English Football Hall of Fame"
+  ],
+  "summary": "Paul Scholes is an English former professional footballer, pundit, and coach. Widely regarded as one of the greatest midfielders of his generation, Scholes spent his entire professional playing career with Manchester United, for whom he scored over 150 goals in more than 700 appearances between 1993 and 2013.",
+  "source": "Wikidata Q45613; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q45613"
+ },
+ {
+  "name": "Gianluigi Buffon",
+  "aliases": [
+   "buffon",
+   "gianluigi buffon"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Juventus",
+  "career_clubs": [
+   {
+    "name": "Parma Calcio 1913",
+    "from": 1995,
+    "to": 2001,
+    "lat": 44.79492,
+    "lng": 10.33844
+   },
+   {
+    "name": "Juventus FC",
+    "from": 2001,
+    "to": 2018,
+    "lat": 45.10959,
+    "lng": 7.64125
+   },
+   {
+    "name": "Paris Saint-Germain FC",
+    "from": 2018,
+    "to": 2019,
+    "lat": 48.84145,
+    "lng": 2.25305
+   },
+   {
+    "name": "Juventus FC",
+    "from": 2019,
+    "to": 2021,
+    "lat": 45.10959,
+    "lng": 7.64125
+   },
+   {
+    "name": "Parma Calcio 1913",
+    "from": 2021,
+    "to": 2023,
+    "lat": 44.79492,
+    "lng": 10.33844
+   }
+  ],
+  "honours": [
+   "Adidas Golden Ball",
+   "Golden Foot",
+   "Bravo Award",
+   "UEFA President's Award"
+  ],
+  "summary": "Gianluigi \"Gigi\" Buffon is an Italian former professional footballer who played as a goalkeeper. Widely regarded as one of the greatest goalkeepers of all time, he is one of the few recorded players to have made over 1,150 professional career appearances and holds the record for the most appearances in Serie A.",
+  "source": "Wikidata Q68060; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q68060"
+ },
+ {
+  "name": "Manuel Neuer",
+  "aliases": [
+   "manuel neuer",
+   "neuer"
+  ],
+  "sport": "soccer",
+  "is_retired": 0,
+  "current_team": "Bayern Munich",
+  "best_known_for": "Bayern Munich",
+  "career_clubs": [
+   {
+    "name": "Schalke 04",
+    "from": 2006,
+    "to": 2011,
+    "lat": 51.5545,
+    "lng": 7.06759
+   },
+   {
+    "name": "FC Bayern Munich",
+    "from": 2011,
+    "to": null,
+    "lat": 48.21878,
+    "lng": 11.62475
+   }
+  ],
+  "honours": [
+   "Fritz Walter Medal",
+   "Golden Glove Award",
+   "Silbernes Lorbeerblatt",
+   "Bavarian Order of Merit"
+  ],
+  "summary": "Manuel Peter Neuer is a German professional footballer who plays as a goalkeeper for and captains the Bundesliga club Bayern Munich. He is widely regarded as a revolutionary \"sweeper-keeper\" because of his ability to confront opposing players outside his penalty area.",
+  "source": "Wikidata Q107365; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q107365"
+ },
+ {
+  "name": "Hakan Şükür",
+  "aliases": [
+   "hakan sukur",
+   "sukur"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Galatasaray",
+  "career_clubs": [
+   {
+    "name": "Bartınspor",
+    "from": 1987,
+    "to": 1990,
+    "lat": 41.63444,
+    "lng": 32.3375
+   },
+   {
+    "name": "Bursaspor",
+    "from": 1990,
+    "to": 1992,
+    "lat": 40.19222,
+    "lng": 29.04833
+   },
+   {
+    "name": "Galatasaray S.K.",
+    "from": 1992,
+    "to": 1995,
+    "lat": 41.10339,
+    "lng": 28.991
+   },
+   {
+    "name": "Torino FC",
+    "from": 1995,
+    "to": 1995,
+    "lat": 45.04167,
+    "lng": 7.65
+   },
+   {
+    "name": "Galatasaray S.K.",
+    "from": 1995,
+    "to": 2000,
+    "lat": 41.10339,
+    "lng": 28.991
+   },
+   {
+    "name": "Inter Milan",
+    "from": 2000,
+    "to": 2001,
+    "lat": 45.47806,
+    "lng": 9.12389
+   },
+   {
+    "name": "Parma Calcio 1913",
+    "from": 2002,
+    "to": 2002,
+    "lat": 44.79492,
+    "lng": 10.33844
+   },
+   {
+    "name": "Blackburn Rovers F.C.",
+    "from": 2002,
+    "to": 2003,
+    "lat": 53.72861,
+    "lng": -2.48917
+   },
+   {
+    "name": "Galatasaray S.K.",
+    "from": 2003,
+    "to": 2008,
+    "lat": 41.10339,
+    "lng": 28.991
+   }
+  ],
+  "honours": [
+   "9-club career"
+  ],
+  "summary": "Hakan Şükür is a Turkish former professional footballer who played as a striker. Nicknamed the \"Bull of the Bosphorus\" and Kral (king), he spent the majority of his professional career with Galatasaray, being a three-time Gol Kralı, representing the club in three different spells and winning a total of 14 major titles.",
+  "source": "Wikidata Q192974; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q192974"
+ },
+ {
+  "name": "Gheorghe Hagi",
+  "aliases": [
+   "gheorghe hagi",
+   "hagi"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Galatasaray",
+  "career_clubs": [
+   {
+    "name": "SSC Farul Constanța",
+    "from": 1982,
+    "to": 1983,
+    "lat": 44.19728,
+    "lng": 28.63933
+   },
+   {
+    "name": "FC Sportul Studențesc București",
+    "from": 1983,
+    "to": 1987,
+    "lat": 44.44819,
+    "lng": 26.05287
+   },
+   {
+    "name": "FCSB",
+    "from": 1987,
+    "to": 1990,
+    "lat": 44.4372,
+    "lng": 26.1525
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 1990,
+    "to": 1992,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "Brescia Calcio",
+    "from": 1992,
+    "to": 1994,
+    "lat": 45.57056,
+    "lng": 10.23694
+   },
+   {
+    "name": "FC Barcelona",
+    "from": 1994,
+    "to": 1996,
+    "lat": 41.38083,
+    "lng": 2.12278
+   },
+   {
+    "name": "Galatasaray S.K.",
+    "from": 1996,
+    "to": 2001,
+    "lat": 41.10339,
+    "lng": 28.991
+   }
+  ],
+  "honours": [
+   "Sport Merit Order",
+   "Order of the Star of Romania"
+  ],
+  "summary": "Gheorghe Hagi is a Romanian football manager and former player, who is currently the head coach of the Romania national team. Deployed as an attacking midfielder, Hagi was considered one of the best players in the world during the 1980s and 1990s.",
+  "source": "Wikidata Q189892; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q189892"
+ },
+ {
+  "name": "Michel Platini",
+  "aliases": [
+   "michel platini",
+   "platini"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Juventus",
+  "career_clubs": [
+   {
+    "name": "A.S. Nancy-Lorraine",
+    "from": 1972,
+    "to": 1979,
+    "lat": 48.696,
+    "lng": 6.21222
+   },
+   {
+    "name": "AS Saint-Étienne",
+    "from": 1979,
+    "to": 1982,
+    "lat": 45.46075,
+    "lng": 4.39017
+   },
+   {
+    "name": "Juventus FC",
+    "from": 1982,
+    "to": 1987,
+    "lat": 45.10959,
+    "lng": 7.64125
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "Shohrat Order",
+   "Order of Honour",
+   "Order of Merit, 1st class"
+  ],
+  "summary": "Michel François Platini is a French football administrator and former player and manager. Regarded as one of the greatest footballers of all time, Platini won the Ballon d'Or three times in a row, in 1983, 1984 and 1985, and came seventh in the FIFA Player of the Century vote.",
+  "source": "Wikidata Q4261; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q4261"
+ },
+ {
+  "name": "Eusébio",
+  "aliases": [
+   "eusebio"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "S.L. Benfica",
+  "career_clubs": [
+   {
+    "name": "C.D. Maxaquene",
+    "from": 1957,
+    "to": 1960,
+    "lat": -25.97452,
+    "lng": 32.57796
+   },
+   {
+    "name": "S.L. Benfica",
+    "from": 1960,
+    "to": 1975,
+    "lat": 38.75278,
+    "lng": -9.18472
+   },
+   {
+    "name": "Club de Fútbol Monterrey",
+    "from": 1975,
+    "to": 1975,
+    "lat": 25.67017,
+    "lng": -100.2437
+   },
+   {
+    "name": "Boston Minutemen",
+    "from": 1975,
+    "to": 1975,
+    "lat": 42.335,
+    "lng": -71.16639
+   },
+   {
+    "name": "Toronto Blizzard",
+    "from": 1975,
+    "to": 1976,
+    "lat": 43.66706,
+    "lng": -79.39719
+   },
+   {
+    "name": "S.C. Beira-Mar",
+    "from": 1976,
+    "to": 1976,
+    "lat": 40.6475,
+    "lng": -8.59361
+   },
+   {
+    "name": "Las Vegas Quicksilvers",
+    "from": 1976,
+    "to": 1977,
+    "lat": 36.08639,
+    "lng": -115.01667
+   },
+   {
+    "name": "U.F.C.I. Tomar",
+    "from": 1977,
+    "to": 1978,
+    "lat": 39.6,
+    "lng": -8.41667
+   },
+   {
+    "name": "New Jersey Americans",
+    "from": 1978,
+    "to": 1979,
+    "lat": 40.48667,
+    "lng": -74.44444
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "UEFA President's Award",
+   "Grand Cross of the Order of Prince Henry",
+   "Grand Cross of the Order of Merit of Portugal"
+  ],
+  "summary": "Eusébio da Silva Ferreira, nicknamed the \"Black Panther\", the \"Black Pearl\" or \"o Rei\", was a Portuguese footballer who played as a striker. He is considered one of the greatest players of all time as well as Benfica's best player ever.",
+  "source": "Wikidata Q162043; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q162043"
+ },
+ {
+  "name": "Alfredo Di Stéfano",
+  "aliases": [
+   "alfredo di stefano",
+   "stefano"
+  ],
+  "sport": "soccer",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Real Madrid",
+  "career_clubs": [
+   {
+    "name": "Club Atlético River Plate",
+    "from": 1945,
+    "to": 1946,
+    "lat": -34.54528,
+    "lng": -58.44972
+   },
+   {
+    "name": "Boca Juniors",
+    "from": 1945,
+    "to": 1949,
+    "lat": -34.62956,
+    "lng": -58.35958
+   },
+   {
+    "name": "Club Atlético Huracán",
+    "from": 1946,
+    "to": 1946,
+    "lat": -34.64349,
+    "lng": -58.39651
+   },
+   {
+    "name": "Club Atlético River Plate",
+    "from": 1946,
+    "to": 1949,
+    "lat": -34.54528,
+    "lng": -58.44972
+   },
+   {
+    "name": "Millonarios",
+    "from": 1949,
+    "to": 1953,
+    "lat": 4.64589,
+    "lng": -74.0775
+   },
+   {
+    "name": "Real Madrid Club de Fútbol",
+    "from": 1953,
+    "to": 1964,
+    "lat": 40.45306,
+    "lng": -3.68835
+   },
+   {
+    "name": "RCD Espanyol de Barcelona",
+    "from": 1964,
+    "to": 1966,
+    "lat": 41.39306,
+    "lng": 2.13333
+   }
+  ],
+  "honours": [
+   "Ballon d'Or",
+   "Pichichi Trophy",
+   "UEFA President's Award",
+   "Illustrious Citizen of Buenos Aires"
+  ],
+  "summary": "Alfredo Stéfano Di Stéfano Laulhé was an Argentine and Spanish professional footballer and manager who played as a forward. Nicknamed \"Saeta Rubia\", he played in all five of Madrid's European Cup victories during the 1950s and 1960s.",
+  "source": "Wikidata Q164546; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q164546"
+ },
+ {
+  "name": "Jerry Rice",
+  "aliases": [
+   "jerry rice",
+   "rice"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "San Francisco 49ers",
+  "career_clubs": [
+   {
+    "name": "Denver Broncos",
+    "from": null,
+    "to": null,
+    "lat": 39.74389,
+    "lng": -105.02
+   },
+   {
+    "name": "Las Vegas Raiders",
+    "from": null,
+    "to": null,
+    "lat": 36.09078,
+    "lng": -115.183
+   },
+   {
+    "name": "Seattle Seahawks",
+    "from": null,
+    "to": null,
+    "lat": 47.59528,
+    "lng": -122.33167
+   },
+   {
+    "name": "San Francisco 49ers",
+    "from": null,
+    "to": null,
+    "lat": 37.4034,
+    "lng": -121.97
+   },
+   {
+    "name": "Mississippi Valley State Delta Devils football",
+    "from": null,
+    "to": null,
+    "lat": 33.50944,
+    "lng": -90.34306
+   }
+  ],
+  "honours": [
+   "Pro Football Hall of Fame"
+  ],
+  "summary": "Jerry Lee Rice is an American former professional football wide receiver who played for 20 seasons in the National Football League (NFL). He won three Super Bowl titles with the San Francisco 49ers before two shorter stints at the end of his career with the Oakland Raiders and Seattle Seahawks.",
+  "source": "Wikidata Q505423; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q505423"
+ },
+ {
+  "name": "Joe Montana",
+  "aliases": [
+   "joe montana",
+   "montana"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Kansas City Chiefs",
+  "career_clubs": [
+   {
+    "name": "Kansas City Chiefs",
+    "from": null,
+    "to": null,
+    "lat": 39.08583,
+    "lng": -94.55694
+   },
+   {
+    "name": "Notre Dame Fighting Irish football",
+    "from": null,
+    "to": null,
+    "lat": 41.69833,
+    "lng": -86.23389
+   },
+   {
+    "name": "San Francisco 49ers",
+    "from": null,
+    "to": null,
+    "lat": 37.4034,
+    "lng": -121.97
+   }
+  ],
+  "honours": [
+   "California Hall of Fame",
+   "Pro Football Hall of Fame",
+   "Associated Press Athlete of the Year"
+  ],
+  "summary": "Joseph Clifford Montana Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 16 seasons, primarily with the San Francisco 49ers. Nicknamed \"Joe Cool\" and \"the Comeback Kid\", Montana is widely regarded as one of the greatest quarterbacks of all time.",
+  "source": "Wikidata Q348011; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q348011"
+ },
+ {
+  "name": "Peyton Manning",
+  "aliases": [
+   "manning",
+   "peyton manning"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Tennessee Volunteers football",
+    "from": 1994,
+    "to": 1997,
+    "lat": 35.955,
+    "lng": -83.925
+   },
+   {
+    "name": "Indianapolis Colts",
+    "from": 1998,
+    "to": 2011,
+    "lat": 39.76006,
+    "lng": -86.16381
+   },
+   {
+    "name": "Denver Broncos",
+    "from": 2012,
+    "to": 2015,
+    "lat": 39.74389,
+    "lng": -105.02
+   }
+  ],
+  "honours": [
+   "3-club career"
+  ],
+  "summary": "Peyton Williams Manning is an American former professional football quarterback who played in the National Football League (NFL) for 18 seasons. Nicknamed \"the Sheriff\", he spent 14 seasons with the Indianapolis Colts and four with the Denver Broncos.",
+  "source": "Wikidata Q7539; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q7539"
+ },
+ {
+  "name": "Walter Payton",
+  "aliases": [
+   "payton",
+   "walter payton"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Chicago Bears",
+    "from": 1975,
+    "to": 1987,
+    "lat": 41.8625,
+    "lng": -87.61667
+   }
+  ],
+  "honours": [
+   "Pro Football Hall of Fame",
+   "College Football Hall of Fame",
+   "AP NFL Offensive Player of the Year Award",
+   "Order of Lincoln"
+  ],
+  "summary": "Walter Jerry Payton was an American professional football running back who played in the National Football League (NFL) for 13 seasons with the Chicago Bears. Nicknamed \"Sweetness\", he is widely regarded as one of the greatest football players of all time.",
+  "source": "Wikidata Q963117; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q963117"
+ },
+ {
+  "name": "Lawrence Taylor",
+  "aliases": [
+   "lawrence taylor",
+   "taylor"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "New York Giants",
+    "from": null,
+    "to": null,
+    "lat": 40.81361,
+    "lng": -74.07444
+   },
+   {
+    "name": "North Carolina Tar Heels football",
+    "from": null,
+    "to": null,
+    "lat": 35.90694,
+    "lng": -79.04778
+   }
+  ],
+  "honours": [
+   "Pro Football Hall of Fame"
+  ],
+  "summary": "Lawrence Julius Taylor, nicknamed \"L.T.\", is an American former professional football linebacker who played in the National Football League (NFL) for 13 seasons with the New York Giants. He is widely regarded as the greatest defensive player of all time – and considered by some as the best football player ever.",
+  "source": "Wikidata Q963129; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q963129"
+ },
+ {
+  "name": "Aaron Rodgers",
+  "aliases": [
+   "aaron rodgers",
+   "rodgers"
+  ],
+  "sport": "nfl",
+  "is_retired": 0,
+  "current_team": "Pittsburgh Steelers",
+  "best_known_for": "Green Bay Packers",
+  "career_clubs": [
+   {
+    "name": "California Golden Bears football",
+    "from": 2003,
+    "to": 2004,
+    "lat": 37.87111,
+    "lng": -122.25083
+   },
+   {
+    "name": "Green Bay Packers",
+    "from": 2005,
+    "to": 2022,
+    "lat": 44.50139,
+    "lng": -88.06222
+   },
+   {
+    "name": "New York Jets",
+    "from": 2023,
+    "to": 2024,
+    "lat": 40.81361,
+    "lng": -74.07444
+   },
+   {
+    "name": "Pittsburgh Steelers",
+    "from": 2025,
+    "to": null,
+    "lat": 40.44667,
+    "lng": -80.01583
+   }
+  ],
+  "honours": [
+   "Super Bowl Most Valuable Player Award",
+   "National Football League Most Valuable Player Award",
+   "Bert Bell Award",
+   "Associated Press Athlete of the Year"
+  ],
+  "summary": "Aaron Charles Rodgers is an American professional football quarterback. He played college football for the California Golden Bears, setting the school's record for lowest single-season and career interception rates before being selected by the Green Bay Packers in the first round of the 2005 NFL draft.",
+  "source": "Wikidata Q302581; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q302581"
+ },
+ {
+  "name": "Travis Kelce",
+  "aliases": [
+   "kelce",
+   "travis kelce"
+  ],
+  "sport": "nfl",
+  "is_retired": 0,
+  "current_team": "Kansas City Chiefs",
+  "best_known_for": "Kansas City Chiefs",
+  "career_clubs": [
+   {
+    "name": "Cincinnati Bearcats football",
+    "from": 2008,
+    "to": 2012,
+    "lat": 39.13111,
+    "lng": -84.51611
+   },
+   {
+    "name": "Kansas City Chiefs",
+    "from": 2013,
+    "to": null,
+    "lat": 39.08583,
+    "lng": -94.55694
+   }
+  ],
+  "honours": [
+   "2-club career"
+  ],
+  "summary": "Travis Michael Kelce is an American professional football tight end for the Kansas City Chiefs of the National Football League (NFL). He was selected by the Chiefs in the third round of the 2013 NFL draft and later won Super Bowls LIV, LVII, and LVIII with the team.",
+  "source": "Wikidata Q7836292; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q7836292"
+ },
+ {
+  "name": "Josh Allen",
+  "aliases": [
+   "allen",
+   "josh allen"
+  ],
+  "sport": "nfl",
+  "is_retired": 0,
+  "current_team": "Buffalo Bills",
+  "best_known_for": "Buffalo Bills",
+  "career_clubs": [
+   {
+    "name": "Wyoming Cowboys football",
+    "from": 2015,
+    "to": 2017,
+    "lat": 41.31167,
+    "lng": -105.56833
+   },
+   {
+    "name": "Buffalo Bills",
+    "from": 2018,
+    "to": null,
+    "lat": 42.77361,
+    "lng": -78.78694
+   }
+  ],
+  "honours": [
+   "2-club career"
+  ],
+  "summary": "Joshua Patrick Allen is an American professional football quarterback for the Buffalo Bills of the National Football League (NFL). A lightly recruited high school prospect, Allen began his college football career with the Reedley Tigers before transferring to the Wyoming Cowboys.",
+  "source": "Wikidata Q27966578; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q27966578"
+ },
+ {
+  "name": "Lamar Jackson",
+  "aliases": [
+   "jackson",
+   "lamar jackson"
+  ],
+  "sport": "nfl",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Louisville Cardinals football",
+    "from": 2015,
+    "to": 2017,
+    "lat": 38.20583,
+    "lng": -85.75889
+   },
+   {
+    "name": "Baltimore Ravens",
+    "from": 2018,
+    "to": null,
+    "lat": 39.27806,
+    "lng": -76.62278
+   }
+  ],
+  "honours": [
+   "The Sporting News College Football Player of the Year",
+   "Maxwell Award",
+   "Heisman Trophy",
+   "Walter Camp Award"
+  ],
+  "summary": "Lamar Demeatrice Jackson Jr. is an American professional football quarterback for the Baltimore Ravens of the National Football League (NFL). He played college football for the Louisville Cardinals, winning the Heisman Trophy in 2016, and was selected by the Ravens with the final pick in the first round of the 2018 NFL draft.",
+  "source": "Wikidata Q24809702; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q24809702"
+ },
+ {
+  "name": "Jim Brown",
+  "aliases": [
+   "brown",
+   "jim brown"
+  ],
+  "sport": "nfl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Syracuse Orange football",
+    "from": 1954,
+    "to": 1956,
+    "lat": 43.03611,
+    "lng": -76.13639
+   },
+   {
+    "name": "Syracuse Orange men's basketball",
+    "from": 1954,
+    "to": 1956,
+    "lat": 43.03611,
+    "lng": -76.13639
+   },
+   {
+    "name": "Cleveland Browns",
+    "from": 1957,
+    "to": 1965,
+    "lat": 41.50611,
+    "lng": -81.69944
+   }
+  ],
+  "honours": [
+   "Pro Football Hall of Fame",
+   "USILA First Team All-American",
+   "USILA Second Team All-American"
+  ],
+  "summary": "James Nathaniel Brown was an American professional football player, civil rights activist, and actor. He played as a fullback for the Cleveland Browns of the National Football League (NFL) from 1957 to 1965.",
+  "source": "Wikidata Q927916; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q927916"
+ },
+ {
+  "name": "Kobe Bryant",
+  "aliases": [
+   "bryant",
+   "kobe bryant"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Los Angeles Lakers",
+  "career_clubs": [
+   {
+    "name": "Los Angeles Lakers",
+    "from": 1996,
+    "to": 2016,
+    "lat": 34.04306,
+    "lng": -118.26722
+   }
+  ],
+  "honours": [
+   "NBA Most Valuable Player Award",
+   "Bill Russell NBA Finals Most Valuable Player Award",
+   "NBA All-Star Game Kobe Bryant Most Valuable Player Award",
+   "All-NBA Team"
+  ],
+  "summary": "Kobe Bean Bryant was an American professional basketball player. Nicknamed \"the Black Mamba\", he played his entire 20-year career with the Los Angeles Lakers in the National Basketball Association (NBA).",
+  "source": "Wikidata Q25369; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q25369"
+ },
+ {
+  "name": "Magic Johnson",
+  "aliases": [
+   "johnson",
+   "magic johnson"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Los Angeles Lakers",
+  "career_clubs": [
+   {
+    "name": "Michigan State Spartans men's basketball",
+    "from": 1977,
+    "to": 1979,
+    "lat": 42.72823,
+    "lng": -84.4924
+   },
+   {
+    "name": "Los Angeles Lakers",
+    "from": 1979,
+    "to": 1996,
+    "lat": 34.04306,
+    "lng": -118.26722
+   }
+  ],
+  "honours": [
+   "California Hall of Fame",
+   "NBA Most Valuable Player Award",
+   "Bill Russell NBA Finals Most Valuable Player Award",
+   "NBA All-Star Game Kobe Bryant Most Valuable Player Award"
+  ],
+  "summary": "Earvin \"Magic\" Johnson Jr. is an American businessman and former professional basketball player. He is widely regarded as the greatest point guard of all time and one of the greatest basketball players in history.",
+  "source": "Wikidata Q134183; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q134183"
+ },
+ {
+  "name": "Larry Bird",
+  "aliases": [
+   "bird",
+   "larry bird"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Boston Celtics",
+  "career_clubs": [
+   {
+    "name": "Indiana Hoosiers men's basketball",
+    "from": 1974,
+    "to": 1974,
+    "lat": 39.18083,
+    "lng": -86.52222
+   },
+   {
+    "name": "Indiana State Sycamores men's basketball",
+    "from": 1975,
+    "to": 1979,
+    "lat": 39.4683,
+    "lng": -87.405
+   },
+   {
+    "name": "Boston Celtics",
+    "from": 1979,
+    "to": 1992,
+    "lat": 42.36639,
+    "lng": -71.06222
+   }
+  ],
+  "honours": [
+   "NBA Rookie of the Year Award",
+   "NBA Most Valuable Player Award",
+   "Bill Russell NBA Finals Most Valuable Player Award",
+   "NBA All-Star Game Kobe Bryant Most Valuable Player Award"
+  ],
+  "summary": "Larry Joe Bird is an American former professional basketball player, coach, and executive in the National Basketball Association (NBA). Nicknamed \"the Hick from French Lick\" and \"Larry Legend\", Bird is widely regarded as one of the greatest basketball players of all time.",
+  "source": "Wikidata Q190152; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q190152"
+ },
+ {
+  "name": "Kareem Abdul-Jabbar",
+  "aliases": [
+   "abdul jabbar",
+   "kareem abdul jabbar"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Los Angeles Lakers",
+  "career_clubs": [
+   {
+    "name": "UCLA Bruins men's basketball",
+    "from": 1965,
+    "to": 1969,
+    "lat": 34.0702,
+    "lng": -118.447
+   },
+   {
+    "name": "Milwaukee Bucks",
+    "from": 1969,
+    "to": 1975,
+    "lat": 43.0451,
+    "lng": -87.9182
+   },
+   {
+    "name": "Los Angeles Lakers",
+    "from": 1975,
+    "to": 1989,
+    "lat": 34.04306,
+    "lng": -118.26722
+   }
+  ],
+  "honours": [
+   "California Hall of Fame",
+   "NBA Rookie of the Year Award",
+   "NBA Most Valuable Player Award",
+   "Naismith Memorial Basketball Hall of Fame"
+  ],
+  "summary": "Kareem Abdul-Jabbar is an American former professional basketball player. He played as a center for 20 seasons in the National Basketball Association (NBA) with the Milwaukee Bucks and Los Angeles Lakers.",
+  "source": "Wikidata Q179051; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q179051"
+ },
+ {
+  "name": "Shaquille O'Neal",
+  "aliases": [
+   "o neal",
+   "shaquille o neal"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Los Angeles Lakers",
+  "career_clubs": [
+   {
+    "name": "LSU Tigers men's basketball",
+    "from": 1989,
+    "to": 1992,
+    "lat": 30.4142,
+    "lng": -91.1845
+   },
+   {
+    "name": "Orlando Magic",
+    "from": 1992,
+    "to": 1996,
+    "lat": 28.53917,
+    "lng": -81.38361
+   },
+   {
+    "name": "Los Angeles Lakers",
+    "from": 1996,
+    "to": 2004,
+    "lat": 34.04306,
+    "lng": -118.26722
+   },
+   {
+    "name": "Miami Heat",
+    "from": 2004,
+    "to": 2008,
+    "lat": 25.78139,
+    "lng": -80.18806
+   },
+   {
+    "name": "Phoenix Suns",
+    "from": 2008,
+    "to": 2009,
+    "lat": 33.44583,
+    "lng": -112.07139
+   },
+   {
+    "name": "Cleveland Cavaliers",
+    "from": 2009,
+    "to": 2010,
+    "lat": 41.49639,
+    "lng": -81.68806
+   },
+   {
+    "name": "Boston Celtics",
+    "from": 2010,
+    "to": 2011,
+    "lat": 42.36639,
+    "lng": -71.06222
+   }
+  ],
+  "honours": [
+   "FIBA Hall of Fame",
+   "New Jersey Hall of Fame",
+   "NBA Rookie of the Year Award",
+   "NBA Most Valuable Player Award"
+  ],
+  "summary": "Shaquille Rashaun O'Neal, often referred to by his nickname \"Shaq\", is an American former professional basketball player who is a sports analyst. A 7-foot-1-inch (2.16 m) center, O'Neal played for six different teams over his 19-year career in the National Basketball Association (NBA).",
+  "source": "Wikidata Q169452; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q169452"
+ },
+ {
+  "name": "Tim Duncan",
+  "aliases": [
+   "duncan",
+   "tim duncan"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "San Antonio Spurs",
+  "career_clubs": [
+   {
+    "name": "Wake Forest Demon Deacons men's basketball",
+    "from": 1993,
+    "to": 1997,
+    "lat": 36.12787,
+    "lng": -80.25763
+   },
+   {
+    "name": "San Antonio Spurs",
+    "from": 1997,
+    "to": 2016,
+    "lat": 29.42694,
+    "lng": -98.4375
+   }
+  ],
+  "honours": [
+   "NBA Rookie of the Year Award",
+   "NBA Most Valuable Player Award",
+   "Bill Russell NBA Finals Most Valuable Player Award",
+   "NBA All-Star Game Kobe Bryant Most Valuable Player Award"
+  ],
+  "summary": "Timothy Theodore Duncan is an American former professional basketball player and coach who spent his entire 19-year career with the San Antonio Spurs in the National Basketball Association (NBA). Nicknamed \"the Big Fundamental\", he is widely considered the greatest power forward of all time and one of the greatest players in NBA history,…",
+  "source": "Wikidata Q193020; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q193020"
+ },
+ {
+  "name": "Kevin Durant",
+  "aliases": [
+   "durant",
+   "kevin durant"
+  ],
+  "sport": "nba",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": "Oklahoma City Thunder",
+  "career_clubs": [
+   {
+    "name": "Texas Longhorns men's basketball",
+    "from": 2006,
+    "to": 2007,
+    "lat": 30.28097,
+    "lng": -97.73047
+   },
+   {
+    "name": "Seattle SuperSonics",
+    "from": 2007,
+    "to": 2008,
+    "lat": 47.23667,
+    "lng": -122.42667
+   },
+   {
+    "name": "Oklahoma City Thunder",
+    "from": 2008,
+    "to": 2016,
+    "lat": 35.46333,
+    "lng": -97.515
+   },
+   {
+    "name": "Golden State Warriors",
+    "from": 2016,
+    "to": 2019,
+    "lat": 37.76783,
+    "lng": -122.38739
+   },
+   {
+    "name": "Brooklyn Nets",
+    "from": 2019,
+    "to": 2023,
+    "lat": 40.68265,
+    "lng": -73.97469
+   },
+   {
+    "name": "Phoenix Suns",
+    "from": 2023,
+    "to": 2025,
+    "lat": 33.44583,
+    "lng": -112.07139
+   },
+   {
+    "name": "Houston Rockets",
+    "from": 2025,
+    "to": null,
+    "lat": 29.75083,
+    "lng": -95.36222
+   }
+  ],
+  "honours": [
+   "NBA Rookie of the Year Award",
+   "NBA Most Valuable Player Award",
+   "Bill Russell NBA Finals Most Valuable Player Award",
+   "Big 12 Conference Men's Basketball Player of the Year"
+  ],
+  "summary": "Kevin Wayne Durant, also known by his initials KD, is an American professional basketball player for the Houston Rockets of the National Basketball Association (NBA). Nicknamed \"the Slim Reaper\", he is widely regarded as one of the greatest basketball players and one of the greatest scorers of all time.",
+  "source": "Wikidata Q29545; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q29545"
+ },
+ {
+  "name": "Giannis Antetokounmpo",
+  "aliases": [
+   "antetokounmpo",
+   "giannis antetokounmpo"
+  ],
+  "sport": "nba",
+  "is_retired": 0,
+  "current_team": "Miami Heat",
+  "best_known_for": "Miami Heat",
+  "career_clubs": [
+   {
+    "name": "Filathlitikos B.C.",
+    "from": 2012,
+    "to": 2013,
+    "lat": 37.97622,
+    "lng": 23.76378
+   },
+   {
+    "name": "Milwaukee Bucks",
+    "from": 2013,
+    "to": 2026,
+    "lat": 43.0451,
+    "lng": -87.9182
+   },
+   {
+    "name": "Miami Heat",
+    "from": 2026,
+    "to": null,
+    "lat": 25.78139,
+    "lng": -80.18806
+   }
+  ],
+  "honours": [
+   "NBA Most Valuable Player Award",
+   "NBA Defensive Player of the Year Award",
+   "NBA All-Star Game Kobe Bryant Most Valuable Player Award",
+   "Best Male Athlete ESPY Award"
+  ],
+  "summary": "Giannis Sina Ougko Antetokounmpo is a Greek-Nigerian professional basketball player for the Miami Heat of the National Basketball Association (NBA). His size, speed, and strength have earned him the nickname \"Greek Freak\".",
+  "source": "Wikidata Q8991894; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q8991894"
+ },
+ {
+  "name": "Nikola Jokić",
+  "aliases": [
+   "jokic",
+   "nikola jokic"
+  ],
+  "sport": "nba",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "KK Mega Basket",
+    "from": 2012,
+    "to": 2015,
+    "lat": 44.82761,
+    "lng": 20.4064
+   },
+   {
+    "name": "Denver Nuggets",
+    "from": 2015,
+    "to": null,
+    "lat": 39.74861,
+    "lng": -105.0075
+   }
+  ],
+  "honours": [
+   "NBA Most Valuable Player Award",
+   "NBA conference finals MVP awards",
+   "Bill Russell NBA Finals Most Valuable Player Award"
+  ],
+  "summary": "Nikola Jokić is a Serbian professional basketball player who is a center for the Denver Nuggets of the National Basketball Association (NBA). Nicknamed \"Joker\", he is widely regarded as one of the greatest players of all time.",
+  "source": "Wikidata Q17281073; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q17281073"
+ },
+ {
+  "name": "Dirk Nowitzki",
+  "aliases": [
+   "dirk nowitzki",
+   "nowitzki"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Würzburg Baskets",
+    "from": 1994,
+    "to": 1998,
+    "lat": 49.7738,
+    "lng": 9.94083
+   },
+   {
+    "name": "Dallas Mavericks",
+    "from": 1998,
+    "to": 2019,
+    "lat": 32.77278,
+    "lng": -96.80806
+   }
+  ],
+  "honours": [
+   "FIBA Hall of Fame",
+   "NBA Most Valuable Player Award",
+   "FIBA Europe Player of the Year Award",
+   "Bill Russell NBA Finals Most Valuable Player Award"
+  ],
+  "summary": "Dirk Werner Nowitzki is a German former professional basketball player who is a special advisor for the Dallas Mavericks of the National Basketball Association (NBA), with whom he played his entire 21-year career as a power forward. Listed at 7 ft 0 in (2.13 m), he is widely regarded as one of the greatest power forwards of all time and…",
+  "source": "Wikidata Q44068; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q44068"
+ },
+ {
+  "name": "Bill Russell",
+  "aliases": [
+   "bill russell",
+   "russell"
+  ],
+  "sport": "nba",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Boston Celtics",
+  "career_clubs": [
+   {
+    "name": "San Francisco Dons men's basketball",
+    "from": 1953,
+    "to": 1956,
+    "lat": 37.7769,
+    "lng": -122.449
+   },
+   {
+    "name": "Boston Celtics",
+    "from": 1956,
+    "to": 1969,
+    "lat": 42.36639,
+    "lng": -71.06222
+   }
+  ],
+  "honours": [
+   "FIBA Hall of Fame",
+   "NBA Most Valuable Player Award",
+   "NBA All-Star Game Kobe Bryant Most Valuable Player Award",
+   "Presidential Medal of Freedom"
+  ],
+  "summary": "William Felton Russell was an American professional basketball player who played center for the Boston Celtics of the National Basketball Association (NBA) from 1956 to 1969. He was the centerpiece of the Celtics dynasty that played for 12 NBA championships and won 11 during his 13-year career.",
+  "source": "Wikidata Q242185; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q242185"
+ },
+ {
+  "name": "Shai Gilgeous-Alexander",
+  "aliases": [
+   "gilgeous alexander",
+   "shai gilgeous alexander"
+  ],
+  "sport": "nba",
+  "is_retired": 0,
+  "current_team": "Oklahoma City Thunder",
+  "best_known_for": "Oklahoma City Thunder",
+  "career_clubs": [
+   {
+    "name": "Kentucky Wildcats men's basketball",
+    "from": 2017,
+    "to": 2018,
+    "lat": 38.0399,
+    "lng": -84.5001
+   },
+   {
+    "name": "Los Angeles Clippers",
+    "from": 2018,
+    "to": 2019,
+    "lat": 34.04306,
+    "lng": -118.26722
+   },
+   {
+    "name": "Oklahoma City Thunder",
+    "from": 2019,
+    "to": null,
+    "lat": 35.46333,
+    "lng": -97.515
+   }
+  ],
+  "honours": [
+   "NBA Most Valuable Player Award",
+   "Bill Russell NBA Finals Most Valuable Player Award",
+   "Northern Star Award",
+   "Lionel Conacher Award"
+  ],
+  "summary": "Shaivonte Aician Gilgeous-Alexander, also known by his initials SGA, is a Canadian professional basketball player for the Oklahoma City Thunder of the National Basketball Association (NBA). He is a four-time NBA All-Star, a four-time All-NBA First Team member, and two-time NBA Most Valuable Player (MVP).",
+  "source": "Wikidata Q32860369; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q32860369"
+ },
+ {
+  "name": "Babe Ruth",
+  "aliases": [
+   "babe ruth",
+   "ruth"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "New York Yankees",
+  "career_clubs": [
+   {
+    "name": "Boston Red Sox",
+    "from": 1914,
+    "to": 1919,
+    "lat": 42.34639,
+    "lng": -71.0975
+   },
+   {
+    "name": "New York Yankees",
+    "from": 1920,
+    "to": 1934,
+    "lat": 40.82957,
+    "lng": -73.92639
+   }
+  ],
+  "honours": [
+   "Boston Red Sox Hall of Fame",
+   "Major League Baseball Most Valuable Player Award",
+   "Presidential Medal of Freedom",
+   "Major League Baseball All-Time Team"
+  ],
+  "summary": "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935. Nicknamed \"the Bambino\" and \"the Sultan of Swat\", he began his MLB career as a star left-handed pitcher for the Boston Red Sox, but achieved his greatest fame as a slugging…",
+  "source": "Wikidata Q213812; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q213812"
+ },
+ {
+  "name": "Mickey Mantle",
+  "aliases": [
+   "mantle",
+   "mickey mantle"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "New York Yankees",
+  "career_clubs": [
+   {
+    "name": "New York Yankees",
+    "from": 1951,
+    "to": 1968,
+    "lat": 40.82957,
+    "lng": -73.92639
+   }
+  ],
+  "honours": [
+   "National Baseball Hall of Fame and Museum",
+   "Major League Baseball Most Valuable Player Award",
+   "Rawlings Gold Glove Award",
+   "Associated Press Athlete of the Year"
+  ],
+  "summary": "Mickey Charles Mantle, nicknamed \"the Mick\" and \"the Commerce Comet\", was an American professional baseball player who played his entire Major League Baseball (MLB) career (1951–1968) with the New York Yankees, primarily as a center fielder. Mantle is regarded by many as one of the best players and sluggers of all time.",
+  "source": "Wikidata Q345004; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q345004"
+ },
+ {
+  "name": "Aaron Judge",
+  "aliases": [
+   "aaron judge",
+   "judge"
+  ],
+  "sport": "mlb",
+  "is_retired": 0,
+  "current_team": "New York Yankees",
+  "best_known_for": "New York Yankees",
+  "career_clubs": [
+   {
+    "name": "Fresno State Bulldogs baseball",
+    "from": 2011,
+    "to": 2013,
+    "lat": 36.81348,
+    "lng": -119.7557
+   },
+   {
+    "name": "New York Yankees",
+    "from": 2016,
+    "to": null,
+    "lat": 40.82957,
+    "lng": -73.92639
+   }
+  ],
+  "honours": [
+   "Player of the Year",
+   "Major League Baseball Rookie of the Year Award",
+   "Major League Baseball Most Valuable Player Award",
+   "All-MLB Team"
+  ],
+  "summary": "Aaron James Judge is an American professional baseball right fielder for the New York Yankees of Major League Baseball (MLB). He is an eight-time MLB All-Star and three-time American League (AL) Most Valuable Player Award (MVP) winner.",
+  "source": "Wikidata Q16234676; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q16234676"
+ },
+ {
+  "name": "Mike Trout",
+  "aliases": [
+   "mike trout",
+   "trout"
+  ],
+  "sport": "mlb",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Los Angeles Angels",
+    "from": 2011,
+    "to": null,
+    "lat": 33.80028,
+    "lng": -117.88278
+   }
+  ],
+  "honours": [
+   "Major League Baseball Rookie of the Year Award",
+   "Major League Baseball Most Valuable Player Award",
+   "Major League Baseball All-Star Game Most Valuable Player Award",
+   "Hank Aaron Award"
+  ],
+  "summary": "Michael Nelson Trout is an American professional baseball outfielder for the Los Angeles Angels of Major League Baseball (MLB). Trout is a 12-time All-Star, three-time American League (AL) Most Valuable Player (MVP), and nine-time winner of the Silver Slugger Award.",
+  "source": "Wikidata Q3090378; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q3090378"
+ },
+ {
+  "name": "Ken Griffey Jr.",
+  "aliases": [
+   "jr",
+   "ken griffey jr"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Seattle Mariners",
+    "from": 1989,
+    "to": 1999,
+    "lat": 47.59139,
+    "lng": -122.3325
+   },
+   {
+    "name": "Cincinnati Reds",
+    "from": 2000,
+    "to": 2008,
+    "lat": 39.09722,
+    "lng": -84.50694
+   },
+   {
+    "name": "Chicago White Sox",
+    "from": 2008,
+    "to": 2008,
+    "lat": 41.83,
+    "lng": -87.63389
+   },
+   {
+    "name": "Seattle Mariners",
+    "from": 2009,
+    "to": 2010,
+    "lat": 47.59139,
+    "lng": -122.3325
+   }
+  ],
+  "honours": [
+   "Seattle Mariners Hall of Fame",
+   "Cincinnati Reds Hall of Fame and Museum",
+   "Major League Baseball Most Valuable Player Award",
+   "Major League Baseball Comeback Player of the Year Award"
+  ],
+  "summary": "George Kenneth Griffey Jr., nicknamed \"Junior\" and \"the Kid\", is an American former professional baseball outfielder who played 22 years in Major League Baseball (MLB). He spent most of his career with the Seattle Mariners and Cincinnati Reds, along with a short stint with the Chicago White Sox.",
+  "source": "Wikidata Q536900; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q536900"
+ },
+ {
+  "name": "Ichiro Suzuki",
+  "aliases": [
+   "ichiro suzuki",
+   "suzuki"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "New York Yankees",
+  "career_clubs": [
+   {
+    "name": "Orix Bluewave",
+    "from": 1992,
+    "to": 2000,
+    "lat": 34.69125,
+    "lng": 135.18308
+   },
+   {
+    "name": "Seattle Mariners",
+    "from": 2001,
+    "to": 2012,
+    "lat": 47.59139,
+    "lng": -122.3325
+   },
+   {
+    "name": "New York Yankees",
+    "from": 2013,
+    "to": 2014,
+    "lat": 40.82957,
+    "lng": -73.92639
+   },
+   {
+    "name": "Miami Marlins",
+    "from": 2015,
+    "to": 2018,
+    "lat": 25.77806,
+    "lng": -80.21972
+   },
+   {
+    "name": "Seattle Mariners",
+    "from": 2018,
+    "to": 2019,
+    "lat": 47.59139,
+    "lng": -122.3325
+   }
+  ],
+  "honours": [
+   "National Baseball Hall of Fame and Museum",
+   "Major League Baseball Rookie of the Year Award",
+   "Major League Baseball Most Valuable Player Award",
+   "Kikuchi Kan Prize"
+  ],
+  "summary": "Ichiro Suzuki, also known mononymously as Ichiro , is a Japanese former professional baseball outfielder who played for 28 seasons. He played the first nine years of his career with the Orix BlueWave of Nippon Professional Baseball (NPB) and the next 12 years with the Seattle Mariners of Major League Baseball (MLB).",
+  "source": "Wikidata Q600; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q600"
+ },
+ {
+  "name": "Mariano Rivera",
+  "aliases": [
+   "mariano rivera",
+   "rivera"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "New York Yankees",
+  "career_clubs": [
+   {
+    "name": "Gulf Coast League Yankees",
+    "from": 1990,
+    "to": 1990,
+    "lat": 27.98028,
+    "lng": -82.50667
+   },
+   {
+    "name": "Greensboro Grasshoppers",
+    "from": 1991,
+    "to": 1991,
+    "lat": 36.07667,
+    "lng": -79.79472
+   },
+   {
+    "name": "Gulf Coast League Yankees",
+    "from": 1993,
+    "to": 1993,
+    "lat": 27.98028,
+    "lng": -82.50667
+   },
+   {
+    "name": "Greensboro Grasshoppers",
+    "from": 1993,
+    "to": 1993,
+    "lat": 36.07667,
+    "lng": -79.79472
+   },
+   {
+    "name": "Tampa Tarpons",
+    "from": 1994,
+    "to": 1994,
+    "lat": 27.98028,
+    "lng": -82.50667
+   },
+   {
+    "name": "New York Yankees",
+    "from": 1995,
+    "to": 2013,
+    "lat": 40.82957,
+    "lng": -73.92639
+   }
+  ],
+  "honours": [
+   "World Series Most Valuable Player Award",
+   "League Championship Series Most Valuable Player Award",
+   "Major League Baseball Comeback Player of the Year Award",
+   "Major League Baseball All-Star Game Most Valuable Player Award"
+  ],
+  "summary": "Mariano Rivera is a Panamanian-American former professional baseball player who was a pitcher for 19 seasons in Major League Baseball (MLB) for the New York Yankees, from 1995 to 2013. Nicknamed \"Mo\" and \"Sandman\", he spent most of his career as a relief pitcher and served as the Yankees' closer for 17 seasons.",
+  "source": "Wikidata Q382303; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q382303"
+ },
+ {
+  "name": "Jackie Robinson",
+  "aliases": [
+   "jackie robinson",
+   "robinson"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Los Angeles Dodgers",
+  "career_clubs": [
+   {
+    "name": "Los Angeles Dodgers",
+    "from": 1947,
+    "to": 1956,
+    "lat": 34.07361,
+    "lng": -118.24
+   },
+   {
+    "name": "UCLA Bruins men's basketball",
+    "from": null,
+    "to": null,
+    "lat": 34.0702,
+    "lng": -118.447
+   },
+   {
+    "name": "UCLA Bruins football",
+    "from": null,
+    "to": null,
+    "lat": 34.16139,
+    "lng": -118.1675
+   }
+  ],
+  "honours": [
+   "California Hall of Fame",
+   "Quebec Sports Hall of Fame",
+   "Canadian Baseball Hall of Fame",
+   "National Baseball Hall of Fame and Museum"
+  ],
+  "summary": "Jack Roosevelt Robinson was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era. Robinson broke the color line when he started at first base for the Brooklyn Dodgers on April 15, 1947.",
+  "source": "Wikidata Q221048; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q221048"
+ },
+ {
+  "name": "David Ortiz",
+  "aliases": [
+   "david ortiz",
+   "ortiz"
+  ],
+  "sport": "mlb",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Boston Red Sox",
+  "career_clubs": [
+   {
+    "name": "Minnesota Twins",
+    "from": 1997,
+    "to": 2002,
+    "lat": 44.98167,
+    "lng": -93.27833
+   },
+   {
+    "name": "Boston Red Sox",
+    "from": 2003,
+    "to": 2016,
+    "lat": 42.34639,
+    "lng": -71.0975
+   }
+  ],
+  "honours": [
+   "Boston Red Sox Hall of Fame",
+   "World Series Most Valuable Player Award",
+   "National Baseball Hall of Fame and Museum",
+   "League Championship Series Most Valuable Player Award"
+  ],
+  "summary": "David Américo Ortiz Arias, nicknamed \"Big Papi\", is a Dominican-American former professional baseball designated hitter who played 20 seasons in Major League Baseball (MLB) from 1997 to 2016, primarily for the Boston Red Sox. After playing parts of six seasons with the Minnesota Twins, Ortiz moved to the Red Sox, where he played a…",
+  "source": "Wikidata Q448005; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q448005"
+ },
+ {
+  "name": "Wayne Gretzky",
+  "aliases": [
+   "gretzky",
+   "wayne gretzky"
+  ],
+  "sport": "nhl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Edmonton Oilers",
+  "career_clubs": [
+   {
+    "name": "Peterborough Petes",
+    "from": 1976,
+    "to": 1977,
+    "lat": 44.2886,
+    "lng": -78.3156
+   },
+   {
+    "name": "Sault Ste. Marie Greyhounds",
+    "from": 1977,
+    "to": 1978,
+    "lat": 46.51361,
+    "lng": -84.33694
+   },
+   {
+    "name": "Edmonton Oilers",
+    "from": 1978,
+    "to": 1988,
+    "lat": 53.54694,
+    "lng": -113.49778
+   },
+   {
+    "name": "Los Angeles Kings",
+    "from": 1988,
+    "to": 1996,
+    "lat": 34.04306,
+    "lng": -118.26722
+   },
+   {
+    "name": "St. Louis Blues",
+    "from": 1996,
+    "to": 1996,
+    "lat": 38.62667,
+    "lng": -90.2025
+   },
+   {
+    "name": "New York Rangers",
+    "from": 1996,
+    "to": 1999,
+    "lat": 40.7505,
+    "lng": -73.99345
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "IIHF Hall of Fame",
+   "Conn Smythe Trophy",
+   "Hockey Hall of Fame"
+  ],
+  "summary": "Wayne Douglas Gretzky is a Canadian former professional ice hockey player and head coach. He played 20 seasons in the National Hockey League (NHL) for four teams from 1979 to 1999.",
+  "source": "Wikidata Q209518; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q209518"
+ },
+ {
+  "name": "Mario Lemieux",
+  "aliases": [
+   "lemieux",
+   "mario lemieux"
+  ],
+  "sport": "nhl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Pittsburgh Penguins",
+    "from": null,
+    "to": null,
+    "lat": 40.4394,
+    "lng": -79.9892
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "IIHF Hall of Fame",
+   "Conn Smythe Trophy",
+   "Hockey Hall of Fame"
+  ],
+  "summary": "Mario Lemieux is a Canadian former professional ice hockey player. He played parts of 17 seasons in the National Hockey League (NHL) for the Pittsburgh Penguins between 1984 and 2005, and he assumed ownership of the franchise in 1999.",
+  "source": "Wikidata Q316249; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q316249"
+ },
+ {
+  "name": "Sidney Crosby",
+  "aliases": [
+   "crosby",
+   "sidney crosby"
+  ],
+  "sport": "nhl",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Pittsburgh Penguins",
+    "from": null,
+    "to": null,
+    "lat": 40.4394,
+    "lng": -79.9892
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "Conn Smythe Trophy",
+   "Hart Memorial Trophy",
+   "Stanley Cup"
+  ],
+  "summary": "Sidney Patrick Crosby is a Canadian professional ice hockey player who is a centre and captain for the Pittsburgh Penguins of the National Hockey League (NHL). Nicknamed \"Sid the Kid\" and dubbed \"The Next One\", he was selected first overall by the Penguins in the 2005 NHL entry draft.",
+  "source": "Wikidata Q311280; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q311280"
+ },
+ {
+  "name": "Alexander Ovechkin",
+  "aliases": [
+   "alexander ovechkin",
+   "ovechkin"
+  ],
+  "sport": "nhl",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Washington Capitals",
+    "from": 2005,
+    "to": null,
+    "lat": 38.89806,
+    "lng": -77.02083
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "Conn Smythe Trophy",
+   "Hart Memorial Trophy",
+   "gold medal"
+  ],
+  "summary": "Alexander Mikhailovich Ovechkin is a Russian professional ice hockey player who is a left winger and captain for the Washington Capitals of the National Hockey League (NHL). Nicknamed \"the Great 8\" and \"Ovi\", as well as \"Alexander the Great\" by Russian media, Ovechkin has scored the most career goals in NHL regular season history, and is…",
+  "source": "Wikidata Q311374; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q311374"
+ },
+ {
+  "name": "Connor McDavid",
+  "aliases": [
+   "connor mcdavid",
+   "mcdavid"
+  ],
+  "sport": "nhl",
+  "is_retired": 0,
+  "current_team": "Edmonton Oilers",
+  "best_known_for": "Edmonton Oilers",
+  "career_clubs": [
+   {
+    "name": "Edmonton Oilers",
+    "from": 2015,
+    "to": null,
+    "lat": 53.54694,
+    "lng": -113.49778
+   },
+   {
+    "name": "Erie Otters",
+    "from": null,
+    "to": null,
+    "lat": 42.1281,
+    "lng": -80.0808
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "Hart Memorial Trophy",
+   "Ted Lindsay Award"
+  ],
+  "summary": "Connor Andrew McDavid is a Canadian professional ice hockey player who is a centre and captain for the Edmonton Oilers of the National Hockey League (NHL). Selected first overall by the Oilers in the 2015 NHL entry draft, McDavid is widely considered one of the best players of all time.",
+  "source": "Wikidata Q2806736; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q2806736"
+ },
+ {
+  "name": "Gordie Howe",
+  "aliases": [
+   "gordie howe",
+   "howe"
+  ],
+  "sport": "nhl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Detroit Red Wings",
+  "career_clubs": [
+   {
+    "name": "Detroit Red Wings",
+    "from": 1946,
+    "to": 1971,
+    "lat": 42.3412,
+    "lng": -83.0549
+   },
+   {
+    "name": "Hartford Whalers",
+    "from": 1977,
+    "to": 1980,
+    "lat": 42.3411,
+    "lng": -71.0844
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "Hockey Hall of Fame",
+   "Hart Memorial Trophy",
+   "Canada's Sports Hall of Fame"
+  ],
+  "summary": "Gordon Howe was a Canadian professional ice hockey player. From 1946 to 1980, he played 26 seasons in the National Hockey League (NHL) and six seasons in the World Hockey Association (WHA); his first 25 seasons were spent with the Detroit Red Wings.",
+  "source": "Wikidata Q358519; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q358519"
+ },
+ {
+  "name": "Bobby Orr",
+  "aliases": [
+   "bobby orr",
+   "orr"
+  ],
+  "sport": "nhl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Boston Bruins",
+  "career_clubs": [
+   {
+    "name": "Boston Bruins",
+    "from": null,
+    "to": null,
+    "lat": 42.36639,
+    "lng": -71.06222
+   },
+   {
+    "name": "Chicago Blackhawks",
+    "from": null,
+    "to": null,
+    "lat": 41.88056,
+    "lng": -87.67417
+   }
+  ],
+  "honours": [
+   "Art Ross Trophy",
+   "Conn Smythe Trophy",
+   "Hockey Hall of Fame",
+   "Hart Memorial Trophy"
+  ],
+  "summary": "Robert Gordon Orr is a Canadian former professional ice hockey player who is widely acknowledged as one of the greatest players of all time. Orr used his skating speed, scoring, and play-making abilities to revolutionize the position of defenceman.",
+  "source": "Wikidata Q348017; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q348017"
+ },
+ {
+  "name": "Patrick Roy",
+  "aliases": [
+   "patrick roy",
+   "roy"
+  ],
+  "sport": "nhl",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Montreal Canadiens",
+  "career_clubs": [
+   {
+    "name": "Montreal Canadiens",
+    "from": null,
+    "to": null,
+    "lat": 45.49611,
+    "lng": -73.56944
+   },
+   {
+    "name": "Colorado Avalanche",
+    "from": null,
+    "to": null,
+    "lat": 39.74861,
+    "lng": -105.0075
+   },
+   {
+    "name": "Quebec Remparts",
+    "from": null,
+    "to": null,
+    "lat": 46.829,
+    "lng": -71.248
+   }
+  ],
+  "honours": [
+   "Conn Smythe Trophy",
+   "Hockey Hall of Fame",
+   "Quebec Sports Hall of Fame",
+   "Canada's Sports Hall of Fame"
+  ],
+  "summary": "Patrick Jacques Roy is a Canadian professional ice hockey coach, executive, and former player who most recently was the head coach for the New York Islanders of the National Hockey League (NHL). Roy was hailed in sports media as \"king of goaltenders\" and was named one of the 100 Greatest NHL Players in history in 2017.",
+  "source": "Wikidata Q357502; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q357502"
+ },
+ {
+  "name": "Jonah Lomu",
+  "aliases": [
+   "jonah lomu",
+   "lomu"
+  ],
+  "sport": "rugby",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Counties Manukau Rugby Football Union",
+    "from": 1994,
+    "to": 1999,
+    "lat": -37.1983,
+    "lng": 174.90841
+   },
+   {
+    "name": "New Zealand Barbarians",
+    "from": 1996,
+    "to": 1996,
+    "lat": -36.87363,
+    "lng": 174.74434
+   },
+   {
+    "name": "Blues",
+    "from": 1996,
+    "to": 1998,
+    "lat": -36.87528,
+    "lng": 174.745
+   },
+   {
+    "name": "Chiefs",
+    "from": 1999,
+    "to": 1999,
+    "lat": -37.78111,
+    "lng": 175.26833
+   },
+   {
+    "name": "Q639797",
+    "from": 1999,
+    "to": 2003,
+    "lat": -41.27306,
+    "lng": 174.78583
+   },
+   {
+    "name": "Wellington Rugby Football Union",
+    "from": 2000,
+    "to": 2003,
+    "lat": -41.27306,
+    "lng": 174.78583
+   },
+   {
+    "name": "Cardiff Rugby",
+    "from": 2005,
+    "to": 2006,
+    "lat": 51.47972,
+    "lng": -3.18361
+   },
+   {
+    "name": "North Harbour Rugby Union",
+    "from": 2006,
+    "to": 2006,
+    "lat": -36.734,
+    "lng": 174.707
+   }
+  ],
+  "honours": [
+   "Member of the New Zealand Order of Merit"
+  ],
+  "summary": "Jonah Tali Lomu was a New Zealand professional rugby union player. He is widely regarded as one of the greatest and most influential players in the history of the sport, and as one of the most talented sportsmen of all time.",
+  "source": "Wikidata Q363717; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q363717"
+ },
+ {
+  "name": "Richie McCaw",
+  "aliases": [
+   "mccaw",
+   "richie mccaw"
+  ],
+  "sport": "rugby",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Crusaders",
+  "career_clubs": [
+   {
+    "name": "Canterbury RFU",
+    "from": 2000,
+    "to": null,
+    "lat": -43.53111,
+    "lng": 172.63611
+   },
+   {
+    "name": "Crusaders",
+    "from": 2001,
+    "to": 2015,
+    "lat": -43.5437,
+    "lng": 172.6041
+   }
+  ],
+  "honours": [
+   "World Rugby Hall of Fame",
+   "World Rugby Men's Player of the Year",
+   "Order of New Zealand",
+   "New Zealander of the Year"
+  ],
+  "summary": "Richard Hugh McCaw is a New Zealand retired professional rugby union player. He captained the New Zealand national team, the All Blacks, in 110 out of his 148 test matches, and won two Rugby World Cups.",
+  "source": "Wikidata Q726148; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q726148"
+ },
+ {
+  "name": "Dan Carter",
+  "aliases": [
+   "carter",
+   "dan carter"
+  ],
+  "sport": "rugby",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Crusaders",
+  "career_clubs": [
+   {
+    "name": "Canterbury RFU",
+    "from": 2002,
+    "to": 2015,
+    "lat": -43.53111,
+    "lng": 172.63611
+   },
+   {
+    "name": "Crusaders",
+    "from": 2003,
+    "to": 2008,
+    "lat": -43.5437,
+    "lng": 172.6041
+   },
+   {
+    "name": "USA Perpignan",
+    "from": 2008,
+    "to": 2009,
+    "lat": 42.71549,
+    "lng": 2.88997
+   },
+   {
+    "name": "Crusaders",
+    "from": 2009,
+    "to": 2015,
+    "lat": -43.5437,
+    "lng": 172.6041
+   },
+   {
+    "name": "Racing 92",
+    "from": 2015,
+    "to": 2018,
+    "lat": 48.89565,
+    "lng": 2.22955
+   },
+   {
+    "name": "Kobelco Kobe Steelers",
+    "from": 2018,
+    "to": 2020,
+    "lat": 34.68214,
+    "lng": 135.08027
+   },
+   {
+    "name": "Blues",
+    "from": 2020,
+    "to": null,
+    "lat": -36.87528,
+    "lng": 174.745
+   }
+  ],
+  "honours": [
+   "World Rugby Hall of Fame",
+   "World Rugby Men's Player of the Year",
+   "Officer of the New Zealand Order of Merit"
+  ],
+  "summary": "Daniel William Carter is a New Zealand retired rugby union player. Carter played for the Crusaders in Super Rugby and for New Zealand's national team, the All Blacks.",
+  "source": "Wikidata Q726199; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q726199"
+ },
+ {
+  "name": "Jonny Wilkinson",
+  "aliases": [
+   "jonny wilkinson",
+   "wilkinson"
+  ],
+  "sport": "rugby",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Newcastle Red Bulls",
+    "from": 1997,
+    "to": 2009,
+    "lat": 55.01861,
+    "lng": -1.67222
+   },
+   {
+    "name": "British & Irish Lions",
+    "from": 2001,
+    "to": 2005,
+    "lat": 53.34972,
+    "lng": -6.26028
+   },
+   {
+    "name": "RC Toulonnais",
+    "from": 2009,
+    "to": 2014,
+    "lat": 43.119,
+    "lng": 5.93656
+   }
+  ],
+  "honours": [
+   "World Rugby Hall of Fame",
+   "World Rugby Men's Player of the Year",
+   "BBC Sports Personality of the Year Award",
+   "Officer of the Order of the British Empire"
+  ],
+  "summary": "Jonathan Peter Wilkinson is an English former rugby union player. A fly-half, he played for Newcastle Falcons and French side Toulon and represented England and the British & Irish Lions.",
+  "source": "Wikidata Q318920; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q318920"
+ },
+ {
+  "name": "Brian O'Driscoll",
+  "aliases": [
+   "brian o driscoll",
+   "o driscoll"
+  ],
+  "sport": "rugby",
+  "is_retired": 1,
+  "current_team": null,
+  "best_known_for": "Leinster Rugby",
+  "career_clubs": [
+   {
+    "name": "Leinster Rugby",
+    "from": 1999,
+    "to": 2014,
+    "lat": 53.32561,
+    "lng": -6.22939
+   },
+   {
+    "name": "British & Irish Lions",
+    "from": null,
+    "to": null,
+    "lat": 53.34972,
+    "lng": -6.26028
+   }
+  ],
+  "honours": [
+   "2-club career"
+  ],
+  "summary": "Brian Gerard O'Driscoll is an Irish former professional rugby union player. He played his entire career at outside centre for the Irish provincial team Leinster and for Ireland.",
+  "source": "Wikidata Q912889; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q912889"
+ },
+ {
+  "name": "Antoine Dupont",
+  "aliases": [
+   "antoine dupont",
+   "dupont"
+  ],
+  "sport": "rugby",
+  "is_retired": 0,
+  "current_team": "Stade Toulousain",
+  "best_known_for": "Stade Toulousain",
+  "career_clubs": [
+   {
+    "name": "Magnoac Football Club",
+    "from": 2000,
+    "to": 2010,
+    "lat": 43.29472,
+    "lng": 0.5075
+   },
+   {
+    "name": "Castres Olympique",
+    "from": 2014,
+    "to": 2017,
+    "lat": 43.61092,
+    "lng": 2.25271
+   },
+   {
+    "name": "Stade Toulousain",
+    "from": 2017,
+    "to": null,
+    "lat": 43.62194,
+    "lng": 1.41556
+   }
+  ],
+  "honours": [
+   "World Rugby Men's Player of the Year",
+   "World Rugby Men's Sevens Player of the Year",
+   "Knight of the Legion of Honour"
+  ],
+  "summary": "Antoine Gilbert Louis Dupont is a French professional rugby union player who plays as a scrum-half for Top 14 club Toulouse and captains the France national team.",
+  "source": "Wikidata Q20666534; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q20666534"
+ },
+ {
+  "name": "Siya Kolisi",
+  "aliases": [
+   "kolisi",
+   "siya kolisi"
+  ],
+  "sport": "rugby",
+  "is_retired": 0,
+  "current_team": null,
+  "best_known_for": null,
+  "career_clubs": [
+   {
+    "name": "Ikey Tigers",
+    "from": 2010,
+    "to": 2010,
+    "lat": -33.95793,
+    "lng": 18.46303
+   },
+   {
+    "name": "Western Province",
+    "from": 2011,
+    "to": 2020,
+    "lat": -33.9703,
+    "lng": 18.46845
+   },
+   {
+    "name": "Stormers",
+    "from": 2012,
+    "to": 2020,
+    "lat": -33.90346,
+    "lng": 18.41115
+   },
+   {
+    "name": "Sharks",
+    "from": 2021,
+    "to": 2023,
+    "lat": -29.825,
+    "lng": 31.02972
+   },
+   {
+    "name": "Racing 92",
+    "from": 2023,
+    "to": 2024,
+    "lat": 48.89565,
+    "lng": 2.22955
+   },
+   {
+    "name": "Sharks",
+    "from": 2024,
+    "to": 2026,
+    "lat": -29.825,
+    "lng": 31.02972
+   },
+   {
+    "name": "Stormers",
+    "from": 2026,
+    "to": null,
+    "lat": -33.90346,
+    "lng": 18.41115
+   }
+  ],
+  "honours": [
+   "SA Rugby Men's Player of the Year",
+   "Order of Ikhamanga in Gold",
+   "South African Sport Star of the Year"
+  ],
+  "summary": "Siyamthanda \"Siya\" Kolisi is a South African professional rugby union player who currently captains the South Africa national team. Having formerly played for the Sharks and Racing 92, he currently plays for Stormers in the URC.",
+  "source": "Wikidata Q7533339; Wikipedia (CC BY-SA 4.0)",
+  "wikidata": "Q7533339"
+ }
+]

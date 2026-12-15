@@ -1,4 +1,5 @@
 // MapLibre controller. All GeoJSON sources are created ONCE at boot; every later change uses source.setData().
+import { whoosh } from "./audio.js";
 import { FALLBACK_STYLE, PALETTE, radarStyle } from "./map_style.js";
 
 const params = new URLSearchParams(location.search);
@@ -86,6 +87,19 @@ export async function initMap() {
   });
 }
 
+// Every camera move goes through here so the whoosh is scaled by the real distance travelled.
+function fly(opts) {
+  const c = map.getCenter();
+  const w = whoosh([c.lng, c.lat], opts.center);
+  if (w) dbg(`whoosh ${w.tier} ${w.km}km`);
+  map.flyTo(opts);
+}
+function fitTo(bounds, opts) {
+  const c = map.getCenter(), t = bounds.getCenter();
+  whoosh([c.lng, c.lat], [t.lng, t.lat]);
+  map.fitBounds(bounds, opts);
+}
+
 function set(id, data) { map.getSource(id)?.setData(data); }
 const fc = (features) => ({ type: "FeatureCollection", features });
 const pt = (lng, lat, props) => ({ type: "Feature", properties: props, geometry: { type: "Point", coordinates: [lng, lat] } });
@@ -156,13 +170,13 @@ export function showSlide(slide) {
     const lg = p.league;
     set("highlight", regionFeatures(lg.country_codes));
     updateNodes(slide);
-    map.flyTo({ center: [lg.center_lng, lg.center_lat], zoom: lg.zoom, pitch: 0, bearing: 0, duration: 4500, essential: true });
+    fly({ center: [lg.center_lng, lg.center_lat], zoom: lg.zoom, pitch: 0, bearing: 0, duration: 4500, essential: true });
   } else if (slide.slide_type === "team_deep_dive") {
     const t = p.team, f = p.live_fixture || p.next_fixture;
     const tag = liveTag(f);
     set("nodes", fc([pt(t.stadium_lng, t.stadium_lat, { color: f?.status === "live" ? STATUS_COLOR.live : STATUS_COLOR.target,
       label: `${t.stadium_name}${tag ? " • " + tag : ""}` })]));
-    map.flyTo({ center: [t.stadium_lng, t.stadium_lat], zoom: 15.5, pitch: 60, bearing: -20, duration: 6000, essential: true });
+    fly({ center: [t.stadium_lng, t.stadium_lat], zoom: 15.5, pitch: 60, bearing: -20, duration: 6000, essential: true });
     map.once("moveend", () => startOrbit());
   } else if (slide.slide_type === "player_deep_dive") {
     const clubs = p.player.career_clubs || [];
@@ -177,13 +191,13 @@ export function showSlide(slide) {
     if (clubs.length > 1) {
       const b = new maplibregl.LngLatBounds();
       clubs.forEach((c) => b.extend([c.lng, c.lat]));
-      map.fitBounds(b, { padding: 180, pitch: 0, bearing: 0, duration: 3500, maxZoom: 6 });
+      fitTo(b, { padding: 180, pitch: 0, bearing: 0, duration: 3500, maxZoom: 6 });
       settleTimer = setTimeout(() => {
-        map.flyTo({ center: [p.map.lng, p.map.lat], zoom: p.map.zoom, pitch: p.map.pitch, bearing: 0, duration: 6000, essential: true });
+        fly({ center: [p.map.lng, p.map.lat], zoom: p.map.zoom, pitch: p.map.pitch, bearing: 0, duration: 6000, essential: true });
         map.once("moveend", () => startOrbit(1.5));
       }, 14000);
     } else {
-      map.flyTo({ center: [p.map.lng, p.map.lat], zoom: p.map.zoom, pitch: p.map.pitch, duration: 5000, essential: true });
+      fly({ center: [p.map.lng, p.map.lat], zoom: p.map.zoom, pitch: p.map.pitch, duration: 5000, essential: true });
       map.once("moveend", () => startOrbit(1.5));
     }
   }

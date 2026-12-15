@@ -1,0 +1,143 @@
+===== 2026-12-15T00:27:54+00:00 build_dossiers.py all =====
+[leagues] TheSportsDB key: public test key (search results capped at 5 per country)
+[leagues] ok Premier League = 4328 'English Premier League' (Male)
+[leagues] ok La Liga = 4335 'Spanish La Liga' (Male)
+[leagues] ok Bundesliga = 4331 'German Bundesliga' (Male)
+[leagues] ok Serie A = 4332 'Italian Serie A' (Male)
+[leagues] ok Ligue 1 = 4334 'French Ligue 1' (Male)
+[leagues] ok NFL = 4391 'NFL' (Male)
+[leagues] ok NBA = 4387 'NBA' (Male)
+[leagues] ok MLB = 4424 'MLB' (Male)
+[leagues] ok NHL = 4380 'NHL' (Male)
+[leagues] ok Eredivisie = 4337 'Dutch Eredivisie' (Male)
+[leagues] ok Primeira Liga = 4344 'Portuguese Primeira Liga' (Male)
+[leagues] ok Süper Lig = 4339 'Turkish Super Lig' (Male)
+[leagues] ok Belgian Pro League = 4338 'Belgian Pro League' (Male)
+[leagues] ok Scottish Premiership = 4330 'Scottish Premier League' (Male)
+[leagues] ok Brasileirão Série A = 4351 'Brazilian Serie A' (Male)
+[leagues] ok Argentine Liga Profesional = 4406 'Argentinian Primera Division' (Male)
+[leagues] ok Liga MX = 4350 'Mexican Liga MX' (Male)
+[leagues] ok EFL Championship = 4329 'English League Championship' (Male)
+[leagues] ok Major League Soccer = 4346 'American Major League Soccer' (Male)
+[leagues] ok Danish Superliga = 4340 'Danish Superliga' (Male)
+[leagues] ok Eliteserien = 4358 'Norwegian Eliteserien' (Male)
+[leagues] ok Allsvenskan = 4347 'Swedish Allsvenskan' (Male)
+[leagues] ok Greek Super League = 4336 'Greek Super League 1' (Male)
+[leagues] ok A-League Men = 4356 'Australian A-League' (Male)
+[leagues] free test key: skipping bulk discovery, keeping verified IDs
+[leagues] 24 of 200 leagues mapped to TheSportsDB
+
+===== 2026-12-15T00:33:36+00:00 build_dossiers.py dossiers =====
+[audit-team] Arsenal: dossier honours ['13 English league titles', '14 FA Cups (record)', 'Unbeaten 2003–04 league season'] | Wikidata title seasons: FA Cup ×14, English Football League ×10, Football League First Division ×10, FA Community Shield ×8
+[audit-team] Arsenal: recent title '2025–26 Premier League' (Wikidata) not mentioned in dossier
+[audit-team] Liverpool: dossier honours ['20 English league titles', '6 European Cups / Champions Leagues', 'FIFA Club World Cup 2019'] | Wikidata title seasons: English Football League ×19, Football League First Division ×18, EFL Cup ×10, FA Cup ×8
+[audit-team] Liverpool: recent title '2024–25 Premier League' (Wikidata) not mentioned in dossier
+[audit-team] Manchester United: dossier honours ['20 English league titles', '3 European Cups / Champions Leagues', 'Treble winners 1998–99'] | Wikidata title seasons: Premier League ×13, FA Cup ×13, FA Community Shield ×7, English Football League ×7
+[audit-team] Manchester City: dossier honours ['10 English league titles', 'UEFA Champions League 2023', 'Treble winners 2022–23'] | Wikidata title seasons: EFL Cup ×9, FA Cup ×8, Premier League ×8, Football League Second Division ×6
+[audit-team] Manchester City: recent title '2025–26 EFL Cup' (Wikidata) not mentioned in dossier
+[audit-team] Manchester City: recent title '2025–26 FA Cup' (Wikidata) not mentioned in dossier
+[audit-team] Manchester City: recent title '2024 FA Community Shield' (Wikidata) not mentioned in dossier
+[audit-team] Real Madrid: dossier honours ['15 European Cups / Champions Leagues (record)', '36 La Liga titles', 'Five straight European Cups (1956–60)'] | Wikidata title seasons: La Liga ×36, Copa del Rey ×20, UEFA Champions League ×15, Supercopa de España ×12
+[audit-team] Real Madrid: recent title '2024 Supercopa de España' (Wikidata) not mentioned in dossier
+[audit-team] Barcelona: dossier honours ['5 European Cups / Champions Leagues', '28 La Liga titles', 'Sextuple winners 2009'] | Wikidata title seasons: Catalan football championship ×34, Copa del Rey ×32, La Liga ×29, Supercopa de España ×15
+[audit-team] Barcelona: recent title '2026 Supercopa de España' (Wikidata) not mentioned in dossier
+[audit-team] Barcelona: recent title '2025–26 La Liga' (Wikidata) not mentioned in dossier
+[audit-team] Barcelona: recent title '2024–25 La Liga' (Wikidata) not mentioned in dossier
+[audit-team] Barcelona: recent title '2024–25 Copa del Rey' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: dossier honours ['34 German championships', '6 European Cups / Champions Leagues', 'Two trebles (2013, 2020)'] | Wikidata title seasons: Bundesliga ×31, German football championship ×31, DFB-Pokal ×21, Franz Beckenbauer Supercup ×8
+[audit-team] Bayern Munich: recent title '2026 Franz Beckenbauer Supercup' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: recent title '2025–26 Bundesliga' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: recent title '2025–26 Bundesliga' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: recent title '2025–26 DFB-Pokal' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: recent title '2025 Franz Beckenbauer Supercup' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: recent title '2024–25 Bundesliga' (Wikidata) not mentioned in dossier
+[audit-team] Bayern Munich: recent title '2024–25 Bundesliga' (Wikidata) not mentioned in dossier
+[audit-team] Juventus: stadium name 'Allianz Stadium' vs Wikidata current venue 'Juventus Stadium'
+[audit-team] Juventus: dossier honours ['36 Serie A titles (record)', '2 European Cups / Champions Leagues', 'Nine consecutive league titles (2012–20)'] | Wikidata title seasons: Q15804 ×37, Coppa Italia ×14, Torneo di Viareggio ×8, UEFA Cup ×3
+[audit-team] Paris Saint-Germain: dossier honours ['UEFA Champions League 2025', '13 Ligue 1 titles (record)', "UEFA Cup Winners' Cup 1996"] | Wikidata title seasons: Coupe de France ×16, Ligue 1 ×14, Trophée des Champions ×12, Coupe de la Ligue ×9
+[audit-team] Celtic: dossier honours ['European Cup 1967 (Lisbon Lions)', '55 Scottish league titles', 'Multiple domestic trebles'] | Wikidata title seasons: Scottish Cup ×41, Scottish Football League ×35, Scottish League Cup ×22, Scottish Premiership ×12
+[audit-team] Celtic: recent title '2025–26 Scottish Premiership' (Wikidata) not mentioned in dossier
+[audit-team] Celtic: recent title '2025–26 Scottish Cup' (Wikidata) not mentioned in dossier
+[audit-team] Celtic: recent title '2024–25 Scottish Premiership' (Wikidata) not mentioned in dossier
+[audit-team] Celtic: recent title '2024–25 Scottish League Cup' (Wikidata) not mentioned in dossier
+[audit-team] Galatasaray: dossier honours ['UEFA Cup 2000', 'UEFA Super Cup 2000', '25 Turkish league titles (record)'] | Wikidata title seasons: Süper Lig ×23, Istanbul Football League ×14, Turkish Cup ×9, Istanbul Football Cup ×2
+[audit-team] Fenerbahçe: dossier honours ['19 Süper Lig titles', 'Balkans Cup 1968', 'UEFA Cup quarter-finalists 2013'] | Wikidata title seasons: Süper Lig ×19, Milli Küme Şampiyonası ×6, Turkish Football Championship ×3, Turkish Cup ×2
+[audit-team] Beşiktaş: dossier honours ['16 Turkish league titles', 'Unbeaten 1991–92 league season', 'Champions League group winners 2017–18'] | Wikidata title seasons: Süper Lig ×13, Istanbul Football League ×13, Turkish Cup ×9, Milli Küme Şampiyonası ×3
+[audit-team] Boca Juniors: dossier honours ['6 Copa Libertadores titles', '3 Intercontinental Cups', 'Dozens of Argentine league titles'] | Wikidata title seasons: Argentine Primera División ×24, Copa Libertadores ×6, Copa Argentina ×4, Recopa Sudamericana ×4
+[audit-team] Boca Juniors: recent title 'Q25408487' (Wikidata) not mentioned in dossier
+[audit-team] Boca Juniors: recent title 'Q25408499' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: dossier honours ['Copa Libertadores winners incl. 1981, 2019, 2022', 'Intercontinental Cup 1981', 'Multiple Brasileirão titles'] | Wikidata title seasons: Campeonato Carioca ×36, Campeonato Brasileiro Série A ×8, Copa Libertadores ×4, Copa do Brasil ×3
+[audit-team] Flamengo: recent title 'Q9677270' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: recent title 'Brazilian Championship Series A of 2026' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: recent title '2025 Copa Libertadores' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: recent title '2025 Campeonato Brasileiro Série A' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: recent title '2025 U-20 Copa Libertadores' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: recent title '2024 U-20 Copa Libertadores' (Wikidata) not mentioned in dossier
+[audit-team] Flamengo: recent title '2024 Campeonato Carioca' (Wikidata) not mentioned in dossier
+[audit-team] LA Galaxy: dossier honours ['6 MLS Cups (record)', "CONCACAF Champions' Cup 2000", "4 Supporters' Shields"] | Wikidata title seasons: MLS Cup ×5, Major League Soccer ×4, MLS Cup playoffs ×3, U.S. Open Cup ×2
+[audit-team] Kansas City Chiefs: dossier honours ['4 Super Bowl titles', 'Back-to-back Super Bowls (LVII, LVIII)', 'AFL Championships'] | Wikidata title seasons: 2021 NFL season ×1
+[audit-team] Dallas Cowboys: dossier honours ['5 Super Bowl titles', '8 Super Bowl appearances', 'Three titles in four years (1992–95)'] | Wikidata title seasons: none recorded
+[audit-team] Green Bay Packers: dossier honours ['13 NFL championships (record)', '4 Super Bowl titles', 'Won Super Bowls I and II'] | Wikidata title seasons: none recorded
+[audit-team] Los Angeles Lakers: dossier honours ['17 NBA championships', 'Showtime dynasty of the 1980s', 'Three-peat 2000–02'] | Wikidata title seasons: National Basketball Association ×16, Basketball Association of America ×1, McDonald's Championship ×1, National Basketball League ×1
+[audit-team] Boston Celtics: dossier honours ['18 NBA championships (record)', 'Eight straight titles (1959–66)', '2024 champions'] | Wikidata title seasons: National Basketball Association ×17, McDonald's Championship ×1
+[audit-team] Golden State Warriors: dossier honours ['7 NBA championships', '73–9 regular season (2015–16)', 'Four titles 2015–22'] | Wikidata title seasons: National Basketball Association ×5, Basketball Association of America ×1
+[audit-team] New York Yankees: dossier honours ['27 World Series titles (record)', 'Four titles in five years (1996–2000)', '41 AL pennants'] | Wikidata title seasons: Major League Baseball ×29, World Series ×27, American League Championship Series ×12
+[audit-team] New York Yankees: recent title '2024 American League Championship Series' (Wikidata) not mentioned in dossier
+[audit-team] Los Angeles Dodgers: dossier honours ['Back-to-back World Series 2024–25', 'Jackie Robinson breaks the colour barrier (1947)', 'Brooklyn title 1955'] | Wikidata title seasons: National League Championship Series ×10, World Series ×8, Major League Baseball ×7, Major League Baseball postseason ×1
+[audit-team] Boston Red Sox: dossier honours ['9 World Series titles', 'Ended an 86-year drought (2004)', 'Four titles since 2004'] | Wikidata title seasons: Major League Baseball ×9, World Series ×9, American League Championship Series ×6
+[audit-team] Toronto Argonauts: dossier honours ['19 Grey Cups (record)', 'Oldest pro football club in North America', 'Back-to-back Grey Cups (1996–97)'] | Wikidata title seasons: Canadian Football League ×12, Grey Cup ×1
+[audit-team] Saskatchewan Roughriders: stadium coords off by 1.0 km -> corrected to Wikidata (50.4505, -104.633) (Mosaic Stadium)
+[audit-team] Saskatchewan Roughriders: dossier honours ['Grey Cup champions incl. 1966, 1989, 2007, 2013', 'Community-owned since 1910', 'Home Grey Cup win (2013)'] | Wikidata title seasons: Canadian Football League ×7
+[audit-team] Lincoln Red Imps: stadium coords off by 4.3 km -> corrected to Wikidata (36.14936, -5.35034) (Victoria Stadium)
+[audit-team] Lincoln Red Imps: stadium name 'Europa Point Stadium' vs Wikidata current venue 'Victoria Stadium'
+[audit-team] Lincoln Red Imps: dossier honours ['Record Gibraltar league champions', 'First Gibraltar club to reach a UEFA group stage', 'Beat Celtic 1–0 (2016)'] | Wikidata title seasons: Gibraltar National League ×7, Rock Cup ×3, Pepe Reyes Cup ×2, Gibraltar Premier Cup ×1
+[audit-team] AS Pirae: stadium coords off by 1.4 km -> corrected to Wikidata (-17.54, -149.552) (Stade Pater Te Hono Nui)
+[audit-team] AS Pirae: dossier honours ['Multiple Tahiti Ligue 1 titles', 'OFC Champions League finalists', 'Tahiti Cup winners'] | Wikidata title seasons: Tahiti First Division ×1
+[audit-team] Tre Penne: stadium coords off by 5.4 km -> corrected to Wikidata (43.9296, 12.4427) (Stadio Fonte dell'Ovo)
+[audit-team] Tre Penne: stadium name 'San Marino Stadium' vs Wikidata current venue 'Stadio Fonte dell'Ovo'
+[audit-team] Tre Penne: dossier honours ['Multiple San Marino league titles', 'Coppa Titano winners', 'Regular UEFA qualifiers'] | Wikidata title seasons: Campionato Sammarinese di Calcio ×4, Coppa Titano ×1
+[teams] Mumbai City FC: only 2 moments available from Wikidata
+[teams] New England Patriots: only 2 moments available from Wikidata
+[teams] Pittsburgh Steelers: only 2 moments available from Wikidata
+[teams] San Francisco 49ers: only 2 moments available from Wikidata
+[teams] Buffalo Bills: only 2 moments available from Wikidata
+[players] Cristiano Ronaldo: no coordinates for club 'CF Andorinha' (left off the map arc)
+[audit-player] Cristiano Ronaldo: clubs in Wikidata but not in dossier: ['C.D. Nacional']
+[audit-player] Cristiano Ronaldo: Al Nassr coords corrected by 22.8 km
+[audit-player] Erling Haaland: clubs in Wikidata but not in dossier: ['Bryne FK', 'FC Red Bull Salzburg']
+[audit-player] Erling Haaland: clubs in dossier but not in Wikidata: ['RB Salzburg']
+[audit-player] Zinedine Zidane: Cannes coords corrected by 4.2 km
+[audit-player] Zinedine Zidane: Bordeaux coords corrected by 7.5 km
+[audit-player] Tom Brady: clubs in Wikidata but not in dossier: ['Michigan Wolverines football']
+[players] Patrick Mahomes: no coordinates for club 'Texas Tech Red Raiders baseball' (left off the map arc)
+[audit-player] Patrick Mahomes: clubs in Wikidata but not in dossier: ['Texas Tech Red Raiders football']
+[audit-player] Patrick Mahomes: Kansas City Chiefs coords corrected by 7.5 km
+[audit-player] LeBron James: clubs in Wikidata but not in dossier: ['Philadelphia 76ers']
+[audit-player] Stephen Curry: clubs in Wikidata but not in dossier: ["Davidson Wildcats men's basketball"]
+[audit-player] Michael Jordan: clubs in Wikidata but not in dossier: ["North Carolina Tar Heels men's basketball", 'Scottsdale Scorpions', 'Birmingham Barons']
+[players] Derek Jeter: no coordinates for club 'Scranton/Wilkes-Barre Highlanders' (left off the map arc)
+[players] Derek Jeter: no coordinates for club 'Columbus Clippers' (left off the map arc)
+[audit-player] Derek Jeter: clubs in Wikidata but not in dossier: ['Greensboro Grasshoppers', 'Trenton Thunder', 'Gulf Coast League Yankees', 'Tampa Tarpons', 'Richmond Flying Squirrels']
+[players] Pelé: no coordinates for club 'Bauru Atlético Clube' (left off the map arc)
+[players] Jim Brown: no coordinates for club 'Syracuse Orange men's lacrosse' (left off the map arc)
+[players] Larry Bird: no coordinates for club 'Indiana State Sycamores baseball' (left off the map arc)
+[players] Babe Ruth: no coordinates for club 'Boston Braves' (left off the map arc)
+[players] Ichiro Suzuki: no coordinates for club 'KOBE CHIBEN' (left off the map arc)
+[players] Mariano Rivera: no coordinates for club 'Fort Lauderdale Yankees' (left off the map arc)
+[players] Mariano Rivera: no coordinates for club 'Columbus Clippers' (left off the map arc)
+[players] Mariano Rivera: no coordinates for club 'Albany-Colonie Yankees' (left off the map arc)
+[players] Mariano Rivera: no coordinates for club 'Columbus Clippers' (left off the map arc)
+[players] Jackie Robinson: no coordinates for club 'Montreal Royals' (left off the map arc)
+[players] Jackie Robinson: no coordinates for club 'Kansas City Monarchs' (left off the map arc)
+[players] Alexander Ovechkin: no coordinates for club 'HC Dynamo Moscow' (left off the map arc)
+[players] Gordie Howe: no coordinates for club 'Omaha Knights' (left off the map arc)
+[players] Gordie Howe: no coordinates for club 'Houston Aeros' (left off the map arc)
+[players] Gordie Howe: no coordinates for club 'Detroit Vipers' (left off the map arc)
+[players] Jonah Lomu: no coordinates for club 'Barbarian FC' (left off the map arc)
+[players] Jonah Lomu: no coordinates for club 'Rugby Club Stade Phocéen' (left off the map arc)
+[players] Jonah Lomu: no coordinates for club 'Barbarian FC' (left off the map arc)
+[players] Richie McCaw: no coordinates for club 'Barbarian FC' (left off the map arc)
+[players] Brian O'Driscoll: no coordinates for club 'University College Dublin R.F.C.' (left off the map arc)
+[players] Brian O'Driscoll: no coordinates for club 'Barbarian FC' (left off the map arc)
+[players] Antoine Dupont: no coordinates for club 'Barbarian Rugby Club' (left off the map arc)
+[summary] 150 teams, 100 players written

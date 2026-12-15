@@ -8,12 +8,15 @@ import os
 import sqlite3
 from pathlib import Path
 
-from seed_data.dossiers import PLAYERS, TEAMS
-from seed_data.leagues import parse_leagues
 
 ROOT = Path(__file__).resolve().parent
 DB_PATH = Path(os.environ.get("SPORTS_DESK_DB", ROOT / "sports_desk.db"))
 EXPECTED_LEAGUES = 200
+SEED = ROOT / "seed_data"
+
+
+def load(name: str):
+    return json.loads((SEED / name).read_text(encoding="utf-8"))
 
 
 def seed(reset: bool = False, db_path: Path = DB_PATH) -> None:
@@ -22,8 +25,11 @@ def seed(reset: bool = False, db_path: Path = DB_PATH) -> None:
     conn = sqlite3.connect(db_path)
     conn.execute("PRAGMA foreign_keys = ON")
     conn.executescript((ROOT / "schema.sql").read_text(encoding="utf-8"))
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(leagues)")}
+    if "tsdb_league_id" not in cols:   # migrate databases created before the column existed
+        conn.execute("ALTER TABLE leagues ADD COLUMN tsdb_league_id TEXT")
 
-    leagues = parse_leagues()
+    leagues, TEAMS, PLAYERS = load("leagues.json"), load("teams.json"), load("players.json")
     if len(leagues) != EXPECTED_LEAGUES:
         raise SystemExit(f"League allowlist has {len(leagues)} entries, expected {EXPECTED_LEAGUES}")
     names = [lg["name"] for lg in leagues]
@@ -33,13 +39,15 @@ def seed(reset: bool = False, db_path: Path = DB_PATH) -> None:
     for lg in leagues:
         conn.execute(
             """INSERT INTO leagues (name, sport, tier, base_weight, country_codes, center_lat, center_lng, zoom,
-                                    provider, provider_league_id, is_mens_verified)
-               VALUES (?,?,?,?,?,?,?,?,?,?,1)
+                                    provider, provider_league_id, tsdb_league_id, is_mens_verified)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,1)
                ON CONFLICT(name) DO UPDATE SET sport=excluded.sport, tier=excluded.tier, base_weight=excluded.base_weight,
                  country_codes=excluded.country_codes, center_lat=excluded.center_lat, center_lng=excluded.center_lng,
-                 zoom=excluded.zoom, provider=excluded.provider, provider_league_id=excluded.provider_league_id""",
+                 zoom=excluded.zoom, provider=excluded.provider, provider_league_id=excluded.provider_league_id,
+                 tsdb_league_id=excluded.tsdb_league_id""",
             (lg["name"], lg["sport"], lg["tier"], lg["base_weight"], json.dumps(lg["country_codes"]),
-             lg["center_lat"], lg["center_lng"], lg["zoom"], lg["provider"], lg["provider_league_id"]),
+             lg["center_lat"], lg["center_lng"], lg["zoom"], lg["provider"], lg["provider_league_id"],
+             lg.get("tsdb_league_id")),
         )
     league_ids = {r[0]: r[1] for r in conn.execute("SELECT name, id FROM leagues")}
 
@@ -62,8 +70,8 @@ def seed(reset: bool = False, db_path: Path = DB_PATH) -> None:
             team_ids[t["name"]] = cur.lastrowid
 
     for p in PLAYERS:
-        cur_id = team_ids.get(p["current_team"]) if p["current_team"] else None
-        best_id = team_ids.get(p["best_known_for"]) if p["best_known_for"] else None
+        cur_id = team_ids.get(p["current_team"]) if p.get("current_team") else None
+        best_id = team_ids.get(p["best_known_for"]) if p.get("best_known_for") else None
         vals = (p["name"], json.dumps(p["aliases"]), p["sport"], p["is_retired"], cur_id, best_id,
                 json.dumps(p["career_clubs"]), json.dumps(p["honours"]), p["summary"])
         row = conn.execute("SELECT id FROM players WHERE name=?", (p["name"],)).fetchone()

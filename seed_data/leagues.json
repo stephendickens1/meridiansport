@@ -1,0 +1,3073 @@
+[
+ {
+  "name": "Premier League",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/eng.1",
+  "tsdb_league_id": "4328"
+ },
+ {
+  "name": "La Liga",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "ESP"
+  ],
+  "center_lat": 40.2,
+  "center_lng": -3.6,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/esp.1",
+  "tsdb_league_id": "4335"
+ },
+ {
+  "name": "Bundesliga",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "DEU"
+  ],
+  "center_lat": 51.1,
+  "center_lng": 10.4,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/ger.1",
+  "tsdb_league_id": "4331"
+ },
+ {
+  "name": "Serie A",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "ITA"
+  ],
+  "center_lat": 42.8,
+  "center_lng": 12.5,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/ita.1",
+  "tsdb_league_id": "4332"
+ },
+ {
+  "name": "Ligue 1",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "FRA"
+  ],
+  "center_lat": 46.6,
+  "center_lng": 2.4,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/fra.1",
+  "tsdb_league_id": "4334"
+ },
+ {
+  "name": "UEFA Champions League",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "ESP",
+   "ENG",
+   "DEU",
+   "ITA",
+   "FRA",
+   "PRT",
+   "NLD"
+  ],
+  "center_lat": 48.5,
+  "center_lng": 8.0,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/uefa.champions",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "CONMEBOL Copa Libertadores",
+  "sport": "soccer",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "BRA",
+   "ARG",
+   "URY",
+   "COL",
+   "CHL",
+   "PRY",
+   "ECU",
+   "PER",
+   "BOL",
+   "VEN"
+  ],
+  "center_lat": -18.0,
+  "center_lng": -60.0,
+  "zoom": 2.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/conmebol.libertadores",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "NFL",
+  "sport": "nfl",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "USA"
+  ],
+  "center_lat": 39.5,
+  "center_lng": -98.4,
+  "zoom": 3.4,
+  "provider": "espn",
+  "provider_league_id": "football/nfl",
+  "tsdb_league_id": "4391"
+ },
+ {
+  "name": "NBA",
+  "sport": "nba",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "USA",
+   "CAN"
+  ],
+  "center_lat": 42.0,
+  "center_lng": -96.0,
+  "zoom": 3.2,
+  "provider": "espn",
+  "provider_league_id": "basketball/nba",
+  "tsdb_league_id": "4387"
+ },
+ {
+  "name": "MLB",
+  "sport": "mlb",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "USA",
+   "CAN"
+  ],
+  "center_lat": 40.0,
+  "center_lng": -95.0,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "baseball/mlb",
+  "tsdb_league_id": "4424"
+ },
+ {
+  "name": "NHL",
+  "sport": "nhl",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "USA",
+   "CAN"
+  ],
+  "center_lat": 45.0,
+  "center_lng": -95.0,
+  "zoom": 3.0,
+  "provider": "espn",
+  "provider_league_id": "hockey/nhl",
+  "tsdb_league_id": "4380"
+ },
+ {
+  "name": "Indian Premier League",
+  "sport": "cricket",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "IND"
+  ],
+  "center_lat": 22.0,
+  "center_lng": 79.0,
+  "zoom": 3.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Six Nations Championship",
+  "sport": "rugby",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "ENG",
+   "SCT",
+   "WLS",
+   "IRL",
+   "FRA",
+   "ITA"
+  ],
+  "center_lat": 49.0,
+  "center_lng": 0.0,
+  "zoom": 4.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Super Rugby Pacific",
+  "sport": "rugby",
+  "tier": "1",
+  "base_weight": 100.0,
+  "country_codes": [
+   "NZL",
+   "AUS",
+   "FJI"
+  ],
+  "center_lat": -30.0,
+  "center_lng": 160.0,
+  "zoom": 3.2,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Eredivisie",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "NLD"
+  ],
+  "center_lat": 52.2,
+  "center_lng": 5.5,
+  "zoom": 6.5,
+  "provider": "espn",
+  "provider_league_id": "soccer/ned.1",
+  "tsdb_league_id": "4337"
+ },
+ {
+  "name": "Primeira Liga",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "PRT"
+  ],
+  "center_lat": 39.6,
+  "center_lng": -8.0,
+  "zoom": 5.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/por.1",
+  "tsdb_league_id": "4344"
+ },
+ {
+  "name": "Süper Lig",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "TUR"
+  ],
+  "center_lat": 39.0,
+  "center_lng": 35.2,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/tur.1",
+  "tsdb_league_id": "4339"
+ },
+ {
+  "name": "Belgian Pro League",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "BEL"
+  ],
+  "center_lat": 50.6,
+  "center_lng": 4.6,
+  "zoom": 7.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/bel.1",
+  "tsdb_league_id": "4338"
+ },
+ {
+  "name": "Scottish Premiership",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "SCT"
+  ],
+  "center_lat": 56.8,
+  "center_lng": -4.2,
+  "zoom": 5.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/sco.1",
+  "tsdb_league_id": "4330"
+ },
+ {
+  "name": "Brasileirão Série A",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "BRA"
+  ],
+  "center_lat": -14.2,
+  "center_lng": -51.9,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/bra.1",
+  "tsdb_league_id": "4351"
+ },
+ {
+  "name": "Argentine Liga Profesional",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "ARG"
+  ],
+  "center_lat": -38.4,
+  "center_lng": -63.6,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/arg.1",
+  "tsdb_league_id": "4406"
+ },
+ {
+  "name": "Liga MX",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "MEX"
+  ],
+  "center_lat": 23.6,
+  "center_lng": -102.5,
+  "zoom": 4.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/mex.1",
+  "tsdb_league_id": "4350"
+ },
+ {
+  "name": "Saudi Pro League",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "SAU"
+  ],
+  "center_lat": 23.9,
+  "center_lng": 45.1,
+  "zoom": 4.5,
+  "provider": "espn",
+  "provider_league_id": "soccer/ksa.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "EFL Championship",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/eng.2",
+  "tsdb_league_id": "4329"
+ },
+ {
+  "name": "UEFA Europa League",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "ENG",
+   "ESP",
+   "DEU",
+   "ITA",
+   "FRA",
+   "TUR",
+   "PRT",
+   "NLD"
+  ],
+  "center_lat": 48.5,
+  "center_lng": 10.0,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/uefa.europa",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Major League Soccer",
+  "sport": "soccer",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "USA",
+   "CAN"
+  ],
+  "center_lat": 40.0,
+  "center_lng": -96.0,
+  "zoom": 3.2,
+  "provider": "espn",
+  "provider_league_id": "soccer/usa.1",
+  "tsdb_league_id": "4346"
+ },
+ {
+  "name": "Canadian Football League",
+  "sport": "cfl",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "CAN"
+  ],
+  "center_lat": 52.0,
+  "center_lng": -100.0,
+  "zoom": 3.4,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "NCAA FBS Football",
+  "sport": "nfl",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "USA"
+  ],
+  "center_lat": 39.5,
+  "center_lng": -98.4,
+  "zoom": 3.4,
+  "provider": "espn",
+  "provider_league_id": "football/college-football",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "NCAA Division I Basketball",
+  "sport": "nba",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "USA"
+  ],
+  "center_lat": 39.5,
+  "center_lng": -98.4,
+  "zoom": 3.4,
+  "provider": "espn",
+  "provider_league_id": "basketball/mens-college-basketball",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Premiership Rugby",
+  "sport": "rugby",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Top 14",
+  "sport": "rugby",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "FRA"
+  ],
+  "center_lat": 46.6,
+  "center_lng": 2.4,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "United Rugby Championship",
+  "sport": "rugby",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "IRL",
+   "WLS",
+   "SCT",
+   "ITA",
+   "ZAF"
+  ],
+  "center_lat": 30.0,
+  "center_lng": 5.0,
+  "zoom": 2.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Big Bash League",
+  "sport": "cricket",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "AUS"
+  ],
+  "center_lat": -25.3,
+  "center_lng": 133.8,
+  "zoom": 3.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "County Championship",
+  "sport": "cricket",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "KHL",
+  "sport": "nhl",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "RUS"
+  ],
+  "center_lat": 58.0,
+  "center_lng": 45.0,
+  "zoom": 3.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Swedish Hockey League",
+  "sport": "nhl",
+  "tier": "1.5",
+  "base_weight": 75.0,
+  "country_codes": [
+   "SWE"
+  ],
+  "center_lat": 62.0,
+  "center_lng": 15.0,
+  "zoom": 4.2,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "2. Bundesliga",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "DEU"
+  ],
+  "center_lat": 51.1,
+  "center_lng": 10.4,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/ger.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Serie B",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ITA"
+  ],
+  "center_lat": 42.8,
+  "center_lng": 12.5,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/ita.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Segunda División",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ESP"
+  ],
+  "center_lat": 40.2,
+  "center_lng": -3.6,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/esp.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ligue 2",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "FRA"
+  ],
+  "center_lat": 46.6,
+  "center_lng": 2.4,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/fra.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Austrian Bundesliga",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "AUT"
+  ],
+  "center_lat": 47.5,
+  "center_lng": 14.5,
+  "zoom": 6.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/aut.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Swiss Super League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "CHE"
+  ],
+  "center_lat": 46.8,
+  "center_lng": 8.2,
+  "zoom": 6.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/sui.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Danish Superliga",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "DNK"
+  ],
+  "center_lat": 56.0,
+  "center_lng": 10.0,
+  "zoom": 6.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/den.1",
+  "tsdb_league_id": "4340"
+ },
+ {
+  "name": "Eliteserien",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "NOR"
+  ],
+  "center_lat": 64.5,
+  "center_lng": 12.0,
+  "zoom": 4.2,
+  "provider": "espn",
+  "provider_league_id": "soccer/nor.1",
+  "tsdb_league_id": "4358"
+ },
+ {
+  "name": "Allsvenskan",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "SWE"
+  ],
+  "center_lat": 62.0,
+  "center_lng": 15.0,
+  "zoom": 4.2,
+  "provider": "espn",
+  "provider_league_id": "soccer/swe.1",
+  "tsdb_league_id": "4347"
+ },
+ {
+  "name": "Greek Super League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "GRC"
+  ],
+  "center_lat": 39.1,
+  "center_lng": 22.9,
+  "zoom": 5.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/gre.1",
+  "tsdb_league_id": "4336"
+ },
+ {
+  "name": "Czech First League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "CZE"
+  ],
+  "center_lat": 49.8,
+  "center_lng": 15.5,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ekstraklasa",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "POL"
+  ],
+  "center_lat": 52.0,
+  "center_lng": 19.1,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Croatian HNL",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "HRV"
+  ],
+  "center_lat": 45.1,
+  "center_lng": 15.2,
+  "zoom": 6.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Serbian SuperLiga",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "SRB"
+  ],
+  "center_lat": 44.0,
+  "center_lng": 20.9,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ukrainian Premier League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "UKR"
+  ],
+  "center_lat": 48.4,
+  "center_lng": 31.2,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "J1 League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "JPN"
+  ],
+  "center_lat": 36.2,
+  "center_lng": 138.3,
+  "zoom": 4.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/jpn.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "K League 1",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "KOR"
+  ],
+  "center_lat": 36.4,
+  "center_lng": 127.9,
+  "zoom": 6.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/kor.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "A-League Men",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "AUS"
+  ],
+  "center_lat": -25.3,
+  "center_lng": 133.8,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/aus.1",
+  "tsdb_league_id": "4356"
+ },
+ {
+  "name": "Chinese Super League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "CHN"
+  ],
+  "center_lat": 35.9,
+  "center_lng": 104.2,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/chn.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Colombian Primera A",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "COL"
+  ],
+  "center_lat": 4.6,
+  "center_lng": -74.3,
+  "zoom": 4.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/col.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Chilean Primera División",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "CHL"
+  ],
+  "center_lat": -35.7,
+  "center_lng": -71.5,
+  "zoom": 3.5,
+  "provider": "espn",
+  "provider_league_id": "soccer/chi.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Uruguayan Primera División",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "URY"
+  ],
+  "center_lat": -32.5,
+  "center_lng": -55.8,
+  "zoom": 5.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/uru.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Paraguayan Primera División",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "PRY"
+  ],
+  "center_lat": -23.4,
+  "center_lng": -58.4,
+  "zoom": 5.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/par.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ecuadorian Serie A",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ECU"
+  ],
+  "center_lat": -1.8,
+  "center_lng": -78.2,
+  "zoom": 5.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/ecu.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Peruvian Liga 1",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "PER"
+  ],
+  "center_lat": -9.2,
+  "center_lng": -75.0,
+  "zoom": 4.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/per.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "USL Championship",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "USA"
+  ],
+  "center_lat": 39.5,
+  "center_lng": -98.4,
+  "zoom": 3.4,
+  "provider": "espn",
+  "provider_league_id": "soccer/usa.usl.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "UEFA Conference League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ENG",
+   "ESP",
+   "ITA",
+   "DEU",
+   "GRC",
+   "POL",
+   "CZE"
+  ],
+  "center_lat": 48.0,
+  "center_lng": 12.0,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/uefa.europa.conf",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "AFC Champions League Elite",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "SAU",
+   "JPN",
+   "KOR",
+   "QAT",
+   "ARE",
+   "CHN",
+   "AUS"
+  ],
+  "center_lat": 28.0,
+  "center_lng": 90.0,
+  "zoom": 2.4,
+  "provider": "espn",
+  "provider_league_id": "soccer/afc.champions",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "CAF Champions League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "EGY",
+   "MAR",
+   "ZAF",
+   "TUN",
+   "DZA",
+   "NGA"
+  ],
+  "center_lat": 5.0,
+  "center_lng": 15.0,
+  "zoom": 2.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/caf.champions",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "EFL League One",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/eng.3",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Egyptian Premier League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "EGY"
+  ],
+  "center_lat": 26.8,
+  "center_lng": 30.8,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "South African Premiership",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ZAF"
+  ],
+  "center_lat": -30.6,
+  "center_lng": 22.9,
+  "zoom": 4.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/rsa.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Botola Pro",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "MAR"
+  ],
+  "center_lat": 31.8,
+  "center_lng": -7.1,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Qatar Stars League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "QAT"
+  ],
+  "center_lat": 25.3,
+  "center_lng": 51.2,
+  "zoom": 7.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "UAE Pro League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ARE"
+  ],
+  "center_lat": 23.4,
+  "center_lng": 53.8,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Israeli Premier League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ISR"
+  ],
+  "center_lat": 31.0,
+  "center_lng": 34.9,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Cypriot First Division",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "CYP"
+  ],
+  "center_lat": 35.1,
+  "center_lng": 33.4,
+  "zoom": 7.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga I",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ROU"
+  ],
+  "center_lat": 45.9,
+  "center_lng": 25.0,
+  "zoom": 5.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Bulgarian First League",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "BGR"
+  ],
+  "center_lat": 42.7,
+  "center_lng": 25.5,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Nemzeti Bajnokság I",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "HUN"
+  ],
+  "center_lat": 47.2,
+  "center_lng": 19.5,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "League of Ireland Premier Division",
+  "sport": "soccer",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "IRL"
+  ],
+  "center_lat": 53.2,
+  "center_lng": -8.0,
+  "zoom": 6.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/irl.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "EuroLeague",
+  "sport": "nba",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ESP",
+   "GRC",
+   "TUR",
+   "ITA",
+   "DEU",
+   "FRA",
+   "SRB",
+   "ISR"
+  ],
+  "center_lat": 42.0,
+  "center_lng": 15.0,
+  "zoom": 3.4,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga ACB",
+  "sport": "nba",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ESP"
+  ],
+  "center_lat": 40.2,
+  "center_lng": -3.6,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "NBL Australia",
+  "sport": "nba",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "AUS"
+  ],
+  "center_lat": -25.3,
+  "center_lng": 133.8,
+  "zoom": 3.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Nippon Professional Baseball",
+  "sport": "mlb",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "JPN"
+  ],
+  "center_lat": 36.2,
+  "center_lng": 138.3,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "KBO League",
+  "sport": "mlb",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "KOR"
+  ],
+  "center_lat": 36.4,
+  "center_lng": 127.9,
+  "zoom": 6.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "American Hockey League",
+  "sport": "nhl",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "USA",
+   "CAN"
+  ],
+  "center_lat": 43.0,
+  "center_lng": -85.0,
+  "zoom": 3.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liiga",
+  "sport": "nhl",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "FIN"
+  ],
+  "center_lat": 64.0,
+  "center_lng": 26.0,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Deutsche Eishockey Liga",
+  "sport": "nhl",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "DEU"
+  ],
+  "center_lat": 51.1,
+  "center_lng": 10.4,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "National Rugby League",
+  "sport": "rugby",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "AUS",
+   "NZL"
+  ],
+  "center_lat": -30.0,
+  "center_lng": 150.0,
+  "zoom": 3.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Super League (Rugby League)",
+  "sport": "rugby",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ENG",
+   "FRA"
+  ],
+  "center_lat": 50.0,
+  "center_lng": 0.0,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Pakistan Super League",
+  "sport": "cricket",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "PAK"
+  ],
+  "center_lat": 30.4,
+  "center_lng": 69.3,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Sheffield Shield",
+  "sport": "cricket",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "AUS"
+  ],
+  "center_lat": -25.3,
+  "center_lng": 133.8,
+  "zoom": 3.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "SA20",
+  "sport": "cricket",
+  "tier": "2",
+  "base_weight": 50.0,
+  "country_codes": [
+   "ZAF"
+  ],
+  "center_lat": -30.6,
+  "center_lng": 22.9,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "EFL League Two",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/eng.4",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "National League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "espn",
+  "provider_league_id": "soccer/eng.5",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "3. Liga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "DEU"
+  ],
+  "center_lat": 51.1,
+  "center_lng": 10.4,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/ger.3",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Serie C",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ITA"
+  ],
+  "center_lat": 42.8,
+  "center_lng": 12.5,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Primera Federación",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ESP"
+  ],
+  "center_lat": 40.2,
+  "center_lng": -3.6,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Championnat National",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "FRA"
+  ],
+  "center_lat": 46.6,
+  "center_lng": 2.4,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Eerste Divisie",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "NLD"
+  ],
+  "center_lat": 52.2,
+  "center_lng": 5.5,
+  "zoom": 6.5,
+  "provider": "espn",
+  "provider_league_id": "soccer/ned.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Portugal 2",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "PRT"
+  ],
+  "center_lat": 39.6,
+  "center_lng": -8.0,
+  "zoom": 5.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "TFF 1. Lig",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "TUR"
+  ],
+  "center_lat": 39.0,
+  "center_lng": 35.2,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Scottish Championship",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "SCT"
+  ],
+  "center_lat": 56.8,
+  "center_lng": -4.2,
+  "zoom": 5.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/sco.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Challenger Pro League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "BEL"
+  ],
+  "center_lat": 50.6,
+  "center_lng": 4.6,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Swiss Challenge League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CHE"
+  ],
+  "center_lat": 46.8,
+  "center_lng": 8.2,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Austrian 2. Liga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "AUT"
+  ],
+  "center_lat": 47.5,
+  "center_lng": 14.5,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Danish 1st Division",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "DNK"
+  ],
+  "center_lat": 56.0,
+  "center_lng": 10.0,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Superettan",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "SWE"
+  ],
+  "center_lat": 62.0,
+  "center_lng": 15.0,
+  "zoom": 4.2,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "OBOS-ligaen",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "NOR"
+  ],
+  "center_lat": 64.5,
+  "center_lng": 12.0,
+  "zoom": 4.2,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "J2 League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "JPN"
+  ],
+  "center_lat": 36.2,
+  "center_lng": 138.3,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "K League 2",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "KOR"
+  ],
+  "center_lat": 36.4,
+  "center_lng": 127.9,
+  "zoom": 6.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga de Expansión MX",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "MEX"
+  ],
+  "center_lat": 23.6,
+  "center_lng": -102.5,
+  "zoom": 4.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Brasileirão Série B",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "BRA"
+  ],
+  "center_lat": -14.2,
+  "center_lng": -51.9,
+  "zoom": 3.3,
+  "provider": "espn",
+  "provider_league_id": "soccer/bra.2",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Primera Nacional",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ARG"
+  ],
+  "center_lat": -38.4,
+  "center_lng": -63.6,
+  "zoom": 3.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "USL League One",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "USA"
+  ],
+  "center_lat": 39.5,
+  "center_lng": -98.4,
+  "zoom": 3.4,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "MLS Next Pro",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "USA",
+   "CAN"
+  ],
+  "center_lat": 40.0,
+  "center_lng": -96.0,
+  "zoom": 3.2,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Indian Super League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "IND"
+  ],
+  "center_lat": 22.0,
+  "center_lng": 79.0,
+  "zoom": 3.8,
+  "provider": "espn",
+  "provider_league_id": "soccer/ind.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Thai League 1",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "THA"
+  ],
+  "center_lat": 15.9,
+  "center_lng": 100.9,
+  "zoom": 4.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Malaysia Super League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "MYS"
+  ],
+  "center_lat": 4.2,
+  "center_lng": 102.0,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga 1 Indonesia",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "IDN"
+  ],
+  "center_lat": -2.5,
+  "center_lng": 118.0,
+  "zoom": 3.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "V.League 1",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "VNM"
+  ],
+  "center_lat": 14.1,
+  "center_lng": 108.3,
+  "zoom": 4.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Bolivian Primera División",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "BOL"
+  ],
+  "center_lat": -16.3,
+  "center_lng": -63.6,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Venezuelan Primera División",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "VEN"
+  ],
+  "center_lat": 6.4,
+  "center_lng": -66.6,
+  "zoom": 5.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/ven.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga FPD",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CRI"
+  ],
+  "center_lat": 9.7,
+  "center_lng": -83.8,
+  "zoom": 7.0,
+  "provider": "espn",
+  "provider_league_id": "soccer/crc.1",
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Nacional de Honduras",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "HND"
+  ],
+  "center_lat": 15.2,
+  "center_lng": -86.2,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Nacional de Guatemala",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "GTM"
+  ],
+  "center_lat": 15.8,
+  "center_lng": -90.2,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Jamaica Premier League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "JAM"
+  ],
+  "center_lat": 18.1,
+  "center_lng": -77.3,
+  "zoom": 8.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Nigeria Premier Football League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "NGA"
+  ],
+  "center_lat": 9.1,
+  "center_lng": 8.7,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ghana Premier League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "GHA"
+  ],
+  "center_lat": 7.9,
+  "center_lng": -1.0,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Algerian Ligue 1",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "DZA"
+  ],
+  "center_lat": 28.0,
+  "center_lng": 1.7,
+  "zoom": 4.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Tunisian Ligue 1",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "TUN"
+  ],
+  "center_lat": 34.0,
+  "center_lng": 9.5,
+  "zoom": 5.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Kenyan Premier League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "KEN"
+  ],
+  "center_lat": 0.0,
+  "center_lng": 37.9,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Persian Gulf Pro League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "IRN"
+  ],
+  "center_lat": 32.4,
+  "center_lng": 53.7,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Erovnuli Liga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "GEO"
+  ],
+  "center_lat": 42.3,
+  "center_lng": 43.4,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Besta deild karla",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ISL"
+  ],
+  "center_lat": 64.9,
+  "center_lng": -19.0,
+  "zoom": 5.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Veikkausliiga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "FIN"
+  ],
+  "center_lat": 64.0,
+  "center_lng": 26.0,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Meistriliiga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "EST"
+  ],
+  "center_lat": 58.6,
+  "center_lng": 25.0,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Virslīga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "LVA"
+  ],
+  "center_lat": 56.9,
+  "center_lng": 24.6,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "A Lyga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "LTU"
+  ],
+  "center_lat": 55.2,
+  "center_lng": 23.9,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Slovak First Football League",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "SVK"
+  ],
+  "center_lat": 48.7,
+  "center_lng": 19.7,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Slovenian PrvaLiga",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "SVN"
+  ],
+  "center_lat": 46.1,
+  "center_lng": 14.9,
+  "zoom": 7.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "NIFL Premiership",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "NIR"
+  ],
+  "center_lat": 54.6,
+  "center_lng": -6.7,
+  "zoom": 7.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Cymru Premier",
+  "sport": "soccer",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "WLS"
+  ],
+  "center_lat": 52.3,
+  "center_lng": -3.7,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Lega Basket Serie A",
+  "sport": "nba",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ITA"
+  ],
+  "center_lat": 42.8,
+  "center_lng": 12.5,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Basketball Bundesliga",
+  "sport": "nba",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "DEU"
+  ],
+  "center_lat": 51.1,
+  "center_lng": 10.4,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Basketbol Süper Ligi",
+  "sport": "nba",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "TUR"
+  ],
+  "center_lat": 39.0,
+  "center_lng": 35.2,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "LNB Élite",
+  "sport": "nba",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "FRA"
+  ],
+  "center_lat": 46.6,
+  "center_lng": 2.4,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "B.League",
+  "sport": "nba",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "JPN"
+  ],
+  "center_lat": 36.2,
+  "center_lng": 138.3,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Chinese Basketball Association",
+  "sport": "nba",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CHN"
+  ],
+  "center_lat": 35.9,
+  "center_lng": 104.2,
+  "zoom": 3.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Chinese Professional Baseball League",
+  "sport": "mlb",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "TWN"
+  ],
+  "center_lat": 23.7,
+  "center_lng": 121.0,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Mexicana de Béisbol",
+  "sport": "mlb",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "MEX"
+  ],
+  "center_lat": 23.6,
+  "center_lng": -102.5,
+  "zoom": 4.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "ICE Hockey League",
+  "sport": "nhl",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "AUT"
+  ],
+  "center_lat": 47.5,
+  "center_lng": 14.5,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Czech Extraliga",
+  "sport": "nhl",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CZE"
+  ],
+  "center_lat": 49.8,
+  "center_lng": 15.5,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Swiss National League",
+  "sport": "nhl",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CHE"
+  ],
+  "center_lat": 46.8,
+  "center_lng": 8.2,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Elite Ice Hockey League",
+  "sport": "nhl",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ENG",
+   "SCT",
+   "WLS",
+   "NIR"
+  ],
+  "center_lat": 54.5,
+  "center_lng": -3.5,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ontario Hockey League",
+  "sport": "nhl",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CA-ON"
+  ],
+  "center_lat": 49.5,
+  "center_lng": -84.5,
+  "zoom": 4.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Quebec Maritimes Junior Hockey League",
+  "sport": "nhl",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "CA-QC",
+   "CA-NB",
+   "CA-NS",
+   "CA-PE"
+  ],
+  "center_lat": 47.5,
+  "center_lng": -68.0,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Pro D2",
+  "sport": "rugby",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "FRA"
+  ],
+  "center_lat": 46.6,
+  "center_lng": 2.4,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Currie Cup",
+  "sport": "rugby",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ZAF"
+  ],
+  "center_lat": -30.6,
+  "center_lng": 22.9,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Japan Rugby League One",
+  "sport": "rugby",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "JPN"
+  ],
+  "center_lat": 36.2,
+  "center_lng": 138.3,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Bunnings NPC",
+  "sport": "rugby",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "NZL"
+  ],
+  "center_lat": -41.0,
+  "center_lng": 174.0,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Vitality Blast",
+  "sport": "cricket",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 52.6,
+  "center_lng": -1.5,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Bangladesh Premier League",
+  "sport": "cricket",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "BGD"
+  ],
+  "center_lat": 23.7,
+  "center_lng": 90.4,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Lanka Premier League",
+  "sport": "cricket",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "LKA"
+  ],
+  "center_lat": 7.87,
+  "center_lng": 80.77,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Super Smash",
+  "sport": "cricket",
+  "tier": "3",
+  "base_weight": 30.0,
+  "country_codes": [
+   "NZL"
+  ],
+  "center_lat": -41.0,
+  "center_lng": 174.0,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "National League North",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 54.0,
+  "center_lng": -2.0,
+  "zoom": 6.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "National League South",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ENG"
+  ],
+  "center_lat": 51.4,
+  "center_lng": -0.8,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Scottish League One",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "SCT"
+  ],
+  "center_lat": 56.8,
+  "center_lng": -4.2,
+  "zoom": 5.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Highland Football League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "SCT"
+  ],
+  "center_lat": 57.4,
+  "center_lng": -3.2,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Regionalliga West",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "DEU"
+  ],
+  "center_lat": 51.4,
+  "center_lng": 7.2,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Serie D",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ITA"
+  ],
+  "center_lat": 42.8,
+  "center_lng": 12.5,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Tercera Federación",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ESP"
+  ],
+  "center_lat": 40.2,
+  "center_lng": -3.6,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Canadian Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "CAN"
+  ],
+  "center_lat": 47.0,
+  "center_lng": -85.0,
+  "zoom": 3.4,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "NPSL",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "USA"
+  ],
+  "center_lat": 39.5,
+  "center_lng": -98.4,
+  "zoom": 3.4,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Campionato Sammarinese",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "SMR"
+  ],
+  "center_lat": 43.94,
+  "center_lng": 12.46,
+  "zoom": 10.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Gibraltar Football League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "GIB"
+  ],
+  "center_lat": 36.14,
+  "center_lng": -5.35,
+  "zoom": 12.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Faroe Islands Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "FRO"
+  ],
+  "center_lat": 62.0,
+  "center_lng": -6.9,
+  "zoom": 8.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Bhutan Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "BTN"
+  ],
+  "center_lat": 27.5,
+  "center_lng": 90.4,
+  "zoom": 7.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Dhivehi Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "MDV"
+  ],
+  "center_lat": 3.2,
+  "center_lng": 73.2,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Martyrs Memorial A-Division League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "NPL"
+  ],
+  "center_lat": 28.4,
+  "center_lng": 84.1,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Fiji Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "FJI"
+  ],
+  "center_lat": -17.7,
+  "center_lng": 178.0,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Papua New Guinea National Soccer League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "PNG"
+  ],
+  "center_lat": -6.3,
+  "center_lng": 143.9,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Solomon Islands S-League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "SLB"
+  ],
+  "center_lat": -9.6,
+  "center_lng": 160.2,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Tahiti Ligue 1",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "PYF"
+  ],
+  "center_lat": -17.65,
+  "center_lng": -149.45,
+  "zoom": 9.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "New Caledonia Super Ligue",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "NCL"
+  ],
+  "center_lat": -21.3,
+  "center_lng": 165.6,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Samoa National League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "WSM"
+  ],
+  "center_lat": -13.8,
+  "center_lng": -172.1,
+  "zoom": 8.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Tonga Major League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "TON"
+  ],
+  "center_lat": -21.2,
+  "center_lng": -175.2,
+  "zoom": 9.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Mongolian Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "MNG"
+  ],
+  "center_lat": 46.9,
+  "center_lng": 103.8,
+  "zoom": 4.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Cambodian Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "KHM"
+  ],
+  "center_lat": 12.6,
+  "center_lng": 104.9,
+  "zoom": 6.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Myanmar National League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "MMR"
+  ],
+  "center_lat": 21.9,
+  "center_lng": 95.9,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Futebol Timor-Leste",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "TLS"
+  ],
+  "center_lat": -8.9,
+  "center_lng": 125.7,
+  "zoom": 8.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Primera de Nicaragua",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "NIC"
+  ],
+  "center_lat": 12.87,
+  "center_lng": -85.2,
+  "zoom": 6.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Primera División de El Salvador",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "SLV"
+  ],
+  "center_lat": 13.79,
+  "center_lng": -88.9,
+  "zoom": 8.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Liga Panameña de Fútbol",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "PAN"
+  ],
+  "center_lat": 8.54,
+  "center_lng": -80.78,
+  "zoom": 7.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "TT Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "TTO"
+  ],
+  "center_lat": 10.69,
+  "center_lng": -61.22,
+  "zoom": 8.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Ethiopian Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ETH"
+  ],
+  "center_lat": 9.15,
+  "center_lng": 40.49,
+  "zoom": 5.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Uganda Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "UGA"
+  ],
+  "center_lat": 1.37,
+  "center_lng": 32.29,
+  "zoom": 6.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Tanzanian Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "TZA"
+  ],
+  "center_lat": -6.37,
+  "center_lng": 34.89,
+  "zoom": 5.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Zambia Super League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ZMB"
+  ],
+  "center_lat": -13.13,
+  "center_lng": 27.85,
+  "zoom": 5.3,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Zimbabwe Premier Soccer League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "ZWE"
+  ],
+  "center_lat": -19.0,
+  "center_lng": 29.15,
+  "zoom": 5.8,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Botswana Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "BWA"
+  ],
+  "center_lat": -22.3,
+  "center_lng": 24.7,
+  "zoom": 5.6,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Namibia Premiership",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "NAM"
+  ],
+  "center_lat": -22.96,
+  "center_lng": 18.49,
+  "zoom": 5.0,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ },
+ {
+  "name": "Isle of Man Premier League",
+  "sport": "soccer",
+  "tier": "4",
+  "base_weight": 15.0,
+  "country_codes": [
+   "IMN"
+  ],
+  "center_lat": 54.24,
+  "center_lng": -4.55,
+  "zoom": 9.5,
+  "provider": "mock",
+  "provider_league_id": null,
+  "tsdb_league_id": null
+ }
+]

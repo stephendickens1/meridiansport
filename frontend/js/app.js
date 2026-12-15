@@ -1,4 +1,4 @@
-import { chime, initAudio } from "./audio.js";
+import { chime, initAudio, setMusicState } from "./audio.js";
 import { ballFor } from "./balls.js";
 import { renderSlide, renderTelemetry, setLeaderboard, showBanner } from "./hud.js";
 import { initMap, showSlide, updateNodes } from "./map.js";
@@ -41,6 +41,7 @@ function setSport(sport) {
 function applySlide(slide) {
   const isNew = !state.slide || state.slide.slide_id !== slide.slide_id;
   state.slide = slide;
+  setMusicState({ deepDive: slide.slide_type !== "league" });
   setSport(slide.payload.sport || slide.payload.league?.sport);
   bar.classList.toggle("superchat", !!slide.payload.superchat);
   if (slide.payload.superchat && isNew) showBanner(null);
@@ -56,7 +57,10 @@ function connect() {
     const msg = JSON.parse(ev.data);
     if (msg.server_now_utc) state.offsetMs = Date.parse(msg.server_now_utc) - Date.now();
     if (msg.leaderboard) setLeaderboard(msg.leaderboard);
-    if (msg.telemetry) renderTelemetry(msg.telemetry);
+    if (msg.telemetry) {
+      renderTelemetry(msg.telemetry);
+      setMusicState({ liveTotal: msg.telemetry.live_total || 0 });
+    }
     switch (msg.type) {
       case "slide":
         if (msg.slide) applySlide(msg.slide);

@@ -28,16 +28,7 @@ LIVESCORE_SECONDS = 120
 STANDINGS_CYCLE_SECONDS = 30 * 60
 MAX_RPS = 1.4            # strictly below 1.5 req/s -> at most 84 req/min
 
-# TheSportsDB idLeague -> our league name (allowlist). Names not listed fall back to an exact, normalised
-# name match against the allowlist; anything still unmatched is dropped.
-TSDB_LEAGUE_IDS = {
-    "4328": "Premier League", "4329": "EFL Championship", "4330": "Scottish Premiership", "4331": "Bundesliga",
-    "4332": "Serie A", "4334": "Ligue 1", "4335": "La Liga", "4336": "Greek Super League", "4337": "Eredivisie",
-    "4338": "Belgian Pro League", "4339": "Süper Lig", "4340": "Danish Superliga", "4344": "Primeira Liga",
-    "4346": "Major League Soccer", "4347": "Allsvenskan", "4350": "Liga MX", "4351": "Brasileirão Série A",
-    "4356": "A-League Men", "4358": "Eliteserien", "4406": "Argentine Liga Profesional",
-    "4380": "NHL", "4387": "NBA", "4391": "NFL", "4424": "MLB",
-}
+# League IDs come from leagues.tsdb_league_id (verified by scripts/build_dossiers.py leagues).
 WOMENS = re.compile(r"\b(women|womens|women's|feminin\w*|femenin\w*|frauen|wsl|nwsl|ladies|girls|w-league)\b", re.I)
 FINAL = {"FT", "AET", "PEN", "AP", "FINISHED", "MATCH FINISHED", "FINAL", "AOT", "AFTER OT"}
 NOT_STARTED = {"NS", "NOT STARTED", "TBD", "SCHEDULED", "POSTPONED", "PST", "CANC"}
@@ -100,8 +91,7 @@ class TheSportsDBProvider(LiveProvider):
         self.api_key = api_key or os.environ.get("THESPORTSDB_API_KEY", "")
         self.allow = {lg["id"]: lg for lg in leagues if lg.get("is_mens_verified") == 1}
         self.by_name = {_norm(lg["name"]): lid for lid, lg in self.allow.items()}
-        self.name_to_lid = {n: lid for lid, lg in self.allow.items() for n in [lg["name"]]}
-        self.tsdb_to_lid = {k: self.name_to_lid[v] for k, v in TSDB_LEAGUE_IDS.items() if v in self.name_to_lid}
+        self.tsdb_to_lid = {str(lg["tsdb_league_id"]): lid for lid, lg in self.allow.items() if lg.get("tsdb_league_id")}
         self.teams_by_league: dict[int, list[dict]] = {}
         for t in teams:
             self.teams_by_league.setdefault(t["league_id"], []).append(t)
