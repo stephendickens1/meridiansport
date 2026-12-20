@@ -109,3 +109,23 @@ def test_dossier_library_size_and_shape():
     for p in PLAYERS:
         assert p["career_clubs"], p["name"]
         assert all(-90 <= c["lat"] <= 90 and -180 <= c["lng"] <= 180 for c in p["career_clubs"])
+
+
+def test_desk_template_and_grounding():
+    from backend.desk.script import TemplateWriter, grounded, say_clock, story_facts
+    from backend.desk.presenters import specialist_for
+    assert specialist_for("nba", ["USA"]) == "jess" and specialist_for("soccer", ["ITA"]) == "maya"
+    assert specialist_for("soccer", ["JPN"]) == "sofia" and specialist_for("rugby", ["NZL"]) == "sofia"
+    assert say_clock("81'") == "after 81 minutes" and say_clock("HT") == "at half-time"
+    slide = {"slide_type": "league", "duration_sec": 60, "payload": {
+        "league": {"name": "Serie A", "sport": "soccer", "country_codes": ["ITA"]},
+        "fixtures": [{"home": "Roma", "away": "Lazio", "home_score": 2, "away_score": 1, "status": "live", "clock": "67'"}],
+        "standings_top": [{"rank": 1, "team": "Napoli", "points": 40}]}}
+    facts = story_facts(slide, "Italy")
+    lines = TemplateWriter().write(facts)
+    assert lines[0]["speaker"] == "ava" and lines[0]["cue"] == "fly" and "Italy" in lines[0]["text"]
+    assert any("Roma 2, Lazio 1" in l["text"] for l in lines)
+    import json
+    fj = json.dumps(facts)
+    assert grounded("Roma lead 2-1 after 67 minutes", fj)
+    assert not grounded("Roma have won 9 in a row", fj)       # invented number is rejected

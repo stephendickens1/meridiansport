@@ -29,8 +29,9 @@
     </header>
 
     <main id="grid">
-      <!-- left 65%: tactical map -->
-      <section id="map-pane" class="pane">
+      <!-- left 65%: the programme feed - studio cameras, cutting to the map wall as a graphic -->
+      <section id="feed" class="pane" data-shot="wide">
+      <section id="map-pane">
         <div id="map"></div>
 
         <div id="glass" class="glass">
@@ -50,7 +51,6 @@
           <div class="hint">Type <b>!team [club]</b> or <b>!player [name]</b> in chat to jump</div>
         </div>
 
-        <div id="banner" class="glass banner hidden"></div>
 
         <div id="progress" class="glass">
           <div class="pr-row">
@@ -58,6 +58,26 @@
             <span id="progress-label">0s</span>
           </div>
           <div id="ticker" class="ticker"></div>
+        </div>
+      </section>
+
+        <div id="studio">
+          <div id="set">
+            <div class="set-wall"></div>
+            <div class="set-light l"></div><div class="set-light r"></div>
+            <div class="set-screen"><div class="screen-brand">MERIDIAN SPORT</div><div id="screen-title"></div><div id="screen-sub"></div></div>
+            <div id="presenters"></div>
+            <div class="set-desk"><div class="desk-brand"><i></i>MERIDIAN SPORT<i></i></div></div>
+            <div id="plates"></div>
+            <div class="set-floor"></div>
+          </div>
+        </div>
+
+        <div id="banner" class="glass banner hidden"></div>
+        <span class="ai-tag">AI PRESENTERS</span>
+        <div id="caption" class="idle">
+          <span id="caption-name"></span>
+          <span id="caption-text"></span>
         </div>
       </section>
 

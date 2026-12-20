@@ -9,12 +9,13 @@ from pathlib import Path
 from typing import Optional
 
 from . import config  # noqa: F401  (loads .env before anything reads the environment)
-from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI, HTTPException, Response, WebSocket, WebSocketDisconnect
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from .chat import ChatEngine, ChatMessage, EntityMatcher, FXConverter, MockChatProvider, YouTubeAPIProvider
 from .db import Repo
+from .desk import PRESENTERS, DeskEngine, Voices, region_name
 from .hub import Hub
 from .providers import MockLiveProvider, make_provider
 from .scheduler import Scheduler
@@ -37,11 +38,15 @@ async def lifespan(app: FastAPI):
     mock_chat = MockChatProvider(engine.handle)   # REST test endpoints always stay available
     youtube = YouTubeAPIProvider(engine.handle)
     chat = youtube if youtube.configured else mock_chat
+    desk, voices = DeskEngine(hub, region_name), Voices()
+    scheduler.on_new_slide = desk.on_slide
+    scheduler.on_moment = desk.on_moment
     await scheduler.start()
     await chat.start()
     app.state.__dict__.update(repo=repo, provider=provider, hub=hub, scheduler=scheduler, engine=engine,
-                              mock_chat=mock_chat, chat=chat, fx=fx, started_at=time.time())
+                              mock_chat=mock_chat, chat=chat, fx=fx, desk=desk, voices=voices, started_at=time.time())
     yield
+    await voices.close()
     await chat.stop()
     await scheduler.stop()
     await provider.stop()
@@ -77,6 +82,9 @@ async def ws_stream(ws: WebSocket):
     await hub.add(ws)
     try:
         await ws.send_json(await app.state.scheduler.state_message())
+        seg = app.state.desk.fresh_segment()       # never replay an old script: its scores may have moved on
+        if seg:
+            await ws.send_json(seg)
         while True:
             await ws.receive_text()   # keepalive / ignore client messages
     except WebSocketDisconnect:
@@ -100,9 +108,28 @@ async def health():
                       "current": sched.current.slide_type if sched.current else None,
                       "queue": {"superchat": len(sched.super_queue), "free": len(sched.free_queue)},
                       "active_leagues": len(s.provider.active_league_ids())},
+        "desk": s.desk.status,
+        "voices": s.voices.status,
         "websocket_clients": len(s.hub.clients),
         "database": await s.repo.counts(),
     }
+
+
+@app.get("/api/desk")
+async def desk_info():
+    return {"presenters": [{k: p[k] for k in ("id", "name", "role")} for p in PRESENTERS],
+            "voices": "premium" if app.state.voices.configured else "browser", "current": app.state.desk.current}
+
+
+@app.get("/api/desk/tts/{line_id}")
+async def desk_tts(line_id: str):
+    line = app.state.desk.lines.get(line_id)
+    if not line:
+        raise HTTPException(404, "unknown line")
+    audio = await app.state.voices.audio(line_id, line["speaker"], line["text"])
+    if audio is None:
+        return Response(status_code=204)     # no premium voice: the page uses browser speech
+    return Response(audio, media_type="audio/mpeg", headers={"Cache-Control": "public, max-age=3600"})
 
 
 @app.get("/api/state")

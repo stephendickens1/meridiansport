@@ -89,6 +89,8 @@ class Scheduler:
         self._players: list[dict] = []
         self._dive_log: deque[tuple[str, int]] = deque(maxlen=20)
         self._tele_hist: deque = deque(maxlen=24)
+        self.on_new_slide = None          # callback(slide_dict): the presenter desk writes its script here
+        self.on_moment = None             # callback(kind, data): goals on air and Super Chats -> the desk reacts
 
     async def start(self) -> None:
         self.leagues = {lg["id"]: lg for lg in await self.repo.leagues()}
@@ -311,6 +313,8 @@ class Scheduler:
                     self.current = await self._next_slide()
                     self.banner = None
                     await self.broadcast_slide()
+                    if self.on_new_slide:
+                        self.on_new_slide(self.current.to_dict())
                     refresh_at = 0.0
                 else:
                     refresh_at += 0.25
@@ -331,7 +335,14 @@ class Scheduler:
     async def _refresh_payload(self) -> None:
         c = self.current
         if c.slide_type == "league":
+            before = {f["id"]: (f["home_score"], f["away_score"]) for f in c.payload.get("fixtures", [])}
             c.payload = self.league_payload(c.league_id)
+            if self.on_moment:                       # a goal in a game we're showing: a big moment for the desk
+                for f in c.payload["fixtures"]:
+                    old = before.get(f["id"])
+                    if old and f["status"] == "live" and f["home_score"] + f["away_score"] > sum(old):
+                        self.on_moment("goal", {"fixture": f, "league": c.payload["league"], "slide_id": c.slide_id,
+                                                "home_scored": f["home_score"] > old[0]})
         else:
             p = c.payload
             fresh = await (deepdive.team_payload(self.repo, self.provider, p["team"]["id"]) if p["entity_type"] == "team"
@@ -372,6 +383,9 @@ class Scheduler:
         self.banner = {"kind": "superchat_incoming", **req.superchat,
                        "entity_name": req.display_name, "entity_type": req.entity_type,
                        "starts_in_sec": max(0.0, (self.current.ends_at - now).total_seconds()) if self.current else 0}
+        if self.on_moment:
+            self.on_moment("superchat", {"author": req.superchat.get("author"), "amount_gbp": req.superchat.get("amount_gbp"),
+                                         "entity": req.display_name})
         await self.hub.broadcast({"type": "superchat_incoming", "banner": self.banner,
                                   "ends_at_utc": _iso(self.current.ends_at) if self.current else None})
         await self.broadcast_slide()

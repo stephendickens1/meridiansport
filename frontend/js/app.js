@@ -2,6 +2,22 @@ import { chime, initAudio, setMusicState } from "./audio.js";
 import { ballFor } from "./balls.js";
 import { renderSlide, renderTelemetry, setLeaderboard, showBanner } from "./hud.js";
 import { initMap, showSlide, updateNodes } from "./map.js";
+import { initDesk, playMoment, playSegment } from "./desk.js";
+
+// The map flies when the anchor reaches her hand-off line ("...and now to Italy"); 8 s later regardless.
+const FLY_FALLBACK_MS = 8000;
+let flyPending = null, flyTimer = null;
+function flyNow(slideId) {
+  if (!flyPending || flyPending.slide_id !== slideId) return;
+  clearTimeout(flyTimer);
+  showSlide(flyPending);
+  flyPending = null;
+}
+function expectFly(slide) {
+  clearTimeout(flyTimer);
+  flyPending = slide;
+  flyTimer = setTimeout(() => flyNow(slide.slide_id), FLY_FALLBACK_MS);
+}
 
 const state = { slide: null, offsetMs: 0, sport: null };
 const $ = (id) => document.getElementById(id);
@@ -46,7 +62,16 @@ function applySlide(slide) {
   bar.classList.toggle("superchat", !!slide.payload.superchat);
   if (slide.payload.superchat && isNew) showBanner(null);
   renderSlide(slide);
-  if (isNew) { showSlide(slide); if (!slide.payload.superchat) chime("slide"); }
+  if (isNew) { expectFly(slide); setScreen(slide); if (!slide.payload.superchat) chime("slide"); }
+}
+
+// the big screen behind the presenters shows the story we're on
+function setScreen(slide) {
+  const p = slide.payload;
+  const title = slide.slide_type === "league" ? p.league?.name : slide.slide_type === "team_deep_dive" ? p.team?.name : p.player?.name;
+  const sub = slide.slide_type === "league" ? `${p.live_count || 0} live now` : slide.slide_type === "team_deep_dive" ? "Club spotlight" : "Player spotlight";
+  $("screen-title").textContent = title || "";
+  $("screen-sub").textContent = sub;
 }
 
 function connect() {
@@ -73,6 +98,12 @@ function connect() {
           updateNodes(state.slide);
         }
         break;
+      case "desk_segment":
+        playSegment(msg);
+        break;
+      case "desk_moment":
+        playMoment(msg);
+        break;
       case "superchat_incoming":
         showBanner(msg.banner, "incoming");
         chime("superchat");
@@ -89,6 +120,7 @@ function connect() {
 
 initMap();
 initAudio();
+initDesk(flyNow);
 tickClock();
 setInterval(tickClock, 1000);
 connect();

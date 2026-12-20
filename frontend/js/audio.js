@@ -20,7 +20,7 @@ const BPM_MIN = 68, BPM_MAX = 92;
 const PAD_GAIN = 0.08;
 const LOOKAHEAD = 0.25;                 // seconds of audio scheduled ahead of the clock
 
-let ctx = null, master = null, padBus = null, fxIn = null, padLP = null, padPan = null;
+let ctx = null, out = null, master = null, speechBus = null, padBus = null, fxIn = null, padLP = null, padPan = null;
 let running = false, enabled = localStorage.getItem(STORE_KEY) !== "off";
 let timer = null;
 const pill = () => document.getElementById("audio-toggle");
@@ -58,11 +58,16 @@ function lfo(freq, depth, target, type = "sine") {
 
 function build() {
   ctx = new (window.AudioContext || window.webkitAudioContext)();
+  // out = the AUDIO ON / MUTE gain for everything; master = music + effects (ducked under the presenters)
+  out = ctx.createGain();
+  out.gain.value = 0;
   master = ctx.createGain();
-  master.gain.value = 0;
   const comp = ctx.createDynamicsCompressor();
   comp.threshold.value = -18; comp.ratio.value = 3;
-  master.connect(comp).connect(ctx.destination);
+  master.connect(comp).connect(out).connect(ctx.destination);
+  speechBus = ctx.createGain();
+  speechBus.gain.value = 1.0;
+  speechBus.connect(out);
 
   // shared effects: reverb + stereo ping-pong delay
   fxIn = ctx.createGain();
@@ -187,16 +192,16 @@ async function start() {
   if (ctx.state === "suspended") { try { await ctx.resume(); } catch (e) { /* needs a gesture */ } }
   if (ctx.state !== "running") { render(); return; }
   if (!running) { running = true; nextBarAt = ctx.currentTime + 0.1; loop(); }
-  master.gain.cancelScheduledValues(ctx.currentTime);
-  master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
-  master.gain.linearRampToValueAtTime(1, ctx.currentTime + 2);
+  out.gain.cancelScheduledValues(ctx.currentTime);
+  out.gain.setValueAtTime(out.gain.value, ctx.currentTime);
+  out.gain.linearRampToValueAtTime(1, ctx.currentTime + 2);
   render();
 }
 function stop() {
-  if (ctx && master) {
-    master.gain.cancelScheduledValues(ctx.currentTime);
-    master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
-    master.gain.linearRampToValueAtTime(0, ctx.currentTime + 0.4);
+  if (ctx && out) {
+    out.gain.cancelScheduledValues(ctx.currentTime);
+    out.gain.setValueAtTime(out.gain.value, ctx.currentTime);
+    out.gain.linearRampToValueAtTime(0, ctx.currentTime + 0.4);
     // stop scheduling new bars once faded; the context stays running so un-muting needs no new gesture
     setTimeout(() => { if (!enabled) { clearTimeout(timer); running = false; } }, 500);
   }
@@ -221,6 +226,29 @@ function lift() {
   f.linearRampToValueAtTime(400, t + 9);
   const P = PROGRESSIONS[prog], chord = P.chords[(chordIdx + P.chords.length - 1) % P.chords.length];
   [...chord, chord[0] + 12].forEach((m, i) => bell(m + 24, 0.35 + i * 0.16, 0.05 - i * 0.004, 2.4));
+}
+
+// ---------------------------------------------------------------- presenter voices
+/** True when sound is switched on and the browser has let the audio context start. */
+export const audioLive = () => enabled && !!ctx && ctx.state === "running";
+export const audioEnabled = () => enabled;
+
+/** Route a presenter's <audio> element through the mixer; returns an AnalyserNode for lip-sync. */
+export function connectVoice(el) {
+  if (!ctx) return null;
+  const src = ctx.createMediaElementSource(el), an = ctx.createAnalyser();
+  an.fftSize = 512;
+  src.connect(an).connect(speechBus);
+  return an;
+}
+
+/** Dip the music under a presenter, and bring it back afterwards. */
+export function duck(on) {
+  if (!ctx || !master) return;
+  const t = ctx.currentTime;
+  master.gain.cancelScheduledValues(t);
+  master.gain.setValueAtTime(master.gain.value, t);
+  master.gain.linearRampToValueAtTime(on ? 0.32 : 1, t + (on ? 0.25 : 1.2));
 }
 
 export function chime(kind = "slide") {

@@ -85,7 +85,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
 @keyframes slideDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: none; } }
 
 /* progress overlay */
-#progress { left: 16px; bottom: 16px; width: 760px; padding: 12px 16px 11px; }
+#progress { left: 16px; bottom: 92px; width: 760px; padding: 12px 16px 11px; }
 .pr-row { display: flex; align-items: center; gap: 14px; }
 #progress-track { position: relative; flex: 1; height: 6px; border-radius: 3px; background: rgba(148, 163, 184, 0.14); }
 #progress-fill { position: absolute; inset: 0 auto 0 0; width: 0; border-radius: 3px; background: linear-gradient(90deg, #0EA5E9, var(--cyan)); box-shadow: 0 0 10px rgba(34, 211, 238, 0.5); }
@@ -167,3 +167,65 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
 .empty { color: var(--dim); font: 400 13px/1.4 var(--body); }
 
 #debug { position: absolute; top: 60px; left: 50%; transform: translateX(-50%); max-width: 900px; padding: 4px 10px; background: #7F1D1D; border-radius: 4px; font-size: 11px; z-index: 9; }
+
+/* image rigs (AI artwork in frontend/presenters/<id>/) */
+.rig { position: relative; width: 100%; height: 100%; transform-origin: 50% 100%; will-change: transform; }
+.rig-frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; visibility: hidden; }
+.rig-frame.on { visibility: visible; }
+
+/* ---------------- programme feed: studio + cameras ---------------- */
+#feed { background: #05070C; }
+#feed #map-pane { position: absolute; inset: 0; background: #080B10; }
+#studio { position: absolute; inset: 0; overflow: hidden; z-index: 2; background: #060A12; }
+#feed.graphic #studio { visibility: hidden; }
+#set { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+.set-wall { position: absolute; inset: 0;
+  background: radial-gradient(70% 60% at 50% 28%, #1C2D4D 0%, #0E1830 45%, #070B14 100%); }
+.set-wall::after { content: ""; position: absolute; inset: 0; opacity: .5;
+  background: repeating-linear-gradient(90deg, rgba(148,163,184,.05) 0 1px, transparent 1px 96px); }
+.set-light { position: absolute; top: 6%; bottom: 40%; width: 10px; border-radius: 6px;
+  background: linear-gradient(180deg, rgba(56,189,248,.0), rgba(56,189,248,.75), rgba(56,189,248,.0)); box-shadow: 0 0 40px rgba(56,189,248,.45); }
+.set-light.l { left: 6%; } .set-light.r { right: 6%; }
+.set-screen { position: absolute; left: 21%; right: 21%; top: 5%; height: 31%; border-radius: 14px; overflow: hidden;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center;
+  background: radial-gradient(90% 120% at 50% 0%, #17365F 0%, #0B1A31 60%, #081224 100%);
+  border: 1px solid rgba(56,189,248,.35); box-shadow: 0 0 80px rgba(56,189,248,.18), inset 0 0 60px rgba(0,0,0,.4); }
+.screen-brand { font: 700 13px/1 var(--body); letter-spacing: .32em; color: var(--sky); }
+#screen-title { font: 800 46px/1 var(--geo); color: #fff; letter-spacing: -.01em; max-width: 90%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#screen-sub { font: 500 18px/1 var(--body); color: var(--ice); opacity: .85; }
+#presenters { position: absolute; inset: 0; }
+.presenter { position: absolute; transition: filter .25s; }
+.presenter .avatar { width: 100%; height: 100%; display: block; }
+.presenter.soft { filter: blur(2.6px) brightness(.78); }
+.presenter .eye { transform-box: fill-box; transition: transform .07s; }
+.presenter.blink .eye { transform: scaleY(0.08); }
+.set-desk { position: absolute; left: 3%; right: 3%; top: var(--desk-top); height: 34%; border-radius: 34px 34px 10px 10px;
+  background: linear-gradient(180deg, #22324D 0%, #122039 18%, #0B1424 60%, #080E19 100%);
+  border-top: 3px solid rgba(186,230,253,.6); box-shadow: 0 -10px 50px rgba(56,189,248,.18), 0 30px 60px rgba(0,0,0,.6); }
+.desk-brand { position: absolute; left: 50%; bottom: 34%; transform: translateX(-50%); display: flex; align-items: center; gap: 14px;
+  font: 700 15px/1 var(--body); letter-spacing: .4em; color: rgba(186,230,253,.75); white-space: nowrap; }
+.desk-brand i { width: 70px; height: 2px; background: linear-gradient(90deg, transparent, var(--sky)); }
+.desk-brand i:last-child { transform: scaleX(-1); }
+#plates { position: absolute; inset: 0; pointer-events: none; }
+.plate { position: absolute; top: calc(var(--desk-top) + 26px); transform: translateX(-50%); padding: 7px 16px 8px; border-radius: 8px; text-align: center;
+  background: rgba(4, 8, 14, .75); border: 1px solid var(--stroke); border-bottom: 3px solid var(--dim); white-space: nowrap; transition: border-color .3s; }
+.plate b { display: block; font: 700 17px/1.1 var(--geo); color: #fff; }
+.plate span { font: 500 11.5px/1.2 var(--body); color: var(--muted); }
+.plate.on[data-id="ava"] { border-bottom-color: #38BDF8; } .plate.on[data-id="maya"] { border-bottom-color: #10B981; }
+.plate.on[data-id="jess"] { border-bottom-color: #FB7185; } .plate.on[data-id="sofia"] { border-bottom-color: #A78BFA; }
+.set-floor { position: absolute; left: 0; right: 0; top: calc(var(--desk-top) + 34%); bottom: 0;
+  background: linear-gradient(180deg, #070C16, #04060B); }
+#feed .ai-tag { position: absolute; top: 14px; right: 16px; z-index: 6; padding: 6px 11px; border-radius: 999px;
+  font: 700 11px/1 var(--body); letter-spacing: .16em; color: var(--muted); background: rgba(6,9,15,.7); border: 1px solid var(--stroke); }
+#feed #banner { z-index: 6; }
+#caption { position: absolute; left: 0; right: 0; bottom: 0; height: 76px; z-index: 6; display: flex; align-items: center; gap: 16px; padding: 0 22px;
+  background: linear-gradient(180deg, rgba(6,9,15,.82), rgba(6,9,15,.96)); border-top: 1px solid var(--stroke); transition: opacity .3s; }
+#caption.idle { opacity: 0; }
+#caption-name { flex: 0 0 auto; padding: 7px 11px; border-radius: 6px; font: 700 12.5px/1 var(--body); letter-spacing: .1em; text-transform: uppercase;
+  color: #06121D; background: var(--ice); }
+#caption[data-speaker="maya"] #caption-name { background: #6EE7B7; }
+#caption[data-speaker="jess"] #caption-name { background: #FDA4AF; }
+#caption[data-speaker="sofia"] #caption-name { background: #C4B5FD; }
+#caption-text { font: 500 21px/1.3 var(--body); color: #F1F5F9; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#feed #banner { top: 56px; }
+#feed .maplibregl-ctrl-bottom-right { bottom: 80px; }
