@@ -115,7 +115,7 @@ def test_desk_template_and_grounding():
     from backend.desk.script import TemplateWriter, grounded, say_clock, story_facts
     from backend.desk.presenters import specialist_for
     assert specialist_for("nba", ["USA"]) == "jess" and specialist_for("soccer", ["ITA"]) == "maya"
-    assert specialist_for("soccer", ["JPN"]) == "sofia" and specialist_for("rugby", ["NZL"]) == "sofia"
+    assert specialist_for("soccer", ["JPN"]) == "sofia" and specialist_for("rugby", ["NZL"]) == "lena"
     assert say_clock("81'") == "after 81 minutes" and say_clock("HT") == "at half-time"
     slide = {"slide_type": "league", "duration_sec": 60, "payload": {
         "league": {"name": "Serie A", "sport": "soccer", "country_codes": ["ITA"]},

@@ -14,7 +14,7 @@ Top of the list is what to do next.
 - [ ] Premium presenter voices (blocked: needs an ElevenLabs API key; browser voices work meanwhile)
 - [x] Presenter faces that move their lips with the speech
 - [ ] Make the presenter artwork in an image generator (guide: frontend/presenters/README.md)
-- [x] Studio camera work: close-ups, two-shots, cut to the map graphic, pan out to all four on goals and Super Chats
+- [x] Studio camera work: presenter + panel A-D, the named shots (panel head on, panel presenter view, presenter and panel stage right, presenter head on, panel X head on, pairs), cut to the map graphic, pan out on goals and Super Chats
 - [x] Label the presenters as AI on stream (YouTube rule)
 - [ ] Tick YouTube's "altered or synthetic content" box when going live
 - [ ] Discuss: betting odds segments and sign-up links (YouTube gambling rules, UK ad code, licensed odds data)

@@ -1,6 +1,6 @@
 // "PNGtuber" rig: a presenter made of a few same-size images that are swapped in time with her voice.
 //
-// Put the images in frontend/presenters/<id>/ (ava, maya, jess, sofia), all exactly the same size and pose:
+// Put the images in frontend/presenters/<id>/ (ava, maya, jess, sofia, lena), all exactly the same size and pose:
 //   base.png        mouth closed, eyes open            (required)
 //   talk-1.png      mouth slightly open                 (optional, strongly recommended)
 //   talk-2.png      mouth open, mid-word                (optional, strongly recommended)

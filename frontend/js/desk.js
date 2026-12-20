@@ -6,11 +6,10 @@ import { presenterSVG } from "./presenters.js";
 import { loadRig, mountRig, setRigFrame } from "./rig.js";
 import { buildStudio, onIdle, onLine, panOut } from "./director.js";
 
-const IDS = ["ava", "maya", "jess", "sofia"];
-const ROLES = { ava: "Lead anchor", maya: "European football", jess: "US sports", sofia: "World sport" };
-const NAMES = { ava: "Ava Sterling", maya: "Maya Okafor", jess: "Jess Calloway", sofia: "Sofia Reyes" };
+const IDS = ["ava", "maya", "jess", "sofia", "lena"];        // the presenter, then panel A-D
+const NAMES = { ava: "Ava Sterling", maya: "Maya Okafor", jess: "Jess Calloway", sofia: "Sofia Reyes", lena: "Lena Brooks" };
 // browser-voice fallback: a different pitch/rate per presenter so they don't all sound the same
-const BROWSER_VOICE = { ava: [1.02, 1.0], maya: [0.96, 1.04], jess: [1.1, 1.06], sofia: [0.92, 0.98] };
+const BROWSER_VOICE = { ava: [1.02, 1.0], maya: [0.96, 1.04], jess: [1.1, 1.06], sofia: [0.92, 0.98], lena: [1.0, 0.96] };
 
 const $ = (id) => document.getElementById(id);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -22,11 +21,11 @@ let mouthLevel = 0, mouthTarget = 0, speaker = null, analyser = null, buf = null
 let browserVoices = [];
 const rigs = {};             // id -> image rig, for presenters that have artwork in /presenters/<id>/
 const smiling = {};          // listeners smile now and then
+let reactUntil = 0;          // big moment: the whole studio reacts
 
 export function initDesk(cueHandler) {
   onCue = cueHandler;
   $("presenters").innerHTML = IDS.map((id) => `<div class="presenter" id="p-${id}" data-id="${id}">${presenterSVG(id)}</div>`).join("");
-  $("plates").innerHTML = IDS.map((id) => `<div class="plate" id="plate-${id}" data-id="${id}"><b>${NAMES[id]}</b><span>${ROLES[id]}</span></div>`).join("");
   buildStudio();
   if ("speechSynthesis" in window) {
     const load = () => { browserVoices = speechSynthesis.getVoices().filter((v) => /^en(-|_)/i.test(v.lang)); };
@@ -50,7 +49,7 @@ export function initDesk(cueHandler) {
 function scheduleSmiles() {
   for (const id of IDS) {
     const tick = () => {
-      smiling[id] = speaker && speaker !== id && Math.random() < 0.35;
+      smiling[id] = performance.now() < reactUntil || (speaker && speaker !== id && Math.random() < 0.35);
       setTimeout(tick, 2500 + Math.random() * 4000);
     };
     setTimeout(tick, 1500 + Math.random() * 3000);
@@ -99,9 +98,11 @@ async function speakUrgent(token) {
   }
 }
 
-/** A goal on air or a Super Chat: pan out to all four and get the line in at the next gap. */
+/** A goal on air or a Super Chat: pan out to the whole panel and get the line in at the next gap. */
 export function playMoment(msg) {
   panOut();
+  reactUntil = performance.now() + 5000;
+  for (const id of IDS) smiling[id] = true;
   if (!msg.line) return;
   urgent.push(msg.line);
   if (!running) {                       // nothing being said right now: speak it straight away
@@ -165,7 +166,6 @@ function setSpeaker(id, text) {
   speaker = id;
   IDS.forEach((p) => {
     $(`p-${p}`)?.classList.toggle("speaking", p === id);
-    $(`plate-${p}`)?.classList.toggle("on", p === id);
   });
   if (id) caption(id, text);
 }
@@ -199,7 +199,7 @@ function animate(t) {
     const open = id === speaker ? mouthLevel : 0;
     const rig = rigs[id];
     if (rig) {                                             // image rig: frame swap + gentle body motion
-      setRigFrame(rig, open, card.classList.contains("blink"), smiling[id]);
+      setRigFrame(rig, open, card.classList.contains("blink"), smiling[id] || performance.now() < reactUntil);
       const k = IDS.indexOf(id);
       const breath = 1 + Math.sin(t / 1900 + k) * 0.004;
       const sway = Math.sin(t / 2300 + k * 1.7) * (id === speaker ? 0.7 : 0.35);

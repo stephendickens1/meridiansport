@@ -28,7 +28,7 @@ TALK_RATIO = float(os.environ.get("DESK_TALK_RATIO", "0.5"))      # share of air
 WORDS_PER_SEC = 2.5
 TIMEOUT = float(os.environ.get("DESK_SCRIPT_TIMEOUT", "15"))
 
-SpeakerId = Literal["ava", "maya", "jess", "sofia"]
+SpeakerId = Literal["ava", "maya", "jess", "sofia", "lena"]
 
 
 class Line(BaseModel):
@@ -41,7 +41,7 @@ class Segment(BaseModel):
     lines: list[Line]
 
 
-SYSTEM = """You write live scripts for Meridian Sport, a 24/7 sports news desk with four AI presenters:
+SYSTEM = """You write live scripts for Meridian Sport, a 24/7 sports studio with an AI presenter (Ava) and a panel of four AI pundits:
 {roster}
 
 Each request gives you DATA for the next story on air, as JSON. Write the lines the presenters say about it.
@@ -52,7 +52,7 @@ Hard rules:
 - Line 1 is Ava, handing over to the next story by naming the place, e.g. "And now to Italy, where..." or
   "Over to Japan...". Mark that line cue "fly". No other line has a cue.
 - Then the specialist named in DATA.specialist carries the story. Ava may come back for a short closing line.
-  Presenters may react to each other briefly, like a real desk, but keep it about the sport on now.
+  The panel may react to each other briefly, like a real studio, but keep it about the sport on now.
 - Live games come first: current score and clock. Then results, then the table or upcoming kick-offs.
 - Speak naturally for TV: "two-one", "in the sixty-seventh minute" is fine, but keep team names exactly as in DATA.
 - British English. Warm, quick, professional. Vary the openings; don't repeat phrasing from RECENT LINES.

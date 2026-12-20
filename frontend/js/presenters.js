@@ -5,6 +5,7 @@ export const LOOKS = {
   ava:   { skin: "#E9B99A", shade: "#D49C7C", hair: "#3B2418", hairHi: "#5A3826", style: "long",   blazer: "#1E3A8A", lapel: "#172B66", lip: "#B5545C", eye: "#4B3621", accent: "#38BDF8", earring: "#F8E7B0" },
   maya:  { skin: "#8D5A3B", shade: "#744628", hair: "#17110E", hairHi: "#2B201A", style: "curly",  blazer: "#065F46", lapel: "#044734", lip: "#7E2F3A", eye: "#2A1A10", accent: "#10B981", earring: "#F5C451" },
   jess:  { skin: "#F2CDB2", shade: "#DEB094", hair: "#D9A65B", hairHi: "#EBC27E", style: "bob",    blazer: "#9F1239", lapel: "#7C0E2C", lip: "#C2566A", eye: "#3E6A8C", accent: "#FB7185", earring: "#E2E8F0" },
+  lena:  { skin: "#F0C7A6", shade: "#DBA988", hair: "#111827", hairHi: "#2B3445", style: "bob",    blazer: "#0F766E", lapel: "#0B5A54", lip: "#B4505E", eye: "#2F4B3A", accent: "#2DD4BF", earring: "#E2E8F0" },
   sofia: { skin: "#C98E68", shade: "#B27753", hair: "#6B2A17", hairHi: "#8C3B22", style: "pony",   blazer: "#5B21B6", lapel: "#46198C", lip: "#A33F4D", eye: "#3D2A14", accent: "#A78BFA", earring: "#F8E7B0" },
 };
 
